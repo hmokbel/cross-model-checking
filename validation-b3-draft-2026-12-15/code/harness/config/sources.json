@@ -1,0 +1,311 @@
+{
+ "_about": "Exact model configurations for the replication. The settings are round 4's, unchanged, so that it is a replication (reliability-bench/PLAN.md, FROZEN.md, results/*/main-pass1.json provenance). 'version' is the canonical slug OpenRouter's public model list and its billing name for the model, read 2026-12-14; the runner checks it against OpenRouter's generation record for the first answered call of every pass and stops on any difference. 'sent' lists exactly the request parameters sent; anything not listed is not sent, so the provider default applies, as in round 4. Only sources with enabled: true can run, and a real provider needs APPROVED.json (see README.md).",
+ "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+ "defaults": {
+  "sent": {
+   "max_tokens": 9000,
+   "temperature": 0.7,
+   "stream": true,
+   "stream_options": {
+    "include_usage": true
+   }
+  },
+  "not_sent": {
+   "reasoning": "provider default, as in round 4",
+   "reasoning_effort": "provider default, as in round 4",
+   "seed": "not set, as in round 4",
+   "top_p": "provider default",
+   "response_format": "none (round 4 json_mode false)"
+  },
+  "strict": {
+   "provider.only": "the source's endpoint tag",
+   "allow_fallbacks": false,
+   "served model must equal the slug": true,
+   "served host must equal the expected host": true
+  },
+  "concurrency": 4,
+  "retries": "as round 4: an empty reply is retried up to 3 tries in all; a 429 or an outage up to 6 tries with backoff 15 s, 30 s, ... capped at 240 s; anything else stops the source",
+  "passes": 2
+ },
+ "sources": {
+  "gpt-oss-20b@groq": {
+   "enabled": true,
+   "family": "OpenAI",
+   "provider": "openrouter",
+   "model": "openai/gpt-oss-20b",
+   "version": "openai/gpt-oss-20b",
+   "endpoint": "groq",
+   "expected_host": "Groq",
+   "quantization": "unknown (Groq doesn't state it)",
+   "price_per_1M_at_round4": {
+    "in": 0.17,
+    "out": 0.36
+   }
+  },
+  "gpt-oss-120b@groq": {
+   "enabled": true,
+   "family": "OpenAI",
+   "provider": "openrouter",
+   "model": "openai/gpt-oss-120b",
+   "version": "openai/gpt-oss-120b",
+   "endpoint": "groq",
+   "expected_host": "Groq",
+   "quantization": "unknown (Groq doesn't state it)",
+   "price_per_1M_at_round4": {
+    "in": 0.33,
+    "out": 0.71
+   }
+  },
+  "qwen3-32b@deepinfra": {
+   "enabled": true,
+   "family": "Qwen",
+   "provider": "openrouter",
+   "model": "qwen/qwen3-32b",
+   "version": "qwen/qwen3-32b-04-28",
+   "endpoint": "deepinfra/fp8",
+   "expected_host": "DeepInfra",
+   "quantization": "fp8",
+   "price_per_1M_at_round4": {
+    "in": 0.08,
+    "out": 0.28
+   },
+   "known_issue": "With max_tokens 9,000, 19.9% of round 4's main-set tries ended in an empty reply: reasoning cut off by the token limit (finish_reason length, no answer text). The runner retries those (up to 3 tries), so some answers come from a 2nd or 3rd try and 28 of 600 main answers were unavailable. The limit is kept at 9,000 so the replication matches round 4; the plan must say how tries and unavailable answers are treated."
+  },
+  "gemma-4-31b@deepinfra": {
+   "enabled": true,
+   "family": "Google",
+   "provider": "openrouter",
+   "model": "google/gemma-4-31b-it",
+   "version": "google/gemma-4-31b-it-20260402",
+   "endpoint": "deepinfra/fp8",
+   "expected_host": "DeepInfra",
+   "quantization": "fp8",
+   "price_per_1M_at_round4": {
+    "in": 0.2,
+    "out": 0.4
+   }
+  },
+  "mistral-small-2603@mistral": {
+   "enabled": true,
+   "family": "Mistral",
+   "provider": "openrouter",
+   "model": "mistralai/mistral-small-2603",
+   "version": "mistralai/mistral-small-2603",
+   "endpoint": "mistral/zdr",
+   "expected_host": "Mistral",
+   "quantization": "unknown (not stated)",
+   "price_per_1M_at_round4": {
+    "in": 0.15,
+    "out": 0.6
+   }
+  },
+  "deepseek-v4-pro@deepinfra": {
+   "enabled": true,
+   "family": "DeepSeek",
+   "provider": "openrouter",
+   "model": "deepseek/deepseek-v4-pro",
+   "version": "deepseek/deepseek-v4-pro-20260423",
+   "endpoint": "deepinfra/fp8",
+   "expected_host": "DeepInfra",
+   "quantization": "fp8",
+   "price_per_1M_at_round4": {
+    "in": 1.3,
+    "out": 2.6
+   }
+  },
+  "gpt-oss-20b@laptop": {
+   "enabled": true,
+   "family": "OpenAI",
+   "provider": "ollama",
+   "model": "gpt-oss:20b",
+   "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+   "quantization": "MXFP4",
+   "parameter_size": "20.9B",
+   "ollama_version": "0.40.21",
+   "server_settings": {
+    "OLLAMA_NUM_PARALLEL": "4",
+    "OLLAMA_FLASH_ATTENTION": "1",
+    "OLLAMA_KV_CACHE_TYPE": "q8_0",
+    "OLLAMA_CONTEXT_LENGTH (num_ctx)": "16384",
+    "OLLAMA_KEEP_ALIVE": "2h"
+   },
+   "machine": "Apple M4 24 GB",
+   "sets": [
+    "main"
+   ],
+   "note": "Round 4 ran the laptop on the main set only. Endpoint /v1/chat/completions (stream), the same request body as the cloud sources minus the provider pin."
+  },
+  "claude-haiku-5.5@anthropic": {
+   "enabled": true,
+   "paid_model": true,
+   "family": "Anthropic",
+   "provider": "openrouter",
+   "endpoint": "anthropic",
+   "expected_host": "Anthropic",
+   "runs": {
+    "1": "A",
+    "2": "B",
+    "3": "C"
+   },
+   "system_prompt": "paid",
+   "confidence": true,
+   "sent": {
+    "max_tokens": 9000,
+    "stream": true,
+    "stream_options": {
+     "include_usage": true
+    },
+    "reasoning": {
+     "enabled": true
+    },
+    "verbosity": "medium"
+   },
+   "unset": [
+    "temperature"
+   ],
+   "not_sent": {
+    "temperature": "not sent: Claude 5.5 models accept only their default temperature (1.0); any other value returns a 400 (Anthropic API docs), and OpenRouter lists no temperature for them. So the temperature is fixed by the model at 1.0, not by us; the open models get 0.7 as in round 4.",
+    "seed": "not offered for these models",
+    "reasoning.effort / reasoning.max_tokens": "not used: OpenRouter turns them into a thinking budget (budget_tokens), and Claude Haiku 5.5 and Sonnet 5.5 reject manual thinking budgets with a 400"
+   },
+   "settings_rationale": "One configuration for both Claude models, set explicitly. reasoning.enabled true = adaptive thinking (OpenRouter's documented mapping of thinking type 'adaptive'), which is both models' own thinking mode; verbosity 'medium' = Anthropic output_config.effort 'medium' (OpenRouter's parameter docs), Haiku 5.5's documented default effort; max_tokens 9,000 as for the open models (it covers thinking and the visible reply); OpenRouter's default thinking display is 'summarized', so thinking summaries are logged when returned. OpenRouter's docs don't say exactly what reasoning.enabled alone forwards to Claude; the first call of the approved run shows it (a 400 stops the source at no cost; usage shows reasoning tokens).",
+   "proposed": "The settings are proposed for the frozen plan: effort 'medium' vs 'high' is the main open choice (both are priced in the estimate).",
+   "model": "anthropic/claude-haiku-5.5",
+   "version": "anthropic/claude-haiku-5.5-20261007",
+   "listed_price_per_1M_2026_12_14": {
+    "in": 0.1,
+    "out": 0.5
+   }
+  },
+  "claude-sonnet-5.5@anthropic": {
+   "enabled": true,
+   "paid_model": true,
+   "family": "Anthropic",
+   "provider": "openrouter",
+   "endpoint": "anthropic",
+   "expected_host": "Anthropic",
+   "runs": {
+    "1": "A",
+    "2": "B"
+   },
+   "system_prompt": "paid",
+   "confidence": true,
+   "sent": {
+    "max_tokens": 9000,
+    "stream": true,
+    "stream_options": {
+     "include_usage": true
+    },
+    "reasoning": {
+     "enabled": true
+    },
+    "verbosity": "medium"
+   },
+   "unset": [
+    "temperature"
+   ],
+   "not_sent": {
+    "temperature": "not sent: Claude 5.5 models accept only their default temperature (1.0); any other value returns a 400 (Anthropic API docs), and OpenRouter lists no temperature for them. So the temperature is fixed by the model at 1.0, not by us; the open models get 0.7 as in round 4.",
+    "seed": "not offered for these models",
+    "reasoning.effort / reasoning.max_tokens": "not used: OpenRouter turns them into a thinking budget (budget_tokens), and Claude Haiku 5.5 and Sonnet 5.5 reject manual thinking budgets with a 400"
+   },
+   "settings_rationale": "One configuration for both Claude models, set explicitly. reasoning.enabled true = adaptive thinking (OpenRouter's documented mapping of thinking type 'adaptive'), which is both models' own thinking mode; verbosity 'medium' = Anthropic output_config.effort 'medium' (OpenRouter's parameter docs), Haiku 5.5's documented default effort; max_tokens 9,000 as for the open models (it covers thinking and the visible reply); OpenRouter's default thinking display is 'summarized', so thinking summaries are logged when returned. OpenRouter's docs don't say exactly what reasoning.enabled alone forwards to Claude; the first call of the approved run shows it (a 400 stops the source at no cost; usage shows reasoning tokens).",
+   "proposed": "The settings are proposed for the frozen plan: effort 'medium' vs 'high' is the main open choice (both are priced in the estimate).",
+   "model": "anthropic/claude-sonnet-5.5",
+   "version": "anthropic/claude-sonnet-5.5-20260928",
+   "listed_price_per_1M_2026_12_14": {
+    "in": 2.0,
+    "out": 10.0
+   }
+  },
+  "gpt-oss-120b-program@groq": {
+   "family": "OpenAI",
+   "provider": "openrouter",
+   "model": "openai/gpt-oss-120b",
+   "version": "openai/gpt-oss-120b",
+   "endpoint": "groq",
+   "expected_host": "Groq",
+   "quantization": "unknown (Groq doesn't state it)",
+   "price_per_1M_at_round4": {
+    "in": 0.33,
+    "out": 0.71
+   },
+   "enabled": true,
+   "system_prompt": "program",
+   "program_checker": true,
+   "note": "Program checker (pilot): the same pinned model, endpoint and settings as gpt-oss-120b@groq, asked for a Python program instead of an answer. 2 independent passes.",
+   "profile_only": "pilot"
+  }
+ },
+ "paid_system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with two lines: ANSWER: <just the answer>, then CONFIDENCE: <your confidence (0 to 100) that it is exactly right>",
+ "_paid_prompt_note": "The paid arms get the open models' system prompt with only the confidence line added. Round 4's subagents were asked for 'your confidence (0 to 100) that it is exactly right'; the same words are used here.",
+ "profiles": {
+  "pilot": {
+   "approved": "2026-12-14 by the user: 'Proceed with the proposed 200-question pilot within the existing budget, but do not authorize the larger replication yet.'",
+   "exploratory": true,
+   "sets": [
+    "pilot"
+   ],
+   "passes": [
+    1,
+    2
+   ],
+   "sources": [
+    "gpt-oss-20b@groq",
+    "gpt-oss-120b@groq",
+    "qwen3-32b@deepinfra",
+    "gemma-4-31b@deepinfra",
+    "mistral-small-2603@mistral",
+    "deepseek-v4-pro@deepinfra",
+    "claude-haiku-5.5@anthropic",
+    "claude-sonnet-5.5@anthropic",
+    "gpt-oss-120b-program@groq"
+   ],
+   "note": "6 open models x 2 passes, Claude Haiku 5.5 and Sonnet 5.5 runs A and B, and the program checker (gpt-oss-120b@groq) x 2 passes, one call per question, no laptop arm, concurrency 4 per model and endpoint. Questions H001-H200 (gen/hard.mjs), tagged pilot, excluded from any later confirmatory set (data/exclude-pilot.json).",
+   "question_major": {
+    "order_file": "questions/pilot-order.json",
+    "max_questions_in_flight": 6,
+    "billed_tries_reserved_per_call": 3,
+    "concurrency_per_model_endpoint": 4,
+    "note": "User's choice 'Fewer questions, all sources': questions go in the fixed stratified seeded order of questions/pilot-order.json. Before a question starts, its whole worst case is reserved: every source and pass (Claude runs A and B, each checker's passes 1 and 2, the program checker's 2 passes), each call at max_tokens, 3 billed tries per call (an empty reply is retried up to 3 times). A few questions run at once only while each one's reservation fits. At the cap no new question starts, and those in flight are finished. The analysis uses only questions every source completed. No source, run or setting is cut."
+   }
+  },
+  "validation-b3": {
+   "approved": "DRAFT: the user approved zero-cost preparation only (2026-12-15); no paid run is approved",
+   "exploratory": false,
+   "sets": [
+    "validation"
+   ],
+   "passes": [
+    1,
+    2,
+    3
+   ],
+   "passes_by_source": {
+    "claude-haiku-5.5@anthropic": [
+     1,
+     2,
+     3
+    ],
+    "gemma-4-31b@deepinfra": [
+     1,
+     2
+    ]
+   },
+   "sources": [
+    "claude-haiku-5.5@anthropic",
+    "gemma-4-31b@deepinfra"
+   ],
+   "note": "Pre-registration v3: Claude Haiku 5.5 runs A, B and C, and Gemma 4 31B passes 1 and 2, one call per question, the pilot's settings. Questions V0001 onward (validation-b3/draw.mjs over gen/hard.mjs), excluded from any later set.",
+   "question_major": {
+    "order_file": "questions/validation-order.json",
+    "max_questions_in_flight": 6,
+    "billed_tries_reserved_per_call": 3,
+    "concurrency_per_model_endpoint": 4,
+    "note": "As the pilot: questions in the fixed stratified order; each question reserves its whole worst case before it starts; at the cap no new question starts."
+   }
+  }
+ },
+ "program_system_prompt": "Write one self-contained Python 3 program that computes the answer to the question. Use only the Python standard library. The program must print only the final answer, on a single line, in the form the question asks for, and nothing else. It gets no input, no network and no files, and must finish within 20 seconds. Reply with the program in one ```python code block.",
+ "_program_prompt_note": "The program checker sees the question only, never any paid answer. Its program is run in the sandbox (lib/sandbox.mjs, lib/sandbox.sb, lib/sandbox_run.py); the last non-empty line of its output is the answer, read by grader v2. No program, a crash, a timeout, the memory or output limit, or unreadable output is 'no verdict'."
+}

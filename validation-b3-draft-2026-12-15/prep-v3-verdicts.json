@@ -1,0 +1,1378 @@
+{
+ "made_at": "2026-12-15T18:12:53.212Z",
+ "draft": "v3 (verdicts)",
+ "labels": {
+  "measured": "pilot inputs (prep-v3.json)",
+  "assumption": "k, and the correlations between statistics",
+  "projection": "the chances below"
+ },
+ "method": "100,000 draws per cell from a normal model of the six statistics at 3,200 questions (pilot standard errors); one-sided normal p-values; Holm across X1-X6 for each claim type at 0.025, as in the analysis; then the two verdicts. The bootstrap p-values of the real analysis are approximated by normal ones.",
+ "correlations": {
+  "main": "0.7 among the detection statistics (X3, X4, X6), 0.5 among the correction statistics (X1, X2, X5), 0 between the blocks",
+  "low": "0.4 among detection",
+  "high": "0.9 among detection"
+ },
+ "main": {
+  "k=0%": {
+   "mean": {
+    "X1": 0.6061,
+    "X2": 0.6061,
+    "X5": 1.818,
+    "X3": 0.03819,
+    "X4": 0.04597,
+    "X6": 11.36
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   }
+  },
+  "k=25%": {
+   "mean": {
+    "X1": 0.4545,
+    "X2": 0.4545,
+    "X5": 1.667,
+    "X3": 0.02865,
+    "X4": 0.03642,
+    "X6": 8.523
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   }
+  },
+  "k=50%": {
+   "mean": {
+    "X1": 0.303,
+    "X2": 0.303,
+    "X5": 1.515,
+    "X3": 0.0191,
+    "X4": 0.02688,
+    "X6": 5.682
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.962,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.001,
+    "inconclusive": 0.037
+   },
+   "correction": {
+    "cross-model advantage": 0.998,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.002
+   }
+  },
+  "k=75%": {
+   "mean": {
+    "X1": 0.1515,
+    "X2": 0.1515,
+    "X5": 1.364,
+    "X3": 0.009549,
+    "X4": 0.01733,
+    "X6": 2.841
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.472,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.145,
+    "inconclusive": 0.383
+   },
+   "correction": {
+    "cross-model advantage": 0.986,
+    "same-model advantage": 0,
+    "mixed": 0.001,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.013
+   }
+  },
+  "k=100%": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X5": 1.212,
+    "X3": 0,
+    "X4": 0.007778,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.062,
+    "same-model advantage": 0.008,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.692,
+    "inconclusive": 0.238
+   },
+   "correction": {
+    "cross-model advantage": 0.947,
+    "same-model advantage": 0.003,
+    "mixed": 0.005,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.045
+   }
+  }
+ },
+ "detectionCorrelationLow": {
+  "k=0%": {
+   "mean": {
+    "X1": 0.6061,
+    "X2": 0.6061,
+    "X5": 1.818,
+    "X3": 0.03819,
+    "X4": 0.04597,
+    "X6": 11.36
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   }
+  },
+  "k=25%": {
+   "mean": {
+    "X1": 0.4545,
+    "X2": 0.4545,
+    "X5": 1.667,
+    "X3": 0.02865,
+    "X4": 0.03642,
+    "X6": 8.523
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   }
+  },
+  "k=50%": {
+   "mean": {
+    "X1": 0.303,
+    "X2": 0.303,
+    "X5": 1.515,
+    "X3": 0.0191,
+    "X4": 0.02688,
+    "X6": 5.682
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.981,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.001,
+    "inconclusive": 0.018
+   },
+   "correction": {
+    "cross-model advantage": 0.998,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.002
+   }
+  },
+  "k=75%": {
+   "mean": {
+    "X1": 0.1515,
+    "X2": 0.1515,
+    "X5": 1.364,
+    "X3": 0.009549,
+    "X4": 0.01733,
+    "X6": 2.841
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.543,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.123,
+    "inconclusive": 0.335
+   },
+   "correction": {
+    "cross-model advantage": 0.986,
+    "same-model advantage": 0,
+    "mixed": 0.001,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.012
+   }
+  },
+  "k=100%": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X5": 1.212,
+    "X3": 0,
+    "X4": 0.007778,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.067,
+    "same-model advantage": 0.008,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.674,
+    "inconclusive": 0.251
+   },
+   "correction": {
+    "cross-model advantage": 0.947,
+    "same-model advantage": 0.003,
+    "mixed": 0.004,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.045
+   }
+  }
+ },
+ "detectionCorrelationHigh": {
+  "k=0%": {
+   "mean": {
+    "X1": 0.6061,
+    "X2": 0.6061,
+    "X5": 1.818,
+    "X3": 0.03819,
+    "X4": 0.04597,
+    "X6": 11.36
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   }
+  },
+  "k=25%": {
+   "mean": {
+    "X1": 0.4545,
+    "X2": 0.4545,
+    "X5": 1.667,
+    "X3": 0.02865,
+    "X4": 0.03642,
+    "X6": 8.523
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   }
+  },
+  "k=50%": {
+   "mean": {
+    "X1": 0.303,
+    "X2": 0.303,
+    "X5": 1.515,
+    "X3": 0.0191,
+    "X4": 0.02688,
+    "X6": 5.682
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.949,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.001,
+    "inconclusive": 0.05
+   },
+   "correction": {
+    "cross-model advantage": 0.998,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.002
+   }
+  },
+  "k=75%": {
+   "mean": {
+    "X1": 0.1515,
+    "X2": 0.1515,
+    "X5": 1.364,
+    "X3": 0.009549,
+    "X4": 0.01733,
+    "X6": 2.841
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.421,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.153,
+    "inconclusive": 0.426
+   },
+   "correction": {
+    "cross-model advantage": 0.987,
+    "same-model advantage": 0,
+    "mixed": 0.001,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.012
+   }
+  },
+  "k=100%": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X5": 1.212,
+    "X3": 0,
+    "X4": 0.007778,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.06,
+    "same-model advantage": 0.006,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.703,
+    "inconclusive": 0.231
+   },
+   "correction": {
+    "cross-model advantage": 0.947,
+    "same-model advantage": 0.003,
+    "mixed": 0.005,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.045
+   }
+  }
+ },
+ "gemmaBenefitHalved": {
+  "k=0%": {
+   "mean": {
+    "X1": 0.6061,
+    "X2": 0.6061,
+    "X5": 1.818,
+    "X3": 0.0191,
+    "X4": 0.02299,
+    "X6": 5.682
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.96,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.001,
+    "inconclusive": 0.039
+   },
+   "correction": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   }
+  },
+  "k=25%": {
+   "mean": {
+    "X1": 0.4545,
+    "X2": 0.4545,
+    "X5": 1.667,
+    "X3": 0.01432,
+    "X4": 0.01821,
+    "X6": 4.261
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.766,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.019,
+    "inconclusive": 0.216
+   },
+   "correction": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   }
+  },
+  "k=50%": {
+   "mean": {
+    "X1": 0.303,
+    "X2": 0.303,
+    "X5": 1.515,
+    "X3": 0.009549,
+    "X4": 0.01344,
+    "X6": 2.841
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.393,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.148,
+    "inconclusive": 0.459
+   },
+   "correction": {
+    "cross-model advantage": 0.997,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.003
+   }
+  },
+  "k=75%": {
+   "mean": {
+    "X1": 0.1515,
+    "X2": 0.1515,
+    "X5": 1.364,
+    "X3": 0.004774,
+    "X4": 0.008663,
+    "X6": 1.42
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.117,
+    "same-model advantage": 0.001,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.483,
+    "inconclusive": 0.399
+   },
+   "correction": {
+    "cross-model advantage": 0.986,
+    "same-model advantage": 0,
+    "mixed": 0.001,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.013
+   }
+  },
+  "k=100%": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X5": 1.212,
+    "X3": 0,
+    "X4": 0.003889,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.024,
+    "same-model advantage": 0.007,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.708,
+    "inconclusive": 0.26
+   },
+   "correction": {
+    "cross-model advantage": 0.947,
+    "same-model advantage": 0.003,
+    "mixed": 0.005,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.045
+   }
+  }
+ },
+ "standardErrors125": {
+  "k=0%": {
+   "mean": {
+    "X1": 0.6061,
+    "X2": 0.6061,
+    "X5": 1.818,
+    "X3": 0.03819,
+    "X4": 0.04597,
+    "X6": 11.36
+   },
+   "se": {
+    "X1": 0.4245,
+    "X2": 0.1894,
+    "X5": 0.3525,
+    "X3": 0.008684,
+    "X4": 0.009501,
+    "X6": 1.709
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 0.998,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.002
+   }
+  },
+  "k=25%": {
+   "mean": {
+    "X1": 0.4545,
+    "X2": 0.4545,
+    "X5": 1.667,
+    "X3": 0.02865,
+    "X4": 0.03642,
+    "X6": 8.523
+   },
+   "se": {
+    "X1": 0.4245,
+    "X2": 0.1894,
+    "X5": 0.3525,
+    "X3": 0.008684,
+    "X4": 0.009501,
+    "X6": 1.709
+   },
+   "detection": {
+    "cross-model advantage": 0.994,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.006
+   },
+   "correction": {
+    "cross-model advantage": 0.99,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.01
+   }
+  },
+  "k=50%": {
+   "mean": {
+    "X1": 0.303,
+    "X2": 0.303,
+    "X5": 1.515,
+    "X3": 0.0191,
+    "X4": 0.02688,
+    "X6": 5.682
+   },
+   "se": {
+    "X1": 0.4245,
+    "X2": 0.1894,
+    "X5": 0.3525,
+    "X3": 0.008684,
+    "X4": 0.009501,
+    "X6": 1.709
+   },
+   "detection": {
+    "cross-model advantage": 0.826,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.001,
+    "inconclusive": 0.173
+   },
+   "correction": {
+    "cross-model advantage": 0.962,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.037
+   }
+  },
+  "k=75%": {
+   "mean": {
+    "X1": 0.1515,
+    "X2": 0.1515,
+    "X5": 1.364,
+    "X3": 0.009549,
+    "X4": 0.01733,
+    "X6": 2.841
+   },
+   "se": {
+    "X1": 0.4245,
+    "X2": 0.1894,
+    "X5": 0.3525,
+    "X3": 0.008684,
+    "X4": 0.009501,
+    "X6": 1.709
+   },
+   "detection": {
+    "cross-model advantage": 0.299,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.06,
+    "inconclusive": 0.641
+   },
+   "correction": {
+    "cross-model advantage": 0.897,
+    "same-model advantage": 0.001,
+    "mixed": 0.001,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.102
+   }
+  },
+  "k=100%": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X5": 1.212,
+    "X3": 0,
+    "X4": 0.007778,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.4245,
+    "X2": 0.1894,
+    "X5": 0.3525,
+    "X3": 0.008684,
+    "X4": 0.009501,
+    "X6": 1.709
+   },
+   "detection": {
+    "cross-model advantage": 0.041,
+    "same-model advantage": 0.008,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.224,
+    "inconclusive": 0.728
+   },
+   "correction": {
+    "cross-model advantage": 0.787,
+    "same-model advantage": 0.006,
+    "mixed": 0.002,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.205
+   }
+  }
+ },
+ "correctionSecondGemmaPassAddsNothing": {
+  "k=0%": {
+   "mean": {
+    "X1": 0.6061,
+    "X2": 0.6061,
+    "X5": 0.6061,
+    "X3": 0.03819,
+    "X4": 0.04597,
+    "X6": 11.36
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 0.951,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.049
+   }
+  },
+  "k=25%": {
+   "mean": {
+    "X1": 0.4545,
+    "X2": 0.4545,
+    "X5": 0.4545,
+    "X3": 0.02865,
+    "X4": 0.03642,
+    "X6": 8.523
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 0.748,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.252
+   }
+  },
+  "k=50%": {
+   "mean": {
+    "X1": 0.303,
+    "X2": 0.303,
+    "X5": 0.303,
+    "X3": 0.0191,
+    "X4": 0.02688,
+    "X6": 5.682
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.958,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.001,
+    "inconclusive": 0.041
+   },
+   "correction": {
+    "cross-model advantage": 0.366,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.634
+   }
+  },
+  "k=75%": {
+   "mean": {
+    "X1": 0.1515,
+    "X2": 0.1515,
+    "X5": 0.1515,
+    "X3": 0.009549,
+    "X4": 0.01733,
+    "X6": 2.841
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.45,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.146,
+    "inconclusive": 0.404
+   },
+   "correction": {
+    "cross-model advantage": 0.08,
+    "same-model advantage": 0.002,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.918
+   }
+  },
+  "k=100%": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X5": 0,
+    "X3": 0,
+    "X4": 0.007778,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.056,
+    "same-model advantage": 0.008,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.692,
+    "inconclusive": 0.244
+   },
+   "correction": {
+    "cross-model advantage": 0.012,
+    "same-model advantage": 0.011,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.977
+   }
+  }
+ },
+ "correctionEffectsHalved": {
+  "k=0%": {
+   "mean": {
+    "X1": 0.303,
+    "X2": 0.303,
+    "X5": 0.9091,
+    "X3": 0.03819,
+    "X4": 0.04597,
+    "X6": 11.36
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 0.821,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.179
+   }
+  },
+  "k=25%": {
+   "mean": {
+    "X1": 0.2273,
+    "X2": 0.2273,
+    "X5": 0.8333,
+    "X3": 0.02865,
+    "X4": 0.03642,
+    "X6": 8.523
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 0.728,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.271
+   }
+  },
+  "k=50%": {
+   "mean": {
+    "X1": 0.1515,
+    "X2": 0.1515,
+    "X5": 0.7576,
+    "X3": 0.0191,
+    "X4": 0.02688,
+    "X6": 5.682
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.957,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.001,
+    "inconclusive": 0.042
+   },
+   "correction": {
+    "cross-model advantage": 0.598,
+    "same-model advantage": 0.001,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.401
+   }
+  },
+  "k=75%": {
+   "mean": {
+    "X1": 0.07576,
+    "X2": 0.07576,
+    "X5": 0.6818,
+    "X3": 0.009549,
+    "X4": 0.01733,
+    "X6": 2.841
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.459,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.147,
+    "inconclusive": 0.394
+   },
+   "correction": {
+    "cross-model advantage": 0.438,
+    "same-model advantage": 0.003,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.558
+   }
+  },
+  "k=100%": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X5": 0.6061,
+    "X3": 0,
+    "X4": 0.007778,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.058,
+    "same-model advantage": 0.007,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.692,
+    "inconclusive": 0.243
+   },
+   "correction": {
+    "cross-model advantage": 0.318,
+    "same-model advantage": 0.008,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.674
+   }
+  }
+ },
+ "correctionBoth": {
+  "k=0%": {
+   "mean": {
+    "X1": 0.303,
+    "X2": 0.303,
+    "X5": 0.303,
+    "X3": 0.03819,
+    "X4": 0.04597,
+    "X6": 11.36
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 0.388,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.612
+   }
+  },
+  "k=25%": {
+   "mean": {
+    "X1": 0.2273,
+    "X2": 0.2273,
+    "X5": 0.2273,
+    "X3": 0.02865,
+    "X4": 0.03642,
+    "X6": 8.523
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 1,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0
+   },
+   "correction": {
+    "cross-model advantage": 0.224,
+    "same-model advantage": 0.001,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.775
+   }
+  },
+  "k=50%": {
+   "mean": {
+    "X1": 0.1515,
+    "X2": 0.1515,
+    "X5": 0.1515,
+    "X3": 0.0191,
+    "X4": 0.02688,
+    "X6": 5.682
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.954,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.001,
+    "inconclusive": 0.045
+   },
+   "correction": {
+    "cross-model advantage": 0.104,
+    "same-model advantage": 0.002,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.894
+   }
+  },
+  "k=75%": {
+   "mean": {
+    "X1": 0.07576,
+    "X2": 0.07576,
+    "X5": 0.07576,
+    "X3": 0.009549,
+    "X4": 0.01733,
+    "X6": 2.841
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.447,
+    "same-model advantage": 0,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.148,
+    "inconclusive": 0.405
+   },
+   "correction": {
+    "cross-model advantage": 0.035,
+    "same-model advantage": 0.004,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.961
+   }
+  },
+  "k=100%": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X5": 0,
+    "X3": 0,
+    "X4": 0.007778,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.056,
+    "same-model advantage": 0.007,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.697,
+    "inconclusive": 0.24
+   },
+   "correction": {
+    "cross-model advantage": 0.012,
+    "same-model advantage": 0.012,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.977
+   }
+  }
+ },
+ "allEquivalent": {
+  "note": "every true difference zero: cross-model and same-model collaboration truly equivalent on every dimension",
+  "main": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X3": 0,
+    "X4": 0,
+    "X5": 0,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.3396,
+    "X2": 0.1515,
+    "X5": 0.282,
+    "X3": 0.006947,
+    "X4": 0.007601,
+    "X6": 1.368
+   },
+   "detection": {
+    "cross-model advantage": 0.01,
+    "same-model advantage": 0.01,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.712,
+    "inconclusive": 0.268
+   },
+   "correction": {
+    "cross-model advantage": 0.012,
+    "same-model advantage": 0.012,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.976
+   }
+  },
+  "standardErrors125": {
+   "mean": {
+    "X1": 0,
+    "X2": 0,
+    "X3": 0,
+    "X4": 0,
+    "X5": 0,
+    "X6": 0
+   },
+   "se": {
+    "X1": 0.4245,
+    "X2": 0.1894,
+    "X5": 0.3525,
+    "X3": 0.008684,
+    "X4": 0.009501,
+    "X6": 1.709
+   },
+   "detection": {
+    "cross-model advantage": 0.01,
+    "same-model advantage": 0.01,
+    "mixed": 0,
+    "no practically meaningful advantage": 0.225,
+    "inconclusive": 0.755
+   },
+   "correction": {
+    "cross-model advantage": 0.011,
+    "same-model advantage": 0.012,
+    "mixed": 0,
+    "no practically meaningful advantage": 0,
+    "inconclusive": 0.977
+   }
+  }
+ }
+}

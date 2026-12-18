@@ -1,0 +1,6270 @@
+{
+ "provenance": {
+  "source": "gpt-oss-20b@groq",
+  "config": {
+   "enabled": true,
+   "family": "OpenAI",
+   "provider": "openrouter",
+   "model": "openai/gpt-oss-20b",
+   "version": "openai/gpt-oss-20b",
+   "endpoint": "groq",
+   "expected_host": "Groq",
+   "quantization": "unknown (Groq doesn't state it)",
+   "price_per_1M_at_round4": {
+    "in": 0.17,
+    "out": 0.36
+   }
+  },
+  "live": {
+   "quantization": "unknown",
+   "endpoint_status": 0,
+   "max_completion_tokens": 65536,
+   "context_length": 131072,
+   "price_per_1M": {
+    "in": 0.16999999999999998,
+    "out": 0.36
+   }
+  },
+  "read_at": "2026-12-14T06:34:42.788Z",
+  "base": "https://openrouter.ai/api/v1",
+  "run_label": null,
+  "request": {
+   "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+   "max_tokens": 9000,
+   "temperature": 0.7,
+   "stream": true,
+   "stream_options": {
+    "include_usage": true
+   },
+   "unset": [],
+   "not_sent": {
+    "reasoning": "provider default, as in round 4",
+    "reasoning_effort": "provider default, as in round 4",
+    "seed": "not set, as in round 4",
+    "top_p": "provider default",
+    "response_format": "none (round 4 json_mode false)"
+   },
+   "strict": true
+  },
+  "harness": {
+   "router_sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+   "config_sha256": "483c0e89a236fbda6c4ff5d284de749781b8058aa272f9d3175a7f278d277511",
+   "run_sha256": "9396ad75903ff6fcf1753de5ba1d2326263aae592ec792c37cbfa0fb7f9fdacb",
+   "extract2_sha256": "7cb190aafdd38b1d00072124bc787f22737fa17db2e70a9d1fa5b6163ac45f83"
+  },
+  "questions_sha256": "8bf80da7a9ad362f624b1711153abb9674a6828f9d853a3758b34acbf41c5c9a"
+ },
+ "set": "pilot",
+ "pass": 1,
+ "started": "2026-12-14T06:34:42.789Z",
+ "answers": {
+  "H001": {
+   "answer": "Yes",
+   "answer_from": "whole reply",
+   "answer_pinned": "Yes",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797230084-R83DX7WowcdOYN2CoFom",
+   "finish_reason": "stop",
+   "tokens_in": 342,
+   "tokens_out": 114,
+   "tokens_reasoning": 104,
+   "tokens_exact": true,
+   "secs": 1.2,
+   "list_cost_usd": 0.00009918,
+   "billed_usd": 0.00009918,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H001|1|9dc7b466"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00009918,
+   "text_end": "Yes"
+  },
+  "H002": {
+   "answer": "YES",
+   "answer_from": "whole reply",
+   "answer_pinned": "YES",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797230094-jDGw6qWL4UJF9dpbNx5O",
+   "finish_reason": "stop",
+   "tokens_in": 198,
+   "tokens_out": 4061,
+   "tokens_reasoning": 4051,
+   "tokens_exact": true,
+   "secs": 4.7,
+   "list_cost_usd": 0.00149562,
+   "billed_usd": 0.00149562,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H002|2|dbafa9ec"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00149562,
+   "text_end": "YES"
+  },
+  "H003": {
+   "answer": "6",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "6",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797230094-dKHKNhMJYGf0OLe5XSdD",
+   "finish_reason": "stop",
+   "tokens_in": 1048,
+   "tokens_out": 4273,
+   "tokens_reasoning": 4260,
+   "tokens_exact": true,
+   "secs": 4.9,
+   "list_cost_usd": 0.00171644,
+   "billed_usd": 0.00171644,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H003|1|3d2f3178"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00171644,
+   "text_end": "ANSWER: 6"
+  },
+  "H005": {
+   "answer": "unknown",
+   "answer_from": "whole reply",
+   "answer_pinned": "unknown",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797230099-FZBEY6UhTScwQmaYiikO",
+   "finish_reason": "stop",
+   "tokens_in": 1261,
+   "tokens_out": 3552,
+   "tokens_reasoning": 3542,
+   "tokens_exact": true,
+   "secs": 4.2,
+   "list_cost_usd": 0.0014930899999999999,
+   "billed_usd": 0.00149309,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H005|1|1ff11626"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00149309,
+   "text_end": "unknown"
+  },
+  "H004": {
+   "answer": "26/27",
+   "answer_from": "whole reply",
+   "answer_pinned": "26/27",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797230098-rMT7MHCUCQB8yXbVAAww",
+   "finish_reason": "stop",
+   "tokens_in": 202,
+   "tokens_out": 6058,
+   "tokens_reasoning": 6046,
+   "tokens_exact": true,
+   "secs": 7.2,
+   "list_cost_usd": 0.0022152200000000004,
+   "billed_usd": 0.00221522,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H004|1|ac638d3b"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00221522,
+   "text_end": "26/27"
+  },
+  "H006": {
+   "answer": "24",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "24",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797230122-OJFxCcwGO6BLnblZZo10",
+   "finish_reason": "stop",
+   "tokens_in": 153,
+   "tokens_out": 8083,
+   "tokens_reasoning": 8070,
+   "tokens_exact": true,
+   "secs": 9.1,
+   "list_cost_usd": 0.0029358900000000005,
+   "billed_usd": 0.00293589,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H006|3|66c76140"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00293589,
+   "text_end": "ANSWER: 24"
+  },
+  "H007": {
+   "answer": "A",
+   "answer_from": "whole reply",
+   "answer_pinned": "A",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797230135-V75MNerPpIsJnCEnTfxH",
+   "finish_reason": "stop",
+   "tokens_in": 312,
+   "tokens_out": 684,
+   "tokens_reasoning": 674,
+   "tokens_exact": true,
+   "secs": 1,
+   "list_cost_usd": 0.00029927999999999997,
+   "billed_usd": 0.00029928,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H007|1|0d671830"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00029928,
+   "text_end": "A"
+  },
+  "H008": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H008|3|c0e3dc2a"
+   }
+  },
+  "H009": {
+   "answer": "G",
+   "answer_from": "whole reply",
+   "answer_pinned": "G",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797230399-HkOGKqknRAu9SmmHLUwa",
+   "finish_reason": "stop",
+   "tokens_in": 461,
+   "tokens_out": 2498,
+   "tokens_reasoning": 2488,
+   "tokens_exact": true,
+   "secs": 3,
+   "list_cost_usd": 0.00097765,
+   "billed_usd": 0.00097765,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H009|1|5dede136"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00097765,
+   "text_end": "G"
+  },
+  "H010": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H010|3|8703d7f8"
+   }
+  },
+  "H011": {
+   "answer": "unknown",
+   "answer_from": "whole reply",
+   "answer_pinned": "unknown",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797230636-xR8vwEZknSMvRzt3M0e6",
+   "finish_reason": "stop",
+   "tokens_in": 1961,
+   "tokens_out": 4839,
+   "tokens_reasoning": 4829,
+   "tokens_exact": true,
+   "secs": 5.4,
+   "list_cost_usd": 0.0020754099999999998,
+   "billed_usd": 0.00207541,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H011|2|8cbb715d"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00207541,
+   "text_end": "unknown"
+  },
+  "H012": {
+   "answer": "36",
+   "answer_from": "whole reply",
+   "answer_pinned": "36",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797231015-Rx1MLFD539pT9ETJTIjT",
+   "finish_reason": "stop",
+   "tokens_in": 164,
+   "tokens_out": 4656,
+   "tokens_reasoning": 4646,
+   "tokens_exact": true,
+   "secs": 5.3,
+   "list_cost_usd": 0.00170404,
+   "billed_usd": 0.00170404,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H012|1|217daecc"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00170404,
+   "text_end": "36"
+  },
+  "H013": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H013|3|e40b995b"
+   }
+  },
+  "H014": {
+   "answer": "940",
+   "answer_from": "boxed",
+   "answer_pinned": "940",
+   "answer_pinned_from": "boxed",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797231244-Hy6eW0EAWsVrOR7dy9Lh",
+   "finish_reason": "stop",
+   "tokens_in": 230,
+   "tokens_out": 6727,
+   "tokens_reasoning": 6013,
+   "tokens_exact": true,
+   "secs": 7.4,
+   "list_cost_usd": 0.00246082,
+   "billed_usd": 0.00246082,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H014|1|98ff9966"
+   },
+   "from": "boxed",
+   "costUSD": 0.00246082,
+   "text_end": "), \\qquad \n\\beta  = 2\\arcsin\\!\\left(\\frac{b}{2(a+b)}\\right).\n\\]\n\nWith \\(x=\\frac{a}{a+b}\\) we have  \n\n\\[\n\\sin\\frac{\\alpha}{2}=\\frac{x}{2}, \\qquad\n\\sin\\frac{\\beta}{2}=\\frac{1-x}{2},\n\\]\n\nso  \n\n\\[\n\\alpha=2\\arcsin\\!\\left(\\frac{x}{2}\\right),\\qquad \n\\beta=2\\arcsin\\!\\left(\\frac{1-x}{2}\\right).\n\\]\n\nThe condition for a cyclic polygon is  \n\n\\[\nm\\alpha+n\\beta = 2\\pi .\n\\tag{1}\n\\]\n\nDefine  \n\n\\[\nf(x)=m\\,2\\arcsin\\!\\left(\\frac{x}{2}\\right)+n\\,2\\arcsin\\!\\left(\\frac{1-x}{2}\\right),\\qquad 0<x<1 .\n\\]\n\n\\(f\\) is continuous.  Its values at the endpoints are  \n\n\\[\nf(0)=n\\frac{\\pi}{3}, \\qquad f(1)=m\\frac{\\pi}{3}.\n\\]\n\nIf \\(m>n\\) then \\(f(0)<f(1)\\) and \\(f\\) is increasing;  \nif \\(m<n\\) then \\(f(0)>f(1)\\) and \\(f\\) is decreasing.  \nThus \\(f(x)\\) takes every value between \\(f(0)\\) and \\(f(1)\\) exactly once.\n\nEquation (1) has a solution \\(x\\in(0,1)\\) **iff**\n\n\\[\n\\min\\!\\left(\\frac{m\\pi}{3},\\,\\frac{n\\pi}{3}\\right) < 2\\pi < \\max\\!\\left(\\frac{m\\pi}{3},\\,\\frac{n\\pi}{3}\\right),\n\\]\n\nwhich reduces to\n\n\\[\n\\min(m,n) < 6 < \\max(m,n).\n\\]\n\nHence one of \\(m,n\\) must be less than \\(6\\) and the other greater than \\(6\\); equality \\(m=6\\) or \\(n=6\\) gives the value \\(2\\pi\\) only at the endpoints \\(x=0,1\\) and therefore no admissible polygon.\n\nNumbers \\(<6\\): \\(1,2,3,4,5\\)  (5 choices).  \nNumbers \\(>6\\): \\(7,8,\\dots,100\\)  (94 choices).\n\nOrdered pairs with one small and one large number:\n\n\\[\n5\\times 94 + 94\\times 5 = 2\\cdot5\\cdot94 = 940.\n\\]\n\nTherefore, the number of admissible ordered pairs \\((m,n)\\) is  \n\n\\[\n\\boxed{940}\n\\]"
+  },
+  "H015": {
+   "answer": "0",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "0",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797231768-y77DGSvHM13aVXMx06az",
+   "finish_reason": "stop",
+   "tokens_in": 2318,
+   "tokens_out": 5776,
+   "tokens_reasoning": 5763,
+   "tokens_exact": true,
+   "secs": 6.5,
+   "list_cost_usd": 0.00247342,
+   "billed_usd": 0.00247342,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H015|3|8a28fa37"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00247342,
+   "text_end": "ANSWER: 0"
+  },
+  "H016": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H016|3|f12045c5"
+   }
+  },
+  "H017": {
+   "answer": "A",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "A",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797232179-AYlTahlhvqr8lueHE5lj",
+   "finish_reason": "stop",
+   "tokens_in": 334,
+   "tokens_out": 198,
+   "tokens_reasoning": 186,
+   "tokens_exact": true,
+   "secs": 0.5,
+   "list_cost_usd": 0.00012806,
+   "billed_usd": 0.00012806,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H017|1|9058ddc4"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00012806,
+   "text_end": "ANSWER: A"
+  },
+  "H018": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H018|3|441d9234"
+   }
+  },
+  "H019": {
+   "answer": "B",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "B",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797232935-Mf1AqdmwNGCmsCWqF1Zj",
+   "finish_reason": "stop",
+   "tokens_in": 3860,
+   "tokens_out": 6824,
+   "tokens_reasoning": 6812,
+   "tokens_exact": true,
+   "secs": 7.5,
+   "list_cost_usd": 0.0031128399999999995,
+   "billed_usd": 0.00280564,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H019|3|99a6b96f"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00280564,
+   "text_end": "ANSWER: B"
+  },
+  "H020": {
+   "answer": "\\frac{2-\\sqrt3}{8}",
+   "answer_from": "math block",
+   "answer_pinned": "\\frac{2-\\sqrt3}{8}",
+   "answer_pinned_from": "math block",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797232959-4giJEQqXT8eW6HWxwA6Z",
+   "finish_reason": "stop",
+   "tokens_in": 193,
+   "tokens_out": 8558,
+   "tokens_reasoning": 8374,
+   "tokens_exact": true,
+   "secs": 9.6,
+   "list_cost_usd": 0.00311369,
+   "billed_usd": 0.00311369,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H020|1|14c0bd92"
+   },
+   "from": "math block",
+   "costUSD": 0.00311369,
+   "text_end": "-1/8\n\nThe minimum value –1/8 is obtained only when the four numbers come in two opposite pairs of equal magnitude.  Up to an overall sign change and cyclic permutation, the quadruples are\n\n\\[\n(a,b,c,d)=(p,\\,-p,\\,-r,\\,r)\n\\]\n\nor any cyclic shift of this pattern, where\n\n\\[\np^2=\\frac{2+\\sqrt3}{8},\\qquad r^2=\\frac{2-\\sqrt3}{8}\n\\]\n\n(or with \\(p\\) and \\(r\\) interchanged).  For these values \\((a-b)(b-c)(c-d)(d-a)=-\\frac18\\), and no other real quadruple with \\(a^2+b^2+c^2+d^2=1\\) achieves a smaller value."
+  },
+  "H021": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H021|3|7f66cdc8"
+   }
+  },
+  "H022": {
+   "answer": "420",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "420",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797233516-wESnhSdGg6WxsgQWvQiD",
+   "finish_reason": "stop",
+   "tokens_in": 140,
+   "tokens_out": 1357,
+   "tokens_reasoning": 1344,
+   "tokens_exact": true,
+   "secs": 1.8,
+   "list_cost_usd": 0.0005123199999999999,
+   "billed_usd": 0.00051232,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H022|1|6b57b920"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00051232,
+   "text_end": "ANSWER: 420"
+  },
+  "H023": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H023|3|6ada3b17"
+   }
+  },
+  "H024": {
+   "answer": "7",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "7",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797246259-BwbRDYzKP42SMrTuLDCl",
+   "finish_reason": "stop",
+   "tokens_in": 172,
+   "tokens_out": 1128,
+   "tokens_reasoning": 1115,
+   "tokens_exact": true,
+   "secs": 2.2,
+   "list_cost_usd": 0.00043532,
+   "billed_usd": 0.00043532,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H024|2|5eacf704"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00043532,
+   "text_end": "ANSWER: 7"
+  },
+  "H027": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 6,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H027|6|e53eefd4"
+   }
+  },
+  "H026": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 6,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H026|6|b3f94933"
+   }
+  },
+  "H028": {
+   "answer": "30",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "30",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797257454-CrGIsNKhfXEeG2yyCWvS",
+   "finish_reason": "stop",
+   "tokens_in": 173,
+   "tokens_out": 7200,
+   "tokens_reasoning": 7187,
+   "tokens_exact": true,
+   "secs": 8.4,
+   "list_cost_usd": 0.00262141,
+   "billed_usd": 0.00262141,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H028|1|416c2e3b"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00262141,
+   "text_end": "ANSWER: 30"
+  },
+  "H025": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H025|3|eed4ba5c"
+   }
+  },
+  "H029": {
+   "answer": "2",
+   "answer_from": "whole reply",
+   "answer_pinned": "2",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797259472-nQ1z3x5szVhrsteP71fs",
+   "finish_reason": "stop",
+   "tokens_in": 1438,
+   "tokens_out": 1695,
+   "tokens_reasoning": 1685,
+   "tokens_exact": true,
+   "secs": 2.4,
+   "list_cost_usd": 0.0008546599999999998,
+   "billed_usd": 0.00085466,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H029|1|7363e9da"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00085466,
+   "text_end": "2"
+  },
+  "H030": {
+   "answer": "2",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "2",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797259633-dYETGNqjliVNBMK6nRsT",
+   "finish_reason": "stop",
+   "tokens_in": 179,
+   "tokens_out": 6799,
+   "tokens_reasoning": 6786,
+   "tokens_exact": true,
+   "secs": 7.9,
+   "list_cost_usd": 0.0024780699999999998,
+   "billed_usd": 0.00247807,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H030|3|ce7e59b8"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00247807,
+   "text_end": "ANSWER: 2"
+  },
+  "H031": {
+   "answer": "187",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "187",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797259957-eUj5MmYvMQ4YlhxYOLoF",
+   "finish_reason": "stop",
+   "tokens_in": 518,
+   "tokens_out": 4498,
+   "tokens_reasoning": 4485,
+   "tokens_exact": true,
+   "secs": 5.4,
+   "list_cost_usd": 0.00170734,
+   "billed_usd": 0.00170734,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H031|1|a82ab683"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00170734,
+   "text_end": "ANSWER: 187"
+  },
+  "H032": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H032|3|c0db0300"
+   }
+  },
+  "H033": {
+   "answer": "C",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "C",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797260548-THWWzrKMUU6LGNHks7tQ",
+   "finish_reason": "stop",
+   "tokens_in": 1309,
+   "tokens_out": 1269,
+   "tokens_reasoning": 1257,
+   "tokens_exact": true,
+   "secs": 1.8,
+   "list_cost_usd": 0.0006793699999999999,
+   "billed_usd": 0.00067937,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H033|1|4ba63e4d"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00067937,
+   "text_end": "Answer: C"
+  },
+  "H034": {
+   "answer": "36",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "36",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797260694-7dSWcUaQrSnUs5C5A2nX",
+   "finish_reason": "stop",
+   "tokens_in": 192,
+   "tokens_out": 1661,
+   "tokens_reasoning": 1648,
+   "tokens_exact": true,
+   "secs": 2.3,
+   "list_cost_usd": 0.0006305999999999999,
+   "billed_usd": 0.0006306,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H034|1|d3d0d60b"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.0006306,
+   "text_end": "Answer: 36"
+  },
+  "H035": {
+   "answer": "108",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "108",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797261627-D6HUFNL3StDUJ1FrxWbo",
+   "finish_reason": "stop",
+   "tokens_in": 2704,
+   "tokens_out": 5957,
+   "tokens_reasoning": 5944,
+   "tokens_exact": true,
+   "secs": 7,
+   "list_cost_usd": 0.0026041999999999997,
+   "billed_usd": 0.0026042,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H035|2|041c16e4"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.0026042,
+   "text_end": "ANSWER: 108"
+  },
+  "H036": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H036|3|70fd1c50"
+   }
+  },
+  "H037": {
+   "answer": "Yes",
+   "answer_from": "whole reply",
+   "answer_pinned": "Yes",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797261833-s0DO5VDEeKPwdsLbylj4",
+   "finish_reason": "stop",
+   "tokens_in": 289,
+   "tokens_out": 438,
+   "tokens_reasoning": 428,
+   "tokens_exact": true,
+   "secs": 1,
+   "list_cost_usd": 0.00020681,
+   "billed_usd": 0.00020681,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H037|1|ce7f41f8"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00020681,
+   "text_end": "Yes"
+  },
+  "H038": {
+   "answer": "4040",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "4040",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797261932-cOV3pGKVpK1HbeNDEUbN",
+   "finish_reason": "stop",
+   "tokens_in": 207,
+   "tokens_out": 8438,
+   "tokens_reasoning": 8424,
+   "tokens_exact": true,
+   "secs": 9.4,
+   "list_cost_usd": 0.0030728699999999997,
+   "billed_usd": 0.00307287,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H038|1|dba2e024"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00307287,
+   "text_end": "ANSWER: 4040"
+  },
+  "H039": {
+   "answer": "14",
+   "answer_from": "whole reply",
+   "answer_pinned": "14",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797262056-meUOy6f3yEqztx6wCUlC",
+   "finish_reason": "stop",
+   "tokens_in": 959,
+   "tokens_out": 7406,
+   "tokens_reasoning": 7396,
+   "tokens_exact": true,
+   "secs": 8.5,
+   "list_cost_usd": 0.0028291899999999997,
+   "billed_usd": 0.00282919,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H039|3|65cca903"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00282919,
+   "text_end": "14"
+  },
+  "H040": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H040|3|086ea702"
+   }
+  },
+  "H041": {
+   "answer": "unknown",
+   "answer_from": "whole reply",
+   "answer_pinned": "unknown",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797262511-HCsbNCQWJPLL4fanuMHn",
+   "finish_reason": "stop",
+   "tokens_in": 2466,
+   "tokens_out": 7162,
+   "tokens_reasoning": 7152,
+   "tokens_exact": true,
+   "secs": 7.9,
+   "list_cost_usd": 0.0029975399999999995,
+   "billed_usd": 0.00299754,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H041|1|28a7d1f7"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00299754,
+   "text_end": "unknown"
+  },
+  "H043": {
+   "answer": "G",
+   "answer_from": "whole reply",
+   "answer_pinned": "G",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797263080-7tva10Gl3og5BwCkfczf",
+   "finish_reason": "stop",
+   "tokens_in": 339,
+   "tokens_out": 686,
+   "tokens_reasoning": 676,
+   "tokens_exact": true,
+   "secs": 1.2,
+   "list_cost_usd": 0.00030459,
+   "billed_usd": 0.00030459,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H043|1|129dbd1d"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00030459,
+   "text_end": "G"
+  },
+  "H042": {
+   "answer": "180",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "180",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797263076-WFd0oYCb4RYTeqHMcyrz",
+   "finish_reason": "stop",
+   "tokens_in": 324,
+   "tokens_out": 8544,
+   "tokens_reasoning": 8531,
+   "tokens_exact": true,
+   "secs": 10.1,
+   "list_cost_usd": 0.0031309199999999997,
+   "billed_usd": 0.00313092,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H042|3|f29de953"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00313092,
+   "text_end": "ANSWER: 180"
+  },
+  "H044": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H044|3|dcb29fd0"
+   }
+  },
+  "H045": {
+   "answer": "B",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "B",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797263447-a85wUYVdiYtYOgPKtRWa",
+   "finish_reason": "stop",
+   "tokens_in": 376,
+   "tokens_out": 2347,
+   "tokens_reasoning": 2335,
+   "tokens_exact": true,
+   "secs": 3.1,
+   "list_cost_usd": 0.00090884,
+   "billed_usd": 0.00090884,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H045|1|a01f5dd3"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00090884,
+   "text_end": "ANSWER: B"
+  },
+  "H046": {
+   "answer": "1000",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "1000",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797263757-Si71bUfdxycjIJSg64l0",
+   "finish_reason": "stop",
+   "tokens_in": 168,
+   "tokens_out": 3430,
+   "tokens_reasoning": 3416,
+   "tokens_exact": true,
+   "secs": 4,
+   "list_cost_usd": 0.0012633599999999998,
+   "billed_usd": 0.00126336,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H046|2|ce32d30b"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00126336,
+   "text_end": "ANSWER: 1000"
+  },
+  "H047": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H047|3|6efeff51"
+   }
+  },
+  "H048": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H048|3|fc5d7169"
+   }
+  },
+  "H049": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H049|3|bdc005d0"
+   }
+  },
+  "H050": {
+   "answer": "510510",
+   "answer_from": "whole reply",
+   "answer_pinned": "510510",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797265162-a6Ty3aTCxN9oZdwOqLSX",
+   "finish_reason": "stop",
+   "tokens_in": 187,
+   "tokens_out": 4985,
+   "tokens_reasoning": 4974,
+   "tokens_exact": true,
+   "secs": 7,
+   "list_cost_usd": 0.0018263899999999998,
+   "billed_usd": 0.00182639,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H050|1|8cae84f8"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00182639,
+   "text_end": "510510"
+  },
+  "H051": {
+   "answer": "14.47",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "14.47",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797265396-5l826cS02s0ksWPGYuUM",
+   "finish_reason": "stop",
+   "tokens_in": 2356,
+   "tokens_out": 6282,
+   "tokens_reasoning": 6267,
+   "tokens_exact": true,
+   "secs": 6.9,
+   "list_cost_usd": 0.00266204,
+   "billed_usd": 0.00266204,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H051|1|c53fd7ed"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00266204,
+   "text_end": "ANSWER: 14.47"
+  },
+  "H052": {
+   "answer": "100",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "100",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797265500-G6y3YaOB8g6r2shbEEHb",
+   "finish_reason": "stop",
+   "tokens_in": 295,
+   "tokens_out": 6921,
+   "tokens_reasoning": 6908,
+   "tokens_exact": true,
+   "secs": 8.2,
+   "list_cost_usd": 0.00254171,
+   "billed_usd": 0.00254171,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H052|1|84fc309b"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00254171,
+   "text_end": "ANSWER: 100"
+  },
+  "H053": {
+   "answer": "B",
+   "answer_from": "whole reply",
+   "answer_pinned": "B",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797265648-T47Bdhvpz0ksjVUgPWzS",
+   "finish_reason": "stop",
+   "tokens_in": 277,
+   "tokens_out": 710,
+   "tokens_reasoning": 700,
+   "tokens_exact": true,
+   "secs": 1.1,
+   "list_cost_usd": 0.00030269,
+   "billed_usd": 0.00030269,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H053|1|46758632"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00030269,
+   "text_end": "B"
+  },
+  "H054": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H054|3|b71315ce"
+   }
+  },
+  "H055": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H055|3|9a379f1c"
+   }
+  },
+  "H056": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H056|3|14c9485d"
+   }
+  },
+  "H057": {
+   "answer": "18",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "18",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797267112-lVgaFX6GcNYfPrsEpM2E",
+   "finish_reason": "stop",
+   "tokens_in": 1268,
+   "tokens_out": 7488,
+   "tokens_reasoning": 7475,
+   "tokens_exact": true,
+   "secs": 9.1,
+   "list_cost_usd": 0.00291124,
+   "billed_usd": 0.00291124,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H057|1|f0de3cff"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00291124,
+   "text_end": "ANSWER: 18"
+  },
+  "H058": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H058|3|87091b93"
+   }
+  },
+  "H059": {
+   "answer": "O",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "O",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797268156-wL9n9bIUIhxB3bvBBdd4",
+   "finish_reason": "stop",
+   "tokens_in": 954,
+   "tokens_out": 3888,
+   "tokens_reasoning": 3876,
+   "tokens_exact": true,
+   "secs": 4.7,
+   "list_cost_usd": 0.00156186,
+   "billed_usd": 0.00156186,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H059|2|268d60db"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00156186,
+   "text_end": "ANSWER: O"
+  },
+  "H060": {
+   "answer": "16",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "16",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797268864-k5ijzceUSznVemJh2iYU",
+   "finish_reason": "stop",
+   "tokens_in": 171,
+   "tokens_out": 3137,
+   "tokens_reasoning": 3124,
+   "tokens_exact": true,
+   "secs": 3.8,
+   "list_cost_usd": 0.0011583899999999998,
+   "billed_usd": 0.00115839,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H060|3|d28e44a0"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00115839,
+   "text_end": "ANSWER: 16"
+  },
+  "H061": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H061|3|acb840bc"
+   }
+  },
+  "H062": {
+   "answer": "1",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "1",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797269141-Gz8NHCmSI6HPptBdwrfX",
+   "finish_reason": "stop",
+   "tokens_in": 176,
+   "tokens_out": 4188,
+   "tokens_reasoning": 4175,
+   "tokens_exact": true,
+   "secs": 5,
+   "list_cost_usd": 0.0015375999999999999,
+   "billed_usd": 0.0015376,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H062|1|d8a022dc"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.0015376,
+   "text_end": "ANSWER: 1"
+  },
+  "H063": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H063|3|5163c237"
+   }
+  },
+  "H064": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H064|3|5a5ce583"
+   }
+  },
+  "H065": {
+   "answer": "5",
+   "answer_from": "whole reply",
+   "answer_pinned": "5",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797270396-E3hKZ6R9JnzYStpjs48f",
+   "finish_reason": "stop",
+   "tokens_in": 829,
+   "tokens_out": 1278,
+   "tokens_reasoning": 1268,
+   "tokens_exact": true,
+   "secs": 1.9,
+   "list_cost_usd": 0.00060101,
+   "billed_usd": 0.00060101,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H065|1|84d38afa"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00060101,
+   "text_end": "5"
+  },
+  "H066": {
+   "answer": "65",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "65",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797270410-Z7y8MD2mVR3fx18FY2Fa",
+   "finish_reason": "stop",
+   "tokens_in": 187,
+   "tokens_out": 6054,
+   "tokens_reasoning": 6041,
+   "tokens_exact": true,
+   "secs": 6.9,
+   "list_cost_usd": 0.0022112300000000002,
+   "billed_usd": 0.00221123,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H066|1|5c7800a2"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00221123,
+   "text_end": "ANSWER: 65"
+  },
+  "H067": {
+   "answer": "-287",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "-287",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797270967-VDRDVmmoMDI9lPmBED2s",
+   "finish_reason": "stop",
+   "tokens_in": 480,
+   "tokens_out": 4082,
+   "tokens_reasoning": 4069,
+   "tokens_exact": true,
+   "secs": 5,
+   "list_cost_usd": 0.0015511199999999998,
+   "billed_usd": 0.00155112,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H067|1|322ddf7e"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00155112,
+   "text_end": "ANSWER: -287"
+  },
+  "H068": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H068|3|d07200e5"
+   }
+  },
+  "H069": {
+   "answer": "B",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "B",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797271369-JqhcRouqqFGyJXrFBMXl",
+   "finish_reason": "stop",
+   "tokens_in": 1331,
+   "tokens_out": 5979,
+   "tokens_reasoning": 5967,
+   "tokens_exact": true,
+   "secs": 7,
+   "list_cost_usd": 0.00237871,
+   "billed_usd": 0.00237871,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H069|3|e64a30ca"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00237871,
+   "text_end": "ANSWER: B"
+  },
+  "H070": {
+   "answer": "7",
+   "answer_from": "whole reply",
+   "answer_pinned": "7",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797271449-SraSzJvOvZnpFBW3GUMu",
+   "finish_reason": "stop",
+   "tokens_in": 156,
+   "tokens_out": 2806,
+   "tokens_reasoning": 2796,
+   "tokens_exact": true,
+   "secs": 3.5,
+   "list_cost_usd": 0.0010366800000000001,
+   "billed_usd": 0.00103668,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H070|1|53bd36a5"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00103668,
+   "text_end": "7"
+  },
+  "H071": {
+   "answer": "626",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "626",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797271814-L9K4YgykMvyfK7bGrQWs",
+   "finish_reason": "stop",
+   "tokens_in": 2995,
+   "tokens_out": 3230,
+   "tokens_reasoning": 3217,
+   "tokens_exact": true,
+   "secs": 4,
+   "list_cost_usd": 0.0016719499999999997,
+   "billed_usd": 0.00167195,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H071|1|d478f555"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00167195,
+   "text_end": "ANSWER: 626"
+  },
+  "H072": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H072|3|19a3b1df"
+   }
+  },
+  "H073": {
+   "answer": "Yes",
+   "answer_from": "whole reply",
+   "answer_pinned": "Yes",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797272080-RiOLmUgPlfoHPOYFQibZ",
+   "finish_reason": "stop",
+   "tokens_in": 556,
+   "tokens_out": 459,
+   "tokens_reasoning": 449,
+   "tokens_exact": true,
+   "secs": 1,
+   "list_cost_usd": 0.00025976,
+   "billed_usd": 0.00025976,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H073|1|403da3ef"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00025976,
+   "text_end": "Yes"
+  },
+  "H074": {
+   "answer": "19",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "19",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797272196-0C9hhKPFJiGVX6Ktr9gd",
+   "finish_reason": "stop",
+   "tokens_in": 155,
+   "tokens_out": 8741,
+   "tokens_reasoning": 8728,
+   "tokens_exact": true,
+   "secs": 9.9,
+   "list_cost_usd": 0.00317311,
+   "billed_usd": 0.00317311,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H074|3|6e6dde0c"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00317311,
+   "text_end": "ANSWER: 19"
+  },
+  "H075": {
+   "answer": "12",
+   "answer_from": "whole reply",
+   "answer_pinned": "12",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797272381-6MtKHsmSNMe0MjMd5RsR",
+   "finish_reason": "stop",
+   "tokens_in": 1042,
+   "tokens_out": 6769,
+   "tokens_reasoning": 6759,
+   "tokens_exact": true,
+   "secs": 7.8,
+   "list_cost_usd": 0.0026139799999999997,
+   "billed_usd": 0.00261398,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H075|1|d7663725"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00261398,
+   "text_end": "12"
+  },
+  "H076": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H076|3|decfe1df"
+   }
+  },
+  "H077": {
+   "answer": "proved",
+   "answer_from": "whole reply",
+   "answer_pinned": "proved",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797272921-lAZ88zvMlLFaOojclpv9",
+   "finish_reason": "stop",
+   "tokens_in": 1769,
+   "tokens_out": 2637,
+   "tokens_reasoning": 2627,
+   "tokens_exact": true,
+   "secs": 3.4,
+   "list_cost_usd": 0.00125005,
+   "billed_usd": 0.00125005,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H077|1|6592caa1"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00125005,
+   "text_end": "proved"
+  },
+  "H078": {
+   "answer": "2",
+   "answer_from": "whole reply",
+   "answer_pinned": "2",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797272962-R7FObCW57nv3jQEb3zyf",
+   "finish_reason": "stop",
+   "tokens_in": 228,
+   "tokens_out": 4470,
+   "tokens_reasoning": 4460,
+   "tokens_exact": true,
+   "secs": 5.4,
+   "list_cost_usd": 0.00164796,
+   "billed_usd": 0.00164796,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H078|1|e226b401"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00164796,
+   "text_end": "2"
+  },
+  "H079": {
+   "answer": "D",
+   "answer_from": "whole reply",
+   "answer_pinned": "D",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797273458-zXtWbm1u3xQbVrXwuBTP",
+   "finish_reason": "stop",
+   "tokens_in": 358,
+   "tokens_out": 1342,
+   "tokens_reasoning": 1332,
+   "tokens_exact": true,
+   "secs": 1.9,
+   "list_cost_usd": 0.00054398,
+   "billed_usd": 0.00054398,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H079|1|bd80e180"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00054398,
+   "text_end": "D"
+  },
+  "H080": {
+   "answer": "21",
+   "answer_from": "whole reply",
+   "answer_pinned": "21",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797273834-RwXRMcV9j7vtUE2yhqIz",
+   "finish_reason": "stop",
+   "tokens_in": 205,
+   "tokens_out": 4847,
+   "tokens_reasoning": 4837,
+   "tokens_exact": true,
+   "secs": 5.7,
+   "list_cost_usd": 0.0017797699999999997,
+   "billed_usd": 0.00177977,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H080|2|7f6df61b"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00177977,
+   "text_end": "21"
+  },
+  "H081": {
+   "answer": "I",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "I",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797274033-aJWbfBkY3crpM93EmOUA",
+   "finish_reason": "stop",
+   "tokens_in": 387,
+   "tokens_out": 1078,
+   "tokens_reasoning": 1066,
+   "tokens_exact": true,
+   "secs": 1.6,
+   "list_cost_usd": 0.00045387,
+   "billed_usd": 0.00045387,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H081|1|f6eabdf1"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00045387,
+   "text_end": "ANSWER: I"
+  },
+  "H082": {
+   "answer": "C",
+   "answer_from": "whole reply",
+   "answer_pinned": "C",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797274125-hGTORqQPvFKrIIFzLmAL",
+   "finish_reason": "stop",
+   "tokens_in": 275,
+   "tokens_out": 6641,
+   "tokens_reasoning": 6631,
+   "tokens_exact": true,
+   "secs": 7.8,
+   "list_cost_usd": 0.00243751,
+   "billed_usd": 0.00243751,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H082|1|e6884506"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00243751,
+   "text_end": "C"
+  },
+  "H083": {
+   "answer": "unknown",
+   "answer_from": "whole reply",
+   "answer_pinned": "unknown",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797274351-lrZQm9DjsnytjEzkqF1L",
+   "finish_reason": "stop",
+   "tokens_in": 2134,
+   "tokens_out": 7078,
+   "tokens_reasoning": 7068,
+   "tokens_exact": true,
+   "secs": 8.1,
+   "list_cost_usd": 0.0029108599999999995,
+   "billed_usd": 0.00291086,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H083|1|cf21bc98"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00291086,
+   "text_end": "unknown"
+  },
+  "H084": {
+   "answer": "0",
+   "answer_from": "boxed",
+   "answer_pinned": "0",
+   "answer_pinned_from": "boxed",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797274417-xT1ULgfJpvV4SiqHoqOC",
+   "finish_reason": "stop",
+   "tokens_in": 190,
+   "tokens_out": 6306,
+   "tokens_reasoning": 6205,
+   "tokens_exact": true,
+   "secs": 7.2,
+   "list_cost_usd": 0.00230246,
+   "billed_usd": 0.00230246,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H084|3|c2afdd81"
+   },
+   "from": "boxed",
+   "costUSD": 0.00230246,
+   "text_end": "\\[\n\\sum_{i=0}^{n} \\frac{(-1)^i}{n+k+i}\\,\n\\frac{(m+n+i)!}{i!\\,(n-i)!\\,(m+i)!}=0\n\\]\n\nThe sum is identically zero for every triple of positive integers  \n\\(k,m,n\\) satisfying \\(1\\le k\\le m\\le n\\).  \n\\[\n\\boxed{0}\n\\]"
+  },
+  "H085": {
+   "answer": "DF",
+   "answer_from": "whole reply",
+   "answer_pinned": "DF",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797274568-LKqVtE8186lQPlUb5hUP",
+   "finish_reason": "stop",
+   "tokens_in": 812,
+   "tokens_out": 5799,
+   "tokens_reasoning": 5789,
+   "tokens_exact": true,
+   "secs": 6.7,
+   "list_cost_usd": 0.00222568,
+   "billed_usd": 0.0022052,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H085|1|d16bc792"
+   },
+   "from": "whole reply",
+   "costUSD": 0.0022052,
+   "text_end": "DF"
+  },
+  "H086": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H086|3|d32ceeba"
+   }
+  },
+  "H087": {
+   "answer": "18.00",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "18.00",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797274777-3CuuIw6NxxGujUebfQJ4",
+   "finish_reason": "stop",
+   "tokens_in": 2850,
+   "tokens_out": 7251,
+   "tokens_reasoning": 7236,
+   "tokens_exact": true,
+   "secs": 8.5,
+   "list_cost_usd": 0.00309486,
+   "billed_usd": 0.00309486,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H087|2|ed0f43d0"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00309486,
+   "text_end": "ANSWER: 18.00"
+  },
+  "H089": {
+   "answer": "D",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "D",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797275313-D9kTzPsUrEp6xI6EmjOl",
+   "finish_reason": "stop",
+   "tokens_in": 264,
+   "tokens_out": 1002,
+   "tokens_reasoning": 990,
+   "tokens_exact": true,
+   "secs": 1.4,
+   "list_cost_usd": 0.0004056,
+   "billed_usd": 0.0004056,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H089|1|cb4feb19"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.0004056,
+   "text_end": "ANSWER: D"
+  },
+  "H088": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H088|3|6ac3043a"
+   }
+  },
+  "H090": {
+   "answer": "11600000",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "11600000",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797275525-PA56UtKfhOsWB72jM81O",
+   "finish_reason": "stop",
+   "tokens_in": 262,
+   "tokens_out": 3079,
+   "tokens_reasoning": 3064,
+   "tokens_exact": true,
+   "secs": 3.7,
+   "list_cost_usd": 0.00115298,
+   "billed_usd": 0.00115298,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H090|1|9ee1e0ed"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00115298,
+   "text_end": "ANSWER: 11600000"
+  },
+  "H091": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H091|3|7848c174"
+   }
+  },
+  "H092": {
+   "answer": "2/3",
+   "answer_from": "whole reply",
+   "answer_pinned": "2/3",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797276364-HAkeXnGFHfHKf88k2Lpa",
+   "finish_reason": "stop",
+   "tokens_in": 220,
+   "tokens_out": 4971,
+   "tokens_reasoning": 4959,
+   "tokens_exact": true,
+   "secs": 5.6,
+   "list_cost_usd": 0.00182696,
+   "billed_usd": 0.00182696,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H092|2|c7d58c61"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00182696,
+   "text_end": "2/3"
+  },
+  "H093": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 4,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H093|4|006f084f"
+   }
+  },
+  "H094": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H094|3|cbe54b6d"
+   }
+  },
+  "H095": {
+   "answer": "C",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "C",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797277046-iizYJ9geF5MUs2P9bE0y",
+   "finish_reason": "stop",
+   "tokens_in": 899,
+   "tokens_out": 4727,
+   "tokens_reasoning": 4715,
+   "tokens_exact": true,
+   "secs": 5.5,
+   "list_cost_usd": 0.00185455,
+   "billed_usd": 0.00185455,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H095|2|d7f9bfa7"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00185455,
+   "text_end": "ANSWER: C"
+  },
+  "H096": {
+   "answer": "800020000",
+   "answer_from": "whole reply",
+   "answer_pinned": "800020000",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797277152-lFSRwxGYTzRCeBsK0EHo",
+   "finish_reason": "stop",
+   "tokens_in": 225,
+   "tokens_out": 4062,
+   "tokens_reasoning": 4050,
+   "tokens_exact": true,
+   "secs": 4.8,
+   "list_cost_usd": 0.00150057,
+   "billed_usd": 0.00150057,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H096|2|7421f173"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00150057,
+   "text_end": "800020000"
+  },
+  "H097": {
+   "answer": "3",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "3",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797277405-VtSAyADRsOGW0rj7AL0P",
+   "finish_reason": "stop",
+   "tokens_in": 3603,
+   "tokens_out": 441,
+   "tokens_reasoning": 428,
+   "tokens_exact": true,
+   "secs": 1.1,
+   "list_cost_usd": 0.00077127,
+   "billed_usd": 0.00077127,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H097|3|dd87c6c5"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00077127,
+   "text_end": "ANSWER: 3"
+  },
+  "H098": {
+   "answer": "12**",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "12**",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797277832-fKLT1viskYZxxp4vc07z",
+   "finish_reason": "stop",
+   "tokens_in": 237,
+   "tokens_out": 7414,
+   "tokens_reasoning": 6664,
+   "tokens_exact": true,
+   "secs": 8.7,
+   "list_cost_usd": 0.00270933,
+   "billed_usd": 0.00270933,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H098|1|22e58f0a"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00270933,
+   "text_end": "\n\nHence\n\n\\[\n\\frac{4t(4t+1)}{2}\\le 99t\n\\qquad\\Longrightarrow\\qquad\n16t+4\\le 198\n\\qquad\\Longrightarrow\\qquad\nt\\le 12.125 .\n\\]\n\nSince \\(t\\) is an integer, \\(t\\le 12\\).  \nThus at most **12 tiles** can be placed.\n\n---\n\n### 2.  Construction that attains the bound\n\nTake the standard tiling of the \\(8\\times8\\) board by \\(2\\times2\\) blocks\n(the board is divided into a \\(4\\times4\\) array of such blocks).  \nLeave the four blocks in the bottom row of this array uncovered; these\nfour blocks contain \\(16\\) squares.\n\nPlace the numbers \\(49,50,\\dots ,64\\) (the sixteen largest numbers) in\nexactly those \\(16\\) uncovered squares – any order will do.\n\nThe remaining \\(12\\) blocks (covering \\(48\\) squares) will be filled with\nthe numbers \\(1,2,\\dots ,48\\).  \nGroup the numbers \\(1\\) through \\(48\\) into the following twelve\nquadruples:\n\n\\[\n\\begin{aligned}\n&\\{1,48,2,47\\},\\;\\{3,46,4,45\\},\\;\\{5,44,6,43\\},\\;\\{7,42,8,41\\},\\\\\n&\\{9,40,10,39\\},\\;\\{11,38,12,37\\},\\;\\{13,36,14,35\\},\\\\\n&\\{15,34,16,33\\},\\;\\{17,32,18,31\\},\\;\\{19,30,20,29\\},\\\\\n&\\{21,28,22,27\\},\\;\\{23,26,24,25\\}.\n\\end{aligned}\n\\]\n\nEach quadruple consists of two pairs that sum to \\(49\\); therefore the\nsum of the four numbers in any quadruple is\n\n\\[\n49+49=98<100 .\n\\]\n\nAssign the numbers of each quadruple to one of the twelve uncovered\n\\(2\\times2\\) blocks (any order inside the block is allowed).  \nAll twelve tiles thus satisfy the required condition.\n\nBecause we have exhibited a placement with 12 tiles, the upper bound\nis tight.\n\n---\n\n\\[\n\\boxed{12}\n\\]"
+  },
+  "H099": {
+   "answer": "tsikbory",
+   "answer_from": "whole reply",
+   "answer_pinned": "tsikbory",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797277949-s9o2dtWpxgBNNUpctKAH",
+   "finish_reason": "stop",
+   "tokens_in": 410,
+   "tokens_out": 8592,
+   "tokens_reasoning": 8579,
+   "tokens_exact": true,
+   "secs": 10.2,
+   "list_cost_usd": 0.0031628199999999998,
+   "billed_usd": 0.00316282,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H099|1|b8c4e4ef"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00316282,
+   "text_end": "tsikbory"
+  },
+  "H100": {
+   "answer": "NO",
+   "answer_from": "whole reply",
+   "answer_pinned": "NO",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797278340-Kb8AeJWr0M1ftrt3cI0V",
+   "finish_reason": "stop",
+   "tokens_in": 176,
+   "tokens_out": 8078,
+   "tokens_reasoning": 8068,
+   "tokens_exact": true,
+   "secs": 9.2,
+   "list_cost_usd": 0.002938,
+   "billed_usd": 0.002938,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H100|1|159444bd"
+   },
+   "from": "whole reply",
+   "costUSD": 0.002938,
+   "text_end": "NO"
+  },
+  "H101": {
+   "answer": "2",
+   "answer_from": "whole reply",
+   "answer_pinned": "2",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797278693-TKMcM1pgqrdPK1FGRyaT",
+   "finish_reason": "stop",
+   "tokens_in": 1292,
+   "tokens_out": 1290,
+   "tokens_reasoning": 1280,
+   "tokens_exact": true,
+   "secs": 2,
+   "list_cost_usd": 0.00068404,
+   "billed_usd": 0.00068404,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H101|1|0da2a50a"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00068404,
+   "text_end": "2"
+  },
+  "H103": {
+   "answer": "-1",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "-1",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797279096-TVFouRYYqH4iMAL4nuYb",
+   "finish_reason": "stop",
+   "tokens_in": 592,
+   "tokens_out": 4994,
+   "tokens_reasoning": 4981,
+   "tokens_exact": true,
+   "secs": 5.7,
+   "list_cost_usd": 0.00189848,
+   "billed_usd": 0.00189848,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H103|1|8aee99e3"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00189848,
+   "text_end": "ANSWER: -1"
+  },
+  "H102": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H102|3|ce1b3737"
+   }
+  },
+  "H104": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H104|3|c603f35d"
+   }
+  },
+  "H105": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H105|3|5983d6e5"
+   }
+  },
+  "H106": {
+   "answer": "49140",
+   "answer_from": "whole reply",
+   "answer_pinned": "49140",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797279277-jTAzYBSuWWylQNR1fVve",
+   "finish_reason": "stop",
+   "tokens_in": 217,
+   "tokens_out": 1337,
+   "tokens_reasoning": 1326,
+   "tokens_exact": true,
+   "secs": 1.7,
+   "list_cost_usd": 0.0005182100000000001,
+   "billed_usd": 0.00051821,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H106|2|bc6925da"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00051821,
+   "text_end": "49140"
+  },
+  "H107": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H107|3|846fc360"
+   }
+  },
+  "H108": {
+   "answer": "NO",
+   "answer_from": "whole reply",
+   "answer_pinned": "NO",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797280019-7t1doMICauHPxMQKtLIf",
+   "finish_reason": "stop",
+   "tokens_in": 160,
+   "tokens_out": 645,
+   "tokens_reasoning": 635,
+   "tokens_exact": true,
+   "secs": 1.2,
+   "list_cost_usd": 0.00025939999999999996,
+   "billed_usd": 0.0002594,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H108|1|e700fbef"
+   },
+   "from": "whole reply",
+   "costUSD": 0.0002594,
+   "text_end": "NO"
+  },
+  "H109": {
+   "answer": "No",
+   "answer_from": "whole reply",
+   "answer_pinned": "No",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797280224-V1QuaDLay9r5Rz4v7z3v",
+   "finish_reason": "stop",
+   "tokens_in": 597,
+   "tokens_out": 926,
+   "tokens_reasoning": 916,
+   "tokens_exact": true,
+   "secs": 1.6,
+   "list_cost_usd": 0.00043485,
+   "billed_usd": 0.00043485,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H109|1|9737305e"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00043485,
+   "text_end": "No"
+  },
+  "H110": {
+   "answer": "2023",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "2023",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797280270-Wdp2wisZDooZKU8OeE2T",
+   "finish_reason": "stop",
+   "tokens_in": 344,
+   "tokens_out": 8213,
+   "tokens_reasoning": 8199,
+   "tokens_exact": true,
+   "secs": 9.2,
+   "list_cost_usd": 0.00301516,
+   "billed_usd": 0.00301516,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H110|1|0e791d52"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00301516,
+   "text_end": "Answer: 2023"
+  },
+  "H111": {
+   "answer": "12",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "12",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797280497-LNY6AAIA1tidpFGII3wh",
+   "finish_reason": "stop",
+   "tokens_in": 1126,
+   "tokens_out": 4649,
+   "tokens_reasoning": 4636,
+   "tokens_exact": true,
+   "secs": 5.2,
+   "list_cost_usd": 0.00186506,
+   "billed_usd": 0.00186506,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H111|1|693242b1"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00186506,
+   "text_end": "ANSWER: 12"
+  },
+  "H112": {
+   "answer": "4",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "4",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797280529-zqMGWGujqlqgQHLteVis",
+   "finish_reason": "stop",
+   "tokens_in": 190,
+   "tokens_out": 2274,
+   "tokens_reasoning": 2261,
+   "tokens_exact": true,
+   "secs": 2.9,
+   "list_cost_usd": 0.0008509399999999999,
+   "billed_usd": 0.00085094,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H112|1|cf36184c"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00085094,
+   "text_end": "ANSWER: 4"
+  },
+  "H113": {
+   "answer": "unknown",
+   "answer_from": "whole reply",
+   "answer_pinned": "unknown",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797280535-z8J7stCqfV7KDJdJKMEk",
+   "finish_reason": "stop",
+   "tokens_in": 1398,
+   "tokens_out": 3272,
+   "tokens_reasoning": 3262,
+   "tokens_exact": true,
+   "secs": 4,
+   "list_cost_usd": 0.0014155799999999998,
+   "billed_usd": 0.00141558,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H113|1|ee80d5a4"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00141558,
+   "text_end": "unknown"
+  },
+  "H114": {
+   "answer": "4/9",
+   "answer_from": "whole reply",
+   "answer_pinned": "4/9",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797280588-oSgKaP5SzaI6qMbwvk6U",
+   "finish_reason": "stop",
+   "tokens_in": 174,
+   "tokens_out": 4080,
+   "tokens_reasoning": 4068,
+   "tokens_exact": true,
+   "secs": 4.9,
+   "list_cost_usd": 0.00149838,
+   "billed_usd": 0.00149838,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H114|1|6bd9a728"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00149838,
+   "text_end": "4/9"
+  },
+  "H115": {
+   "answer": "B",
+   "answer_from": "whole reply",
+   "answer_pinned": "B",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797280610-bIQRDtj9ORlnm5AioSVa",
+   "finish_reason": "stop",
+   "tokens_in": 329,
+   "tokens_out": 386,
+   "tokens_reasoning": 376,
+   "tokens_exact": true,
+   "secs": 1,
+   "list_cost_usd": 0.00019489,
+   "billed_usd": 0.00019489,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H115|1|690bcb5e"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00019489,
+   "text_end": "B"
+  },
+  "H116": {
+   "answer": "480/49",
+   "answer_from": "whole reply",
+   "answer_pinned": "480/49",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797280746-xkMctTH4Dn6Wy4JHOZvR",
+   "finish_reason": "stop",
+   "tokens_in": 188,
+   "tokens_out": 3867,
+   "tokens_reasoning": 3855,
+   "tokens_exact": true,
+   "secs": 4.4,
+   "list_cost_usd": 0.0014240799999999999,
+   "billed_usd": 0.00142408,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H116|1|ec32eb44"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00142408,
+   "text_end": "480/49"
+  },
+  "H117": {
+   "answer": "G",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "G",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797281379-ABzgfbvDjAROTU76eD9u",
+   "finish_reason": "stop",
+   "tokens_in": 353,
+   "tokens_out": 5985,
+   "tokens_reasoning": 5973,
+   "tokens_exact": true,
+   "secs": 7,
+   "list_cost_usd": 0.00221461,
+   "billed_usd": 0.00221461,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H117|1|6979f8ea"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00221461,
+   "text_end": "ANSWER: G"
+  },
+  "H118": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H118|3|df787c6c"
+   }
+  },
+  "H119": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H119|3|2d469260"
+   }
+  },
+  "H120": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 5,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H120|5|710e5145"
+   }
+  },
+  "H121": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H121|3|19232645"
+   }
+  },
+  "H122": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H122|3|8444de61"
+   }
+  },
+  "H123": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H123|3|a11f82ca"
+   }
+  },
+  "H125": {
+   "answer": "C",
+   "answer_from": "whole reply",
+   "answer_pinned": "C",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797282899-ZQ3cSRpUPE32ypa17zcv",
+   "finish_reason": "stop",
+   "tokens_in": 213,
+   "tokens_out": 793,
+   "tokens_reasoning": 783,
+   "tokens_exact": true,
+   "secs": 1.3,
+   "list_cost_usd": 0.00032168999999999996,
+   "billed_usd": 0.00032169,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H125|1|86642003"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00032169,
+   "text_end": "C"
+  },
+  "H124": {
+   "answer": "8",
+   "answer_from": "boxed",
+   "answer_pinned": "8",
+   "answer_pinned_from": "boxed",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797282904-rxJ26Xy7w2yE4smZDdKb",
+   "finish_reason": "stop",
+   "tokens_in": 181,
+   "tokens_out": 6672,
+   "tokens_reasoning": 5958,
+   "tokens_exact": true,
+   "secs": 7.5,
+   "list_cost_usd": 0.00243269,
+   "billed_usd": 0.00243269,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H124|2|cccb7254"
+   },
+   "from": "boxed",
+   "costUSD": 0.00243269,
+   "text_end": "et  \n\n\\[\np=\\frac1x,\\qquad q=\\frac{x}{y},\\qquad r=\\frac y z,\\qquad s=z .\n\\]\n\nThen  \n\n\\[\npqr s=1 ,\\qquad s=\\frac1{pqr},\\qquad S=p+q+r+s .\n\\]\n\nFrom (1) we obtain\n\n\\[\np q r (q-1)+q(p+r-1)+1=0\\tag{3}\n\\]\n\n(the algebra is a straightforward substitution of\n\\(x=1/p,\\;y=1/(pq),\\;z=1/(pqr)\\) into (1)).\n\n--------------------------------------------------------------------\n### 3.  Solving the constrained minimisation\n\nWe minimise \\(S=p+q+r+1/(pqr)\\) under the constraint (3).\nUsing Lagrange multipliers (or noting the symmetry of the\nproblem) the only critical point in the positive octant is\n\n\\[\np=r,\\qquad q=\\frac1p .\n\\]\n\nSubstituting \\(r=p,\\;q=1/p\\) into (3) gives\n\n\\[\np+\\frac1p=4\\quad\\Longrightarrow\\quad\np=2\\pm\\sqrt3,\\qquad q=2\\mp\\sqrt3 .\n\\]\n\nThus\n\n\\[\nS=2\\!\\left(p+\\frac1p\\right)=2\\cdot4=8 .\n\\]\n\n--------------------------------------------------------------------\n### 4.  Verification that this is the global minimum\n\nBecause \\(S\\to\\infty\\) when any variable tends to \\(0\\) or\n\\(\\infty\\), the only stationary point inside the domain is the\none found above.  \nHence it gives the global minimum.\n\n--------------------------------------------------------------------\n### 5.  Example of equality\n\nTake \\(a=c=1,\\;b=d=2+\\sqrt3\\) (or the reciprocal choice\n\\(b=d=2-\\sqrt3\\)).  \nThen\n\n\\[\n(a+c)(b+d)=2(2+\\sqrt3)^2=2(7+4\\sqrt3)=ac+bd=1+ (2+\\sqrt3)^2 ,\n\\]\n\nand\n\n\\[\nS=\\frac1{2+\\sqrt3}+(2+\\sqrt3)+\\frac1{2+\\sqrt3}+(2+\\sqrt3)=8 .\n\\]\n\n--------------------------------------------------------------------\n\\[\n\\boxed{8}\n\\]"
+  },
+  "H126": {
+   "answer": "3",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "3",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797283067-KmZmJqIBchpq89Et91NY",
+   "finish_reason": "stop",
+   "tokens_in": 218,
+   "tokens_out": 2945,
+   "tokens_reasoning": 2932,
+   "tokens_exact": true,
+   "secs": 3.8,
+   "list_cost_usd": 0.00109726,
+   "billed_usd": 0.00109726,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H126|1|2b67a33b"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00109726,
+   "text_end": "ANSWER: 3"
+  },
+  "H127": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H127|3|b0f5892f"
+   }
+  },
+  "H128": {
+   "answer": "3986",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "3986",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797283952-4C5DttY2lKINobZfB4al",
+   "finish_reason": "stop",
+   "tokens_in": 193,
+   "tokens_out": 8835,
+   "tokens_reasoning": 8821,
+   "tokens_exact": true,
+   "secs": 9.7,
+   "list_cost_usd": 0.00321341,
+   "billed_usd": 0.00321341,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H128|1|e8ed6ae9"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00321341,
+   "text_end": "ANSWER: 3986"
+  },
+  "H129": {
+   "answer": "unknown",
+   "answer_from": "whole reply",
+   "answer_pinned": "unknown",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797284424-Fq3H3CDNH4TAT0W4bzal",
+   "finish_reason": "stop",
+   "tokens_in": 1531,
+   "tokens_out": 53,
+   "tokens_reasoning": 43,
+   "tokens_exact": true,
+   "secs": 0.6,
+   "list_cost_usd": 0.00027935,
+   "billed_usd": 0.00027935,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H129|2|8087507d"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00027935,
+   "text_end": "unknown"
+  },
+  "H130": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H130|3|212093a8"
+   }
+  },
+  "H131": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H131|3|bf1adbc0"
+   }
+  },
+  "H132": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H132|3|72944dfd"
+   }
+  },
+  "H133": {
+   "answer": "6",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "6",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797285412-Y2zPlNXW3nkHEeutMHxN",
+   "finish_reason": "stop",
+   "tokens_in": 1572,
+   "tokens_out": 5662,
+   "tokens_reasoning": 5649,
+   "tokens_exact": true,
+   "secs": 6.5,
+   "list_cost_usd": 0.00230556,
+   "billed_usd": 0.00230556,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H133|1|a58bb90b"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00230556,
+   "text_end": "ANSWER: 6"
+  },
+  "H134": {
+   "answer": "Yes",
+   "answer_from": "whole reply",
+   "answer_pinned": "Yes",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797285595-pG34bMeoTPQF8KTXOWeb",
+   "finish_reason": "stop",
+   "tokens_in": 149,
+   "tokens_out": 2916,
+   "tokens_reasoning": 2906,
+   "tokens_exact": true,
+   "secs": 3.5,
+   "list_cost_usd": 0.00107509,
+   "billed_usd": 0.00107509,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H134|1|ff6cfb93"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00107509,
+   "text_end": "Yes"
+  },
+  "H135": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H135|3|5be4cc7a"
+   }
+  },
+  "H136": {
+   "answer": "1/3",
+   "answer_from": "whole reply",
+   "answer_pinned": "1/3",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797286440-v3RMAjmrv9ydzNIlsvae",
+   "finish_reason": "stop",
+   "tokens_in": 207,
+   "tokens_out": 7289,
+   "tokens_reasoning": 7277,
+   "tokens_exact": true,
+   "secs": 7.9,
+   "list_cost_usd": 0.00265923,
+   "billed_usd": 0.00265923,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H136|1|b4cfbd33"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00265923,
+   "text_end": "1/3"
+  },
+  "H137": {
+   "answer": "7",
+   "answer_from": "whole reply",
+   "answer_pinned": "7",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797286718-ymXfiYcaehEEzRgr34W8",
+   "finish_reason": "stop",
+   "tokens_in": 1346,
+   "tokens_out": 1803,
+   "tokens_reasoning": 1793,
+   "tokens_exact": true,
+   "secs": 2.3,
+   "list_cost_usd": 0.0008778999999999998,
+   "billed_usd": 0.0008779,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H137|1|9e7cc112"
+   },
+   "from": "whole reply",
+   "costUSD": 0.0008779,
+   "text_end": "7"
+  },
+  "H138": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H138|3|315b732c"
+   }
+  },
+  "H139": {
+   "answer": "-2794",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "-2794",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797287358-taFOeA8GRofLYoi5x7X2",
+   "finish_reason": "stop",
+   "tokens_in": 443,
+   "tokens_out": 4345,
+   "tokens_reasoning": 4331,
+   "tokens_exact": true,
+   "secs": 4.9,
+   "list_cost_usd": 0.00163951,
+   "billed_usd": 0.00161903,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H139|1|9adfaf8e"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00161903,
+   "text_end": "ANSWER: -2794"
+  },
+  "H140": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H140|3|177a06cd"
+   }
+  },
+  "H142": {
+   "answer": "2",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "2",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797287631-6hS9RXHSvdo9XgreVXZn",
+   "finish_reason": "stop",
+   "tokens_in": 173,
+   "tokens_out": 3358,
+   "tokens_reasoning": 3345,
+   "tokens_exact": true,
+   "secs": 4.2,
+   "list_cost_usd": 0.00123829,
+   "billed_usd": 0.00123829,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H142|1|f9f57d8e"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00123829,
+   "text_end": "ANSWER: 2"
+  },
+  "H141": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H141|3|c364ed9f"
+   }
+  },
+  "H143": {
+   "answer": "488",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "488",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797288231-KgVC3t4TOoDHoZ0QSPkk",
+   "finish_reason": "stop",
+   "tokens_in": 3304,
+   "tokens_out": 8801,
+   "tokens_reasoning": 8788,
+   "tokens_exact": true,
+   "secs": 10.1,
+   "list_cost_usd": 0.0037300399999999996,
+   "billed_usd": 0.00373004,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H143|1|c58809a0"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00373004,
+   "text_end": "ANSWER: 488"
+  },
+  "H144": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H144|3|b8fbf701"
+   }
+  },
+  "H145": {
+   "answer": "Yes",
+   "answer_from": "whole reply",
+   "answer_pinned": "Yes",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797288407-bzM2sMplgkq0nSU53LOW",
+   "finish_reason": "stop",
+   "tokens_in": 294,
+   "tokens_out": 413,
+   "tokens_reasoning": 403,
+   "tokens_exact": true,
+   "secs": 1,
+   "list_cost_usd": 0.00019866,
+   "billed_usd": 0.00019866,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H145|1|02322cfa"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00019866,
+   "text_end": "Yes"
+  },
+  "H146": {
+   "answer": "2042222",
+   "answer_from": "whole reply",
+   "answer_pinned": "2042222",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797288628-rUuxKuGOFsDC5lxkSkGd",
+   "finish_reason": "stop",
+   "tokens_in": 323,
+   "tokens_out": 2595,
+   "tokens_reasoning": 2583,
+   "tokens_exact": true,
+   "secs": 3.1,
+   "list_cost_usd": 0.0009891099999999999,
+   "billed_usd": 0.00098911,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H146|1|e0814645"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00098911,
+   "text_end": "2042222"
+  },
+  "H147": {
+   "answer": "28",
+   "answer_from": "whole reply",
+   "answer_pinned": "28",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797288847-AZVxCnguu4YQkgmRCFWx",
+   "finish_reason": "stop",
+   "tokens_in": 975,
+   "tokens_out": 5172,
+   "tokens_reasoning": 5162,
+   "tokens_exact": true,
+   "secs": 5.9,
+   "list_cost_usd": 0.0020276699999999996,
+   "billed_usd": 0.00202767,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H147|2|8ab8940c"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00202767,
+   "text_end": "28"
+  },
+  "H148": {
+   "answer": "2",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "2",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797288952-MhlREZbWJ4AiFk3gP9Kl",
+   "finish_reason": "stop",
+   "tokens_in": 269,
+   "tokens_out": 3694,
+   "tokens_reasoning": 3681,
+   "tokens_exact": true,
+   "secs": 4.2,
+   "list_cost_usd": 0.00137557,
+   "billed_usd": 0.00137557,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H148|1|2edea94f"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00137557,
+   "text_end": "ANSWER: 2"
+  },
+  "H149": {
+   "answer": "proved",
+   "answer_from": "whole reply",
+   "answer_pinned": "proved",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797289194-PnZrsISajn8F9bTTY5cX",
+   "finish_reason": "stop",
+   "tokens_in": 939,
+   "tokens_out": 2218,
+   "tokens_reasoning": 2208,
+   "tokens_exact": true,
+   "secs": 2.9,
+   "list_cost_usd": 0.00095811,
+   "billed_usd": 0.00095811,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H149|1|3e6ff52b"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00095811,
+   "text_end": "proved"
+  },
+  "H150": {
+   "answer": "6",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "6",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797289196-8gMfa71qIFDJnt3HyZKp",
+   "finish_reason": "stop",
+   "tokens_in": 158,
+   "tokens_out": 4434,
+   "tokens_reasoning": 4421,
+   "tokens_exact": true,
+   "secs": 5.1,
+   "list_cost_usd": 0.0016231,
+   "billed_usd": 0.0016231,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H150|1|d5770bb5"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.0016231,
+   "text_end": "ANSWER: 6"
+  },
+  "H151": {
+   "answer": "I",
+   "answer_from": "whole reply",
+   "answer_pinned": "I",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797289482-mLeg1w6ujehYH8fuTQXs",
+   "finish_reason": "stop",
+   "tokens_in": 312,
+   "tokens_out": 754,
+   "tokens_reasoning": 744,
+   "tokens_exact": true,
+   "secs": 1.3,
+   "list_cost_usd": 0.00032448000000000004,
+   "billed_usd": 0.00032448,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H151|1|0976ff9b"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00032448,
+   "text_end": "I"
+  },
+  "H152": {
+   "answer": "1/4",
+   "answer_from": "whole reply",
+   "answer_pinned": "1/4",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797289820-G9oAOfbwIuhBlemuDFN6",
+   "finish_reason": "stop",
+   "tokens_in": 197,
+   "tokens_out": 4292,
+   "tokens_reasoning": 4280,
+   "tokens_exact": true,
+   "secs": 4.8,
+   "list_cost_usd": 0.0015786099999999998,
+   "billed_usd": 0.00157861,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H152|3|943c3556"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00157861,
+   "text_end": "1/4"
+  },
+  "H153": {
+   "answer": "C",
+   "answer_from": "whole reply",
+   "answer_pinned": "C",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797289910-LVQCA3P0TwFxGWOUjJaR",
+   "finish_reason": "stop",
+   "tokens_in": 342,
+   "tokens_out": 1824,
+   "tokens_reasoning": 1814,
+   "tokens_exact": true,
+   "secs": 2.8,
+   "list_cost_usd": 0.0007147799999999999,
+   "billed_usd": 0.00071478,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H153|1|000118f5"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00071478,
+   "text_end": "C"
+  },
+  "H154": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H154|3|fbf0578d"
+   }
+  },
+  "H155": {
+   "answer": "handplane",
+   "answer_from": "whole reply",
+   "answer_pinned": "handplane",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797290167-slMVG5jW5yFOTEcfNNKN",
+   "finish_reason": "stop",
+   "tokens_in": 334,
+   "tokens_out": 7434,
+   "tokens_reasoning": 7423,
+   "tokens_exact": true,
+   "secs": 8.1,
+   "list_cost_usd": 0.00273302,
+   "billed_usd": 0.00273302,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H155|2|051a858e"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00273302,
+   "text_end": "handplane"
+  },
+  "H156": {
+   "answer": "48",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "48",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797290248-Xw7nXv8Y6Od1tngYdVWV",
+   "finish_reason": "stop",
+   "tokens_in": 183,
+   "tokens_out": 7468,
+   "tokens_reasoning": 7104,
+   "tokens_exact": true,
+   "secs": 8.7,
+   "list_cost_usd": 0.00271959,
+   "billed_usd": 0.00271959,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H156|1|644beead"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00271959,
+   "text_end": "The attack graph of the \\(8\\times 8\\) board is the union of the 8 row‑paths and the 8 column‑paths.  \nA rook can be removed only when it has an odd number of neighbours in the current graph.  \nThus, after all possible removals the remaining rooks must form an **Eulerian induced subgraph** (every vertex has even degree).\n\nFor an \\(n\\times n\\) board the smallest Eulerian induced subgraph has \\(2n\\) vertices:  \n* In each row at least two rooks must stay, otherwise the two rooks that are kept in the column would have odd degree.  \n* Similarly, in each column at least two rooks must stay.  \nHence at least \\(2n\\) rooks must remain.\n\nFor \\(n=8\\) this gives a lower bound of \\(2\\cdot 8=16\\) rooks that cannot be removed.  \nThe following explicit removal order shows that 48 rooks can indeed be removed, leaving exactly 16 isolated rooks (one in each of the 8 rows and 8 columns):\n\n1. Keep the rooks on the main diagonal \\((i,i)\\), \\(i=1,\\dots ,8\\).  \n2. Remove the other rooks row by row, always choosing a rook that currently has an odd number of neighbours (this is always possible because the remaining neighbours are the rooks that will be removed later).  \n3. After all non‑diagonal rooks are removed, each diagonal rook has no neighbours, so the process stops.\n\nThus the maximal number of rooks that can be removed is  \n\n\\[\n64-16=48 .\n\\]\n\nANSWER: 48"
+  },
+  "H157": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H157|3|338dc2a1"
+   }
+  },
+  "H158": {
+   "answer": "No",
+   "answer_from": "whole reply",
+   "answer_pinned": "No",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797290640-yIVdiOR8Y1sQnVmhvmOs",
+   "finish_reason": "stop",
+   "tokens_in": 155,
+   "tokens_out": 5832,
+   "tokens_reasoning": 5822,
+   "tokens_exact": true,
+   "secs": 6.4,
+   "list_cost_usd": 0.0021258699999999998,
+   "billed_usd": 0.00212587,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H158|3|79b359fb"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00212587,
+   "text_end": "No"
+  },
+  "H159": {
+   "answer": "18.00",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "18.00",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797291117-O85ukHEPMTrWNBgKCwZF",
+   "finish_reason": "stop",
+   "tokens_in": 2658,
+   "tokens_out": 8058,
+   "tokens_reasoning": 8043,
+   "tokens_exact": true,
+   "secs": 8.7,
+   "list_cost_usd": 0.0033527400000000003,
+   "billed_usd": 0.00335274,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H159|2|82626333"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00335274,
+   "text_end": "ANSWER: 18.00"
+  },
+  "H160": {
+   "answer": "29700",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "29700",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797291365-DK8Qwl3QCk16Nn3OhkMD",
+   "finish_reason": "stop",
+   "tokens_in": 214,
+   "tokens_out": 3672,
+   "tokens_reasoning": 3658,
+   "tokens_exact": true,
+   "secs": 4.3,
+   "list_cost_usd": 0.0013582999999999998,
+   "billed_usd": 0.0013583,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H160|2|0e3bd28d"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.0013583,
+   "text_end": "ANSWER: 29700"
+  },
+  "H161": {
+   "answer": "C",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "C",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797291506-M3ZvHCxNPPq85Yh55fTJ",
+   "finish_reason": "stop",
+   "tokens_in": 292,
+   "tokens_out": 349,
+   "tokens_reasoning": 337,
+   "tokens_exact": true,
+   "secs": 0.8,
+   "list_cost_usd": 0.00017528,
+   "billed_usd": 0.00017528,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H161|1|f9d5983a"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00017528,
+   "text_end": "ANSWER: C"
+  },
+  "H162": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H162|3|64b3582b"
+   }
+  },
+  "H163": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H163|3|2cf9bc5f"
+   }
+  },
+  "H164": {
+   "answer": "13725",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "13725",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797292511-b6eNqdsWtBEGadvwZpqJ",
+   "finish_reason": "stop",
+   "tokens_in": 183,
+   "tokens_out": 3258,
+   "tokens_reasoning": 2592,
+   "tokens_exact": true,
+   "secs": 3.9,
+   "list_cost_usd": 0.0012039899999999998,
+   "billed_usd": 0.00120399,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H164|1|53c1f926"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00120399,
+   "text_end": "The product can be written as  \n\n\\[\n\\prod_{a=1}^{n}\\prod_{b=1}^{n}(1+\\omega^{ab}),\\qquad n=2015,\\;\\omega=e^{2\\pi i/n}.\n\\]\n\nFor a fixed \\(a\\) let \\(d=\\gcd(a,n)\\).  \nThen \\(ab\\bmod n\\) runs over all multiples of \\(d\\) each \\(d\\) times, giving\n\n\\[\n\\prod_{b=1}^{n}(1+\\omega^{ab})=\n\\Bigl(\\prod_{k=0}^{n/d-1}(1+\\omega^{dk})\\Bigr)^{d}.\n\\]\n\nLet \\(m=n/d\\).  Since \\(\\omega^{d}=e^{2\\pi i/m}\\), the inner product is  \n\n\\[\n\\prod_{k=0}^{m-1}(1+\\zeta^{k}),\\qquad \\zeta=e^{2\\pi i/m}.\n\\]\n\nUsing \\(x^m-1=\\prod_{k=0}^{m-1}(x-\\zeta^k)\\) with \\(x=-1\\),\n\n\\[\n\\prod_{k=0}^{m-1}(-1-\\zeta^k)=(-1)^m-1,\n\\]\nhence  \n\n\\[\n\\prod_{k=0}^{m-1}(1+\\zeta^{k})=(-1)^m\\bigl((-1)^m-1\\bigr)=1-(-1)^m.\n\\]\n\nFor odd \\(m\\) (which holds for all divisors of \\(n=2015\\) because \\(2015\\) is odd) this product equals \\(2\\).  \nThus each \\(a\\) contributes a factor \\(2^d\\), where \\(d=\\gcd(a,n)\\).\n\nLet \\(S(n)=\\sum_{d\\mid n} d\\,\\phi(n/d)\\).  \nThe total product equals \\(2^{S(n)}\\); hence the desired logarithm is \\(S(n)\\).\n\nThe function \\(S(n)=\\sum_{d\\mid n} d\\,\\phi(n/d)\\) is multiplicative.  \nFor a prime power \\(p^e\\),\n\n\\[\nS(p^e)=\\sum_{k=0}^{e} p^k\\,\\phi(p^{e-k})\n      =p^e+e\\,p^{e-1}(p-1).\n\\]\n\nWith \\(n=5\\cdot13\\cdot31\\) (all exponents \\(1\\)),\n\n\\[\nS(5)=5+4=9,\\qquad\nS(13)=13+12=25,\\qquad\nS(31)=31+30=61.\n\\]\n\nThus  \n\n\\[\nS(2015)=9\\cdot25\\cdot61=13725.\n\\]\n\nTherefore  \n\n\\[\n\\log_2\\!\\left(\\prod_{a=1}^{2015}\\prod_{b=1}^{2015}(1+e^{2\\pi i a b/2015})\\right)=13725.\n\\]\n\nANSWER: 13725"
+  },
+  "H165": {
+   "answer": "19",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "19",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797293070-0z31OnKCwrjW5qd4VsKU",
+   "finish_reason": "stop",
+   "tokens_in": 1022,
+   "tokens_out": 8843,
+   "tokens_reasoning": 8830,
+   "tokens_exact": true,
+   "secs": 14.6,
+   "list_cost_usd": 0.0033572199999999997,
+   "billed_usd": 0.00329578,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H165|2|6c3d76c6"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00329578,
+   "text_end": "ANSWER: 19"
+  },
+  "H166": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H166|3|cb5d192b"
+   }
+  },
+  "H167": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H167|3|29af3853"
+   }
+  },
+  "H168": {
+   "answer": "1/4",
+   "answer_from": "whole reply",
+   "answer_pinned": "1/4",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797293853-FUkK34oVbZlWHKc4KDx9",
+   "finish_reason": "stop",
+   "tokens_in": 203,
+   "tokens_out": 6760,
+   "tokens_reasoning": 6748,
+   "tokens_exact": true,
+   "secs": 7.6,
+   "list_cost_usd": 0.00246811,
+   "billed_usd": 0.00246811,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H168|1|c47866d9"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00246811,
+   "text_end": "1/4"
+  },
+  "H169": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H169|3|c89bc188"
+   }
+  },
+  "H170": {
+   "answer": "1",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "1",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797294005-TUYm26JokDAFBsdU6cwT",
+   "finish_reason": "stop",
+   "tokens_in": 199,
+   "tokens_out": 1352,
+   "tokens_reasoning": 1339,
+   "tokens_exact": true,
+   "secs": 2,
+   "list_cost_usd": 0.0005205499999999999,
+   "billed_usd": 0.00052055,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H170|1|c7639b0a"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00052055,
+   "text_end": "ANSWER: 1"
+  },
+  "H171": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H171|3|97f51ad4"
+   }
+  },
+  "H172": {
+   "answer": "2n",
+   "answer_from": "whole reply",
+   "answer_pinned": "2n",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797294822-i4QiNTqhf9nO9Zo9TdlJ",
+   "finish_reason": "stop",
+   "tokens_in": 205,
+   "tokens_out": 2346,
+   "tokens_reasoning": 2335,
+   "tokens_exact": true,
+   "secs": 2.7,
+   "list_cost_usd": 0.00087941,
+   "billed_usd": 0.00087941,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H172|1|e478ab90"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00087941,
+   "text_end": "2n"
+  },
+  "H173": {
+   "answer": "4",
+   "answer_from": "whole reply",
+   "answer_pinned": "4",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797295563-EaibE7Jt01G6jLQLc0tX",
+   "finish_reason": "stop",
+   "tokens_in": 1025,
+   "tokens_out": 705,
+   "tokens_reasoning": 695,
+   "tokens_exact": true,
+   "secs": 1.4,
+   "list_cost_usd": 0.00042804999999999997,
+   "billed_usd": 0.00042805,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H173|1|f65eef79"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00042805,
+   "text_end": "4"
+  },
+  "H174": {
+   "answer": "n",
+   "answer_from": "whole reply",
+   "answer_pinned": "n",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797295635-E9MmNFyymnpAmHGU91JZ",
+   "finish_reason": "stop",
+   "tokens_in": 361,
+   "tokens_out": 4743,
+   "tokens_reasoning": 4733,
+   "tokens_exact": true,
+   "secs": 6,
+   "list_cost_usd": 0.00176885,
+   "billed_usd": 0.00174837,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H174|3|13d698dc"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00174837,
+   "text_end": "n"
+  },
+  "H175": {
+   "answer": "0",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "0",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797295810-lD3LLVsniHeCP5H24C8e",
+   "finish_reason": "stop",
+   "tokens_in": 595,
+   "tokens_out": 8721,
+   "tokens_reasoning": 8708,
+   "tokens_exact": true,
+   "secs": 9.5,
+   "list_cost_usd": 0.00324071,
+   "billed_usd": 0.00324071,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H175|2|cec6cf52"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00324071,
+   "text_end": "ANSWER: 0"
+  },
+  "H176": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H176|3|ca9b31ec"
+   }
+  },
+  "H177": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H177|3|f39b1d64"
+   }
+  },
+  "H178": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H178|3|21f56f3d"
+   }
+  },
+  "H179": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H179|3|b2bbb143"
+   }
+  },
+  "H180": {
+   "answer": "127009",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "127009",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797297552-hGjLtlbITvTDb8K5r7L3",
+   "finish_reason": "stop",
+   "tokens_in": 199,
+   "tokens_out": 6625,
+   "tokens_reasoning": 6611,
+   "tokens_exact": true,
+   "secs": 7.3,
+   "list_cost_usd": 0.00241883,
+   "billed_usd": 0.00241883,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H180|1|5451805e"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00241883,
+   "text_end": "ANSWER: 127009"
+  },
+  "H181": {
+   "answer": "Yes",
+   "answer_from": "whole reply",
+   "answer_pinned": "Yes",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797297583-KATcPljO2CioiQ7rjOo1",
+   "finish_reason": "stop",
+   "tokens_in": 180,
+   "tokens_out": 555,
+   "tokens_reasoning": 545,
+   "tokens_exact": true,
+   "secs": 0.9,
+   "list_cost_usd": 0.0002304,
+   "billed_usd": 0.0002304,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H181|1|5eba3a25"
+   },
+   "from": "whole reply",
+   "costUSD": 0.0002304,
+   "text_end": "Yes"
+  },
+  "H182": {
+   "answer": "45360",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "45360",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797297956-9VxN5gdNzf5v81FJlsIz",
+   "finish_reason": "stop",
+   "tokens_in": 222,
+   "tokens_out": 5337,
+   "tokens_reasoning": 5323,
+   "tokens_exact": true,
+   "secs": 6.1,
+   "list_cost_usd": 0.00195906,
+   "billed_usd": 0.00195906,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H182|1|f3c6e9f7"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00195906,
+   "text_end": "ANSWER: 45360"
+  },
+  "H183": {
+   "answer": "unknown",
+   "answer_from": "whole reply",
+   "answer_pinned": "unknown",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797298115-ljlxbHtQWGFjzzrn4110",
+   "finish_reason": "stop",
+   "tokens_in": 1799,
+   "tokens_out": 3321,
+   "tokens_reasoning": 3311,
+   "tokens_exact": true,
+   "secs": 4.1,
+   "list_cost_usd": 0.0015013899999999998,
+   "billed_usd": 0.00150139,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H183|1|61dd21b7"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00150139,
+   "text_end": "unknown"
+  },
+  "H184": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H184|3|4606c085"
+   }
+  },
+  "H185": {
+   "answer": "I",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "I",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797298521-RMD0zC1HjY9Sr8dqx6OQ",
+   "finish_reason": "stop",
+   "tokens_in": 317,
+   "tokens_out": 862,
+   "tokens_reasoning": 850,
+   "tokens_exact": true,
+   "secs": 1.3,
+   "list_cost_usd": 0.00036420999999999996,
+   "billed_usd": 0.00036421,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H185|1|97a06871"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00036421,
+   "text_end": "ANSWER: I"
+  },
+  "H186": {
+   "answer": "-90",
+   "answer_from": "whole reply",
+   "answer_pinned": "-90",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797299075-T873hx5PFWPvWTyFKTCr",
+   "finish_reason": "stop",
+   "tokens_in": 164,
+   "tokens_out": 6377,
+   "tokens_reasoning": 6366,
+   "tokens_exact": true,
+   "secs": 7.1,
+   "list_cost_usd": 0.0023236,
+   "billed_usd": 0.0023236,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H186|2|d4803cc9"
+   },
+   "from": "whole reply",
+   "costUSD": 0.0023236,
+   "text_end": "-90"
+  },
+  "H187": {
+   "answer": "fox",
+   "answer_from": "whole reply",
+   "answer_pinned": "fox",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797299132-trpBM9H1TsjbPuF1C4uJ",
+   "finish_reason": "stop",
+   "tokens_in": 2141,
+   "tokens_out": 5259,
+   "tokens_reasoning": 5249,
+   "tokens_exact": true,
+   "secs": 6.1,
+   "list_cost_usd": 0.00225721,
+   "billed_usd": 0.00225721,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H187|1|e6e0f2ec"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00225721,
+   "text_end": "fox"
+  },
+  "H188": {
+   "answer": "0",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "0",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797299211-mPuLrm5TZAhGQbhEbESB",
+   "finish_reason": "stop",
+   "tokens_in": 178,
+   "tokens_out": 3489,
+   "tokens_reasoning": 3476,
+   "tokens_exact": true,
+   "secs": 4,
+   "list_cost_usd": 0.0012863,
+   "billed_usd": 0.0012863,
+   "attempts": 2,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H188|2|52c524f1"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.0012863,
+   "text_end": "ANSWER: 0"
+  },
+  "H189": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H189|3|5df26eda"
+   }
+  },
+  "H190": {
+   "answer": "25/49",
+   "answer_from": "whole reply",
+   "answer_pinned": "25/49",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797300166-T1JfCRI1PycXobDuz0mi",
+   "finish_reason": "stop",
+   "tokens_in": 334,
+   "tokens_out": 2909,
+   "tokens_reasoning": 2897,
+   "tokens_exact": true,
+   "secs": 3.6,
+   "list_cost_usd": 0.00110402,
+   "billed_usd": 0.00110402,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H190|1|45f33d64"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00110402,
+   "text_end": "25/49"
+  },
+  "H191": {
+   "answer": "(C) Helga",
+   "answer_from": "whole reply",
+   "answer_pinned": "(C) Helga",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797300721-kMrqjArNKYjwHtjZHCqG",
+   "finish_reason": "stop",
+   "tokens_in": 3413,
+   "tokens_out": 3996,
+   "tokens_reasoning": 3983,
+   "tokens_exact": true,
+   "secs": 4.8,
+   "list_cost_usd": 0.00201877,
+   "billed_usd": 0.00201877,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H191|3|ad6b7b9e"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00201877,
+   "text_end": "(C) Helga"
+  },
+  "H192": {
+   "answer": "3",
+   "answer_from": "whole reply",
+   "answer_pinned": "3",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797301066-rG3sB7cEAgORpCNkKVNh",
+   "finish_reason": "stop",
+   "tokens_in": 174,
+   "tokens_out": 1635,
+   "tokens_reasoning": 1625,
+   "tokens_exact": true,
+   "secs": 2.2,
+   "list_cost_usd": 0.0006181800000000001,
+   "billed_usd": 0.00061818,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H192|1|b10ecfda"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00061818,
+   "text_end": "3"
+  },
+  "H193": {
+   "answer": "mussar",
+   "answer_from": "whole reply",
+   "answer_pinned": "mussar",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797301150-4pByHwYzyySZwnErz2te",
+   "finish_reason": "stop",
+   "tokens_in": 352,
+   "tokens_out": 2732,
+   "tokens_reasoning": 2720,
+   "tokens_exact": true,
+   "secs": 3.5,
+   "list_cost_usd": 0.00104336,
+   "billed_usd": 0.00104336,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H193|1|5d1e80fd"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00104336,
+   "text_end": "mussar"
+  },
+  "H194": {
+   "answer": "28",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "28",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797301710-hNssJPffRfvbkeObZAVl",
+   "finish_reason": "stop",
+   "tokens_in": 199,
+   "tokens_out": 1198,
+   "tokens_reasoning": 976,
+   "tokens_exact": true,
+   "secs": 2.1,
+   "list_cost_usd": 0.00046510999999999997,
+   "billed_usd": 0.00046511,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H194|1|4acc4f16"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00046511,
+   "text_end": "The seats form four independent paths, one for each residue class modulo 4.  \nFor each residue class we have a path of length \\(n\\) vertices, and the maximum\nsize of an independent set in a path of \\(n\\) vertices is \\(\\lceil n/2\\rceil\\).\n\n- Residue 1: 14 vertices → \\(\\lceil 14/2\\rceil = 7\\)  \n- Residue 2: 14 vertices → \\(\\lceil 14/2\\rceil = 7\\)  \n- Residue 3: 14 vertices → \\(\\lceil 14/2\\rceil = 7\\)  \n- Residue 0: 13 vertices → \\(\\lceil 13/2\\rceil = 7\\)\n\nAdding these gives \\(7+7+7+7 = 28\\).\n\nHence at most **28** contestants can be seated in a row of 55 seats without any two being exactly 4 seats apart.\n\nANSWER: 28"
+  },
+  "H195": {
+   "answer": "-5",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "-5",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797301926-yOyR8dHSGXHVlFFHKJ5H",
+   "finish_reason": "stop",
+   "tokens_in": 501,
+   "tokens_out": 4461,
+   "tokens_reasoning": 4448,
+   "tokens_exact": true,
+   "secs": 5.1,
+   "list_cost_usd": 0.00169113,
+   "billed_usd": 0.00169113,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H195|1|1f483149"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00169113,
+   "text_end": "ANSWER: -5"
+  },
+  "H196": {
+   "answer": "-9",
+   "answer_from": "whole reply",
+   "answer_pinned": "-9",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797302169-K6h370418nnXkUKTXcdC",
+   "finish_reason": "stop",
+   "tokens_in": 170,
+   "tokens_out": 5010,
+   "tokens_reasoning": 4999,
+   "tokens_exact": true,
+   "secs": 5.7,
+   "list_cost_usd": 0.0018325,
+   "billed_usd": 0.0018325,
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H196|3|c465ce65"
+   },
+   "from": "whole reply",
+   "costUSD": 0.0018325,
+   "text_end": "-9"
+  },
+  "H197": {
+   "answer": "D",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "D",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797302197-BHXxUCAML5HFjellAOYt",
+   "finish_reason": "stop",
+   "tokens_in": 1165,
+   "tokens_out": 7399,
+   "tokens_reasoning": 7387,
+   "tokens_exact": true,
+   "secs": 8.2,
+   "list_cost_usd": 0.00286169,
+   "billed_usd": 0.00286169,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H197|1|7fce82ef"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00286169,
+   "text_end": "ANSWER: D"
+  },
+  "H198": {
+   "answer": "1/3",
+   "answer_from": "whole reply",
+   "answer_pinned": "1/3",
+   "answer_pinned_from": "whole reply",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797302322-rHDfN2aF10cQQbjF7G6k",
+   "finish_reason": "stop",
+   "tokens_in": 225,
+   "tokens_out": 617,
+   "tokens_reasoning": 605,
+   "tokens_exact": true,
+   "secs": 1.1,
+   "list_cost_usd": 0.00026037,
+   "billed_usd": 0.00026037,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H198|1|e6b45578"
+   },
+   "from": "whole reply",
+   "costUSD": 0.00026037,
+   "text_end": "1/3"
+  },
+  "H199": {
+   "answer": "1110",
+   "answer_from": "ANSWER line",
+   "answer_pinned": "1110",
+   "answer_pinned_from": "ANSWER line",
+   "served_model": "openai/gpt-oss-20b",
+   "host": "Groq",
+   "gen_id": "gen-1797302441-Ssb2VaUiyyWKaKh2MsSE",
+   "finish_reason": "stop",
+   "tokens_in": 1913,
+   "tokens_out": 5687,
+   "tokens_reasoning": 5673,
+   "tokens_exact": true,
+   "secs": 6.8,
+   "list_cost_usd": 0.00237253,
+   "billed_usd": 0.00237253,
+   "attempts": 1,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H199|1|81c5b210"
+   },
+   "from": "ANSWER line",
+   "costUSD": 0.00237253,
+   "text_end": "ANSWER: 1110"
+  },
+  "H200": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H200|3|0e58987b"
+   }
+  }
+ },
+ "failures": {
+  "H002": [
+   {
+    "at": "2026-12-14T06:34:54.529Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10159,
+    "uid": "gpt-oss-20b@groq|pilot|1|H002|1|744dfc3b"
+   }
+  ],
+  "H006": [
+   {
+    "at": "2026-12-14T06:35:12.739Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9883,
+    "uid": "gpt-oss-20b@groq|pilot|1|H006|1|1a6a31ee"
+   },
+   {
+    "at": "2026-12-14T06:35:22.484Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9739,
+    "uid": "gpt-oss-20b@groq|pilot|1|H006|2|88525f3f"
+   }
+  ],
+  "H008": [
+   {
+    "at": "2026-12-14T06:38:33.574Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9959,
+    "uid": "gpt-oss-20b@groq|pilot|1|H008|1|74e67372"
+   },
+   {
+    "at": "2026-12-14T06:38:43.563Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9986,
+    "uid": "gpt-oss-20b@groq|pilot|1|H008|2|0da073db"
+   },
+   {
+    "at": "2026-12-14T06:38:53.360Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9792,
+    "uid": "gpt-oss-20b@groq|pilot|1|H008|3|c0e3dc2a"
+   }
+  ],
+  "H010": [
+   {
+    "at": "2026-12-14T06:43:03.975Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9823,
+    "uid": "gpt-oss-20b@groq|pilot|1|H010|1|48748864"
+   },
+   {
+    "at": "2026-12-14T06:43:14.007Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10026,
+    "uid": "gpt-oss-20b@groq|pilot|1|H010|2|742aed95"
+   },
+   {
+    "at": "2026-12-14T06:43:23.798Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9786,
+    "uid": "gpt-oss-20b@groq|pilot|1|H010|3|8703d7f8"
+   }
+  ],
+  "H011": [
+   {
+    "at": "2026-12-14T06:43:56.111Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10052,
+    "uid": "gpt-oss-20b@groq|pilot|1|H011|1|d9a58f1d"
+   }
+  ],
+  "H013": [
+   {
+    "at": "2026-12-14T06:52:58.419Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10164,
+    "uid": "gpt-oss-20b@groq|pilot|1|H013|1|33239041"
+   },
+   {
+    "at": "2026-12-14T06:53:08.195Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9770,
+    "uid": "gpt-oss-20b@groq|pilot|1|H013|2|63640b84"
+   },
+   {
+    "at": "2026-12-14T06:53:18.003Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9803,
+    "uid": "gpt-oss-20b@groq|pilot|1|H013|3|e40b995b"
+   }
+  ],
+  "H015": [
+   {
+    "at": "2026-12-14T07:02:38.263Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 11859,
+    "uid": "gpt-oss-20b@groq|pilot|1|H015|1|5eee3c9a"
+   },
+   {
+    "at": "2026-12-14T07:02:48.469Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10201,
+    "uid": "gpt-oss-20b@groq|pilot|1|H015|2|260fd3bd"
+   }
+  ],
+  "H016": [
+   {
+    "at": "2026-12-14T07:05:39.961Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10079,
+    "uid": "gpt-oss-20b@groq|pilot|1|H016|1|e69f9c9b"
+   },
+   {
+    "at": "2026-12-14T07:05:50.183Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10217,
+    "uid": "gpt-oss-20b@groq|pilot|1|H016|2|257d5f3b"
+   },
+   {
+    "at": "2026-12-14T07:06:00.800Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10611,
+    "uid": "gpt-oss-20b@groq|pilot|1|H016|3|f12045c5"
+   }
+  ],
+  "H018": [
+   {
+    "at": "2026-12-14T07:10:51.942Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10007,
+    "uid": "gpt-oss-20b@groq|pilot|1|H018|1|4fe97830"
+   },
+   {
+    "at": "2026-12-14T07:11:01.657Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9711,
+    "uid": "gpt-oss-20b@groq|pilot|1|H018|2|376654b6"
+   },
+   {
+    "at": "2026-12-14T07:11:11.322Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9660,
+    "uid": "gpt-oss-20b@groq|pilot|1|H018|3|441d9234"
+   }
+  ],
+  "H019": [
+   {
+    "at": "2026-12-14T07:22:05.829Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10064,
+    "uid": "gpt-oss-20b@groq|pilot|1|H019|1|888834c8"
+   },
+   {
+    "at": "2026-12-14T07:22:15.799Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9963,
+    "uid": "gpt-oss-20b@groq|pilot|1|H019|2|af42574d"
+   }
+  ],
+  "H021": [
+   {
+    "at": "2026-12-14T07:23:56.189Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10700,
+    "uid": "gpt-oss-20b@groq|pilot|1|H021|1|cdee3e17"
+   },
+   {
+    "at": "2026-12-14T07:24:05.757Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9563,
+    "uid": "gpt-oss-20b@groq|pilot|1|H021|2|98c4a9b5"
+   },
+   {
+    "at": "2026-12-14T07:24:16.293Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10531,
+    "uid": "gpt-oss-20b@groq|pilot|1|H021|3|7f66cdc8"
+   }
+  ],
+  "H023": [
+   {
+    "at": "2026-12-14T07:32:49.400Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10048,
+    "uid": "gpt-oss-20b@groq|pilot|1|H023|1|ccfbbba9"
+   },
+   {
+    "at": "2026-12-14T07:32:59.155Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9750,
+    "uid": "gpt-oss-20b@groq|pilot|1|H023|2|3ec9837e"
+   },
+   {
+    "at": "2026-12-14T07:33:08.965Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9804,
+    "uid": "gpt-oss-20b@groq|pilot|1|H023|3|6ada3b17"
+   }
+  ],
+  "H025": [
+   {
+    "at": "2026-12-14T11:58:08.727Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10031,
+    "uid": "gpt-oss-20b@groq|pilot|1|H025|3|045ff831"
+   },
+   {
+    "at": "2026-12-14T14:34:49.982Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10500,
+    "uid": "gpt-oss-20b@groq|pilot|1|H025|2|e79356cf"
+   },
+   {
+    "at": "2026-12-14T14:35:00.494Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10505,
+    "uid": "gpt-oss-20b@groq|pilot|1|H025|3|eed4ba5c"
+   }
+  ],
+  "H027": [
+   {
+    "at": "2026-12-14T11:58:32.996Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10188,
+    "uid": "gpt-oss-20b@groq|pilot|1|H027|1|341cecc9"
+   },
+   {
+    "at": "2026-12-14T11:58:43.244Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10243,
+    "uid": "gpt-oss-20b@groq|pilot|1|H027|2|f7d1f02f"
+   },
+   {
+    "at": "2026-12-14T13:39:41.533Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10071,
+    "uid": "gpt-oss-20b@groq|pilot|1|H027|6|e53eefd4"
+   }
+  ],
+  "H026": [
+   {
+    "at": "2026-12-14T11:58:33.425Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10976,
+    "uid": "gpt-oss-20b@groq|pilot|1|H026|1|f82559d3"
+   },
+   {
+    "at": "2026-12-14T11:58:43.294Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9864,
+    "uid": "gpt-oss-20b@groq|pilot|1|H026|2|e55461d1"
+   },
+   {
+    "at": "2026-12-14T13:39:41.566Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10097,
+    "uid": "gpt-oss-20b@groq|pilot|1|H026|6|b3f94933"
+   }
+  ],
+  "H030": [
+   {
+    "at": "2026-12-14T14:47:02.914Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10017,
+    "uid": "gpt-oss-20b@groq|pilot|1|H030|1|d96f1738"
+   },
+   {
+    "at": "2026-12-14T14:47:13.158Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10239,
+    "uid": "gpt-oss-20b@groq|pilot|1|H030|2|7cc306d1"
+   }
+  ],
+  "H032": [
+   {
+    "at": "2026-12-14T14:56:59.749Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10997,
+    "uid": "gpt-oss-20b@groq|pilot|1|H032|1|53e3c467"
+   },
+   {
+    "at": "2026-12-14T14:57:09.843Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10088,
+    "uid": "gpt-oss-20b@groq|pilot|1|H032|2|cefd185f"
+   },
+   {
+    "at": "2026-12-14T14:57:20.654Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10807,
+    "uid": "gpt-oss-20b@groq|pilot|1|H032|3|c0db0300"
+   }
+  ],
+  "H035": [
+   {
+    "at": "2026-12-14T15:20:27.372Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10328,
+    "uid": "gpt-oss-20b@groq|pilot|1|H035|1|5e647825"
+   }
+  ],
+  "H036": [
+   {
+    "at": "2026-12-14T15:22:41.454Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10558,
+    "uid": "gpt-oss-20b@groq|pilot|1|H036|1|9aa7ba38"
+   },
+   {
+    "at": "2026-12-14T15:22:51.434Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9975,
+    "uid": "gpt-oss-20b@groq|pilot|1|H036|2|2fdb588f"
+   },
+   {
+    "at": "2026-12-14T15:23:01.531Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10091,
+    "uid": "gpt-oss-20b@groq|pilot|1|H036|3|70fd1c50"
+   }
+  ],
+  "H039": [
+   {
+    "at": "2026-12-14T15:27:23.177Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10377,
+    "uid": "gpt-oss-20b@groq|pilot|1|H039|1|40807fa7"
+   },
+   {
+    "at": "2026-12-14T15:27:35.973Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 12791,
+    "uid": "gpt-oss-20b@groq|pilot|1|H039|2|2f173c07"
+   }
+  ],
+  "H040": [
+   {
+    "at": "2026-12-14T15:29:11.637Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10081,
+    "uid": "gpt-oss-20b@groq|pilot|1|H040|1|34288a22"
+   },
+   {
+    "at": "2026-12-14T15:29:21.994Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10351,
+    "uid": "gpt-oss-20b@groq|pilot|1|H040|2|f5dba872"
+   },
+   {
+    "at": "2026-12-14T15:29:32.290Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10292,
+    "uid": "gpt-oss-20b@groq|pilot|1|H040|3|086ea702"
+   }
+  ],
+  "H042": [
+   {
+    "at": "2026-12-14T15:44:25.946Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10418,
+    "uid": "gpt-oss-20b@groq|pilot|1|H042|1|65794012"
+   },
+   {
+    "at": "2026-12-14T15:44:35.902Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9952,
+    "uid": "gpt-oss-20b@groq|pilot|1|H042|2|342f809b"
+   }
+  ],
+  "H044": [
+   {
+    "at": "2026-12-14T15:44:58.446Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10102,
+    "uid": "gpt-oss-20b@groq|pilot|1|H044|1|ca1b4107"
+   },
+   {
+    "at": "2026-12-14T15:45:08.411Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9959,
+    "uid": "gpt-oss-20b@groq|pilot|1|H044|2|f059ae0d"
+   },
+   {
+    "at": "2026-12-14T15:45:18.862Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10447,
+    "uid": "gpt-oss-20b@groq|pilot|1|H044|3|dcb29fd0"
+   }
+  ],
+  "H046": [
+   {
+    "at": "2026-12-14T15:55:57.523Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10218,
+    "uid": "gpt-oss-20b@groq|pilot|1|H046|1|0f77d1e1"
+   }
+  ],
+  "H047": [
+   {
+    "at": "2026-12-14T16:04:59.447Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10346,
+    "uid": "gpt-oss-20b@groq|pilot|1|H047|1|6dc2afe5"
+   },
+   {
+    "at": "2026-12-14T16:05:09.490Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10039,
+    "uid": "gpt-oss-20b@groq|pilot|1|H047|2|56e8aeb0"
+   },
+   {
+    "at": "2026-12-14T16:05:19.330Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9835,
+    "uid": "gpt-oss-20b@groq|pilot|1|H047|3|6efeff51"
+   }
+  ],
+  "H048": [
+   {
+    "at": "2026-12-14T16:05:23.794Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10251,
+    "uid": "gpt-oss-20b@groq|pilot|1|H048|1|d4be6b2c"
+   },
+   {
+    "at": "2026-12-14T16:05:34.041Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10242,
+    "uid": "gpt-oss-20b@groq|pilot|1|H048|2|80ad25aa"
+   },
+   {
+    "at": "2026-12-14T16:05:43.982Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9937,
+    "uid": "gpt-oss-20b@groq|pilot|1|H048|3|fc5d7169"
+   }
+  ],
+  "H049": [
+   {
+    "at": "2026-12-14T16:11:35.417Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10178,
+    "uid": "gpt-oss-20b@groq|pilot|1|H049|1|0f554816"
+   },
+   {
+    "at": "2026-12-14T16:11:45.710Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10288,
+    "uid": "gpt-oss-20b@groq|pilot|1|H049|2|c60dec09"
+   },
+   {
+    "at": "2026-12-14T16:11:55.736Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10021,
+    "uid": "gpt-oss-20b@groq|pilot|1|H049|3|bdc005d0"
+   }
+  ],
+  "H054": [
+   {
+    "at": "2026-12-14T16:29:05.185Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10262,
+    "uid": "gpt-oss-20b@groq|pilot|1|H054|1|a36e861e"
+   },
+   {
+    "at": "2026-12-14T16:29:15.115Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9925,
+    "uid": "gpt-oss-20b@groq|pilot|1|H054|2|ce172211"
+   },
+   {
+    "at": "2026-12-14T16:29:24.960Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9842,
+    "uid": "gpt-oss-20b@groq|pilot|1|H054|3|b71315ce"
+   }
+  ],
+  "H055": [
+   {
+    "at": "2026-12-14T16:38:07.315Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10298,
+    "uid": "gpt-oss-20b@groq|pilot|1|H055|1|dbd69d32"
+   },
+   {
+    "at": "2026-12-14T16:38:17.372Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10053,
+    "uid": "gpt-oss-20b@groq|pilot|1|H055|2|461db706"
+   },
+   {
+    "at": "2026-12-14T16:38:27.300Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9923,
+    "uid": "gpt-oss-20b@groq|pilot|1|H055|3|9a379f1c"
+   }
+  ],
+  "H056": [
+   {
+    "at": "2026-12-14T16:48:59.731Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10269,
+    "uid": "gpt-oss-20b@groq|pilot|1|H056|1|6fb9a488"
+   },
+   {
+    "at": "2026-12-14T16:49:09.728Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9992,
+    "uid": "gpt-oss-20b@groq|pilot|1|H056|2|37b088d5"
+   },
+   {
+    "at": "2026-12-14T16:49:19.647Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9915,
+    "uid": "gpt-oss-20b@groq|pilot|1|H056|3|14c9485d"
+   }
+  ],
+  "H058": [
+   {
+    "at": "2026-12-14T16:52:25.566Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10155,
+    "uid": "gpt-oss-20b@groq|pilot|1|H058|1|8d2ab9e5"
+   },
+   {
+    "at": "2026-12-14T16:52:35.601Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10031,
+    "uid": "gpt-oss-20b@groq|pilot|1|H058|2|bfbe920d"
+   },
+   {
+    "at": "2026-12-14T16:52:45.579Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9972,
+    "uid": "gpt-oss-20b@groq|pilot|1|H058|3|87091b93"
+   }
+  ],
+  "H059": [
+   {
+    "at": "2026-12-14T17:09:16.104Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10050,
+    "uid": "gpt-oss-20b@groq|pilot|1|H059|1|c445b4ea"
+   }
+  ],
+  "H060": [
+   {
+    "at": "2026-12-14T17:20:53.553Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 55556,
+    "uid": "gpt-oss-20b@groq|pilot|1|H060|1|e142acf2"
+   },
+   {
+    "at": "2026-12-14T17:21:04.198Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10640,
+    "uid": "gpt-oss-20b@groq|pilot|1|H060|2|eeb77974"
+   }
+  ],
+  "H061": [
+   {
+    "at": "2026-12-14T17:22:55.705Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10325,
+    "uid": "gpt-oss-20b@groq|pilot|1|H061|1|4376a798"
+   },
+   {
+    "at": "2026-12-14T17:23:06.209Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10498,
+    "uid": "gpt-oss-20b@groq|pilot|1|H061|2|5926a517"
+   },
+   {
+    "at": "2026-12-14T17:23:16.718Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10500,
+    "uid": "gpt-oss-20b@groq|pilot|1|H061|3|acb840bc"
+   }
+  ],
+  "H063": [
+   {
+    "at": "2026-12-14T17:35:59.739Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10760,
+    "uid": "gpt-oss-20b@groq|pilot|1|H063|1|be335b30"
+   },
+   {
+    "at": "2026-12-14T17:36:09.848Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10103,
+    "uid": "gpt-oss-20b@groq|pilot|1|H063|2|f8753e17"
+   },
+   {
+    "at": "2026-12-14T17:36:19.716Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9862,
+    "uid": "gpt-oss-20b@groq|pilot|1|H063|3|5163c237"
+   }
+  ],
+  "H064": [
+   {
+    "at": "2026-12-14T17:39:00.710Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1347,
+    "uid": "gpt-oss-20b@groq|pilot|1|H064|1|2be393a0"
+   },
+   {
+    "at": "2026-12-14T17:39:25.954Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10237,
+    "uid": "gpt-oss-20b@groq|pilot|1|H064|2|1223cbe8"
+   },
+   {
+    "at": "2026-12-14T17:39:35.990Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10031,
+    "uid": "gpt-oss-20b@groq|pilot|1|H064|3|5a5ce583"
+   }
+  ],
+  "H068": [
+   {
+    "at": "2026-12-14T17:58:40.474Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10564,
+    "uid": "gpt-oss-20b@groq|pilot|1|H068|1|63fae27e"
+   },
+   {
+    "at": "2026-12-14T17:58:50.646Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10168,
+    "uid": "gpt-oss-20b@groq|pilot|1|H068|2|96b40330"
+   },
+   {
+    "at": "2026-12-14T17:59:00.953Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10302,
+    "uid": "gpt-oss-20b@groq|pilot|1|H068|3|d07200e5"
+   }
+  ],
+  "H069": [
+   {
+    "at": "2026-12-14T18:02:39.384Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10511,
+    "uid": "gpt-oss-20b@groq|pilot|1|H069|1|20e66951"
+   },
+   {
+    "at": "2026-12-14T18:02:49.881Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10492,
+    "uid": "gpt-oss-20b@groq|pilot|1|H069|2|09dc0c79"
+   }
+  ],
+  "H072": [
+   {
+    "at": "2026-12-14T18:12:32.549Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9929,
+    "uid": "gpt-oss-20b@groq|pilot|1|H072|1|7b4c9392"
+   },
+   {
+    "at": "2026-12-14T18:12:42.656Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10103,
+    "uid": "gpt-oss-20b@groq|pilot|1|H072|2|f7cc33b4"
+   },
+   {
+    "at": "2026-12-14T18:12:52.556Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9895,
+    "uid": "gpt-oss-20b@groq|pilot|1|H072|3|19a3b1df"
+   }
+  ],
+  "H074": [
+   {
+    "at": "2026-12-14T18:16:26.669Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10553,
+    "uid": "gpt-oss-20b@groq|pilot|1|H074|1|af6dd6cf"
+   },
+   {
+    "at": "2026-12-14T18:16:36.402Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9728,
+    "uid": "gpt-oss-20b@groq|pilot|1|H074|2|3e0589c0"
+   }
+  ],
+  "H076": [
+   {
+    "at": "2026-12-14T18:25:36.425Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10192,
+    "uid": "gpt-oss-20b@groq|pilot|1|H076|1|04523129"
+   },
+   {
+    "at": "2026-12-14T18:25:46.620Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10190,
+    "uid": "gpt-oss-20b@groq|pilot|1|H076|2|f246a924"
+   },
+   {
+    "at": "2026-12-14T18:25:56.834Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10209,
+    "uid": "gpt-oss-20b@groq|pilot|1|H076|3|decfe1df"
+   }
+  ],
+  "H080": [
+   {
+    "at": "2026-12-14T18:43:54.410Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9927,
+    "uid": "gpt-oss-20b@groq|pilot|1|H080|1|7be0a4b4"
+   }
+  ],
+  "H084": [
+   {
+    "at": "2026-12-14T18:53:27.820Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10236,
+    "uid": "gpt-oss-20b@groq|pilot|1|H084|1|9301b56d"
+   },
+   {
+    "at": "2026-12-14T18:53:37.815Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9991,
+    "uid": "gpt-oss-20b@groq|pilot|1|H084|2|e29a539b"
+   }
+  ],
+  "H086": [
+   {
+    "at": "2026-12-14T18:57:23.379Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10095,
+    "uid": "gpt-oss-20b@groq|pilot|1|H086|1|6bfd83a6"
+   },
+   {
+    "at": "2026-12-14T18:57:33.659Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10274,
+    "uid": "gpt-oss-20b@groq|pilot|1|H086|2|e17e0d0d"
+   },
+   {
+    "at": "2026-12-14T18:57:43.788Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10124,
+    "uid": "gpt-oss-20b@groq|pilot|1|H086|3|d32ceeba"
+   }
+  ],
+  "H087": [
+   {
+    "at": "2026-12-14T18:59:37.215Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10110,
+    "uid": "gpt-oss-20b@groq|pilot|1|H087|1|970f3491"
+   }
+  ],
+  "H088": [
+   {
+    "at": "2026-12-14T19:08:18.347Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10055,
+    "uid": "gpt-oss-20b@groq|pilot|1|H088|1|b521e5e2"
+   },
+   {
+    "at": "2026-12-14T19:08:28.127Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9776,
+    "uid": "gpt-oss-20b@groq|pilot|1|H088|2|930886c4"
+   },
+   {
+    "at": "2026-12-14T19:08:38.235Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10102,
+    "uid": "gpt-oss-20b@groq|pilot|1|H088|3|6ac3043a"
+   }
+  ],
+  "H091": [
+   {
+    "at": "2026-12-14T19:17:57.615Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10203,
+    "uid": "gpt-oss-20b@groq|pilot|1|H091|1|582bbef1"
+   },
+   {
+    "at": "2026-12-14T19:18:07.461Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9840,
+    "uid": "gpt-oss-20b@groq|pilot|1|H091|2|3327ef6c"
+   },
+   {
+    "at": "2026-12-14T19:18:17.304Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9837,
+    "uid": "gpt-oss-20b@groq|pilot|1|H091|3|7848c174"
+   }
+  ],
+  "H092": [
+   {
+    "at": "2026-12-14T19:26:04.894Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9995,
+    "uid": "gpt-oss-20b@groq|pilot|1|H092|1|d2bb30ee"
+   }
+  ],
+  "H093": [
+   {
+    "at": "2026-12-14T19:27:27.158Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9820,
+    "uid": "gpt-oss-20b@groq|pilot|1|H093|1|24ed8822"
+   },
+   {
+    "at": "2026-12-14T19:27:37.264Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10101,
+    "uid": "gpt-oss-20b@groq|pilot|1|H093|2|08588836"
+   },
+   {
+    "at": "2026-12-14T19:27:38.531Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1262,
+    "uid": "gpt-oss-20b@groq|pilot|1|H093|3|1ca451e1"
+   },
+   {
+    "at": "2026-12-14T19:28:48.516Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9976,
+    "uid": "gpt-oss-20b@groq|pilot|1|H093|4|006f084f"
+   }
+  ],
+  "H094": [
+   {
+    "at": "2026-12-14T19:28:57.769Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10284,
+    "uid": "gpt-oss-20b@groq|pilot|1|H094|1|61e06931"
+   },
+   {
+    "at": "2026-12-14T19:29:07.888Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10114,
+    "uid": "gpt-oss-20b@groq|pilot|1|H094|2|042309de"
+   },
+   {
+    "at": "2026-12-14T19:29:17.943Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10051,
+    "uid": "gpt-oss-20b@groq|pilot|1|H094|3|cbe54b6d"
+   }
+  ],
+  "H095": [
+   {
+    "at": "2026-12-14T19:37:26.532Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9934,
+    "uid": "gpt-oss-20b@groq|pilot|1|H095|1|92081dca"
+   }
+  ],
+  "H096": [
+   {
+    "at": "2026-12-14T19:39:11.888Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10617,
+    "uid": "gpt-oss-20b@groq|pilot|1|H096|1|c865fe91"
+   }
+  ],
+  "H097": [
+   {
+    "at": "2026-12-14T19:42:38.627Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1473,
+    "uid": "gpt-oss-20b@groq|pilot|1|H097|1|98766a78"
+   },
+   {
+    "at": "2026-12-14T19:42:55.029Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1393,
+    "uid": "gpt-oss-20b@groq|pilot|1|H097|2|ad08b780"
+   }
+  ],
+  "H102": [
+   {
+    "at": "2026-12-14T20:11:39.393Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10899,
+    "uid": "gpt-oss-20b@groq|pilot|1|H102|1|249eadf4"
+   },
+   {
+    "at": "2026-12-14T20:11:49.275Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9876,
+    "uid": "gpt-oss-20b@groq|pilot|1|H102|2|95c67d6d"
+   },
+   {
+    "at": "2026-12-14T20:11:59.270Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9990,
+    "uid": "gpt-oss-20b@groq|pilot|1|H102|3|ce1b3737"
+   }
+  ],
+  "H104": [
+   {
+    "at": "2026-12-14T20:12:58.123Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10110,
+    "uid": "gpt-oss-20b@groq|pilot|1|H104|1|d3b74ff7"
+   },
+   {
+    "at": "2026-12-14T20:13:08.165Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10037,
+    "uid": "gpt-oss-20b@groq|pilot|1|H104|2|5996d4d3"
+   },
+   {
+    "at": "2026-12-14T20:13:18.350Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10179,
+    "uid": "gpt-oss-20b@groq|pilot|1|H104|3|c603f35d"
+   }
+  ],
+  "H105": [
+   {
+    "at": "2026-12-14T20:13:37.131Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1400,
+    "uid": "gpt-oss-20b@groq|pilot|1|H105|1|d7cd6dc4"
+   },
+   {
+    "at": "2026-12-14T20:13:53.491Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1347,
+    "uid": "gpt-oss-20b@groq|pilot|1|H105|2|06b3f257"
+   },
+   {
+    "at": "2026-12-14T20:14:35.674Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter empty (empty reply)",
+    "ms": 11175,
+    "uid": "gpt-oss-20b@groq|pilot|1|H105|3|5983d6e5"
+   }
+  ],
+  "H106": [
+   {
+    "at": "2026-12-14T20:14:22.641Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1443,
+    "uid": "gpt-oss-20b@groq|pilot|1|H106|1|e474c7f5"
+   }
+  ],
+  "H107": [
+   {
+    "at": "2026-12-14T20:17:06.201Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10115,
+    "uid": "gpt-oss-20b@groq|pilot|1|H107|1|98cd5fe7"
+   },
+   {
+    "at": "2026-12-14T20:17:16.532Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10326,
+    "uid": "gpt-oss-20b@groq|pilot|1|H107|2|a670f373"
+   },
+   {
+    "at": "2026-12-14T20:17:26.522Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9986,
+    "uid": "gpt-oss-20b@groq|pilot|1|H107|3|846fc360"
+   }
+  ],
+  "H118": [
+   {
+    "at": "2026-12-14T20:50:57.232Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10237,
+    "uid": "gpt-oss-20b@groq|pilot|1|H118|1|55f5c152"
+   },
+   {
+    "at": "2026-12-14T20:51:07.414Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10178,
+    "uid": "gpt-oss-20b@groq|pilot|1|H118|2|0b249190"
+   },
+   {
+    "at": "2026-12-14T20:51:17.501Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10082,
+    "uid": "gpt-oss-20b@groq|pilot|1|H118|3|df787c6c"
+   }
+  ],
+  "H119": [
+   {
+    "at": "2026-12-14T20:51:51.018Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10309,
+    "uid": "gpt-oss-20b@groq|pilot|1|H119|1|3e8ac7c1"
+   },
+   {
+    "at": "2026-12-14T20:52:00.741Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9717,
+    "uid": "gpt-oss-20b@groq|pilot|1|H119|2|4d575d00"
+   },
+   {
+    "at": "2026-12-14T20:52:10.679Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9933,
+    "uid": "gpt-oss-20b@groq|pilot|1|H119|3|2d469260"
+   }
+  ],
+  "H120": [
+   {
+    "at": "2026-12-14T20:52:50.672Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1416,
+    "uid": "gpt-oss-20b@groq|pilot|1|H120|1|ad4d98ae"
+   },
+   {
+    "at": "2026-12-14T20:53:15.858Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10175,
+    "uid": "gpt-oss-20b@groq|pilot|1|H120|2|fde8f150"
+   },
+   {
+    "at": "2026-12-14T20:53:17.339Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1475,
+    "uid": "gpt-oss-20b@groq|pilot|1|H120|3|a1aba6c0"
+   },
+   {
+    "at": "2026-12-14T20:54:18.727Z",
+    "kind": "rate_limited",
+    "note": "No provider could answer: OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or ad); OpenRouter rate_limited (429 {\"error\":{\"message\":\"Provider returned error\",\"code\":",
+    "ms": 1378,
+    "uid": "gpt-oss-20b@groq|pilot|1|H120|4|a567e279"
+   },
+   {
+    "at": "2026-12-14T20:56:28.562Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9826,
+    "uid": "gpt-oss-20b@groq|pilot|1|H120|5|710e5145"
+   }
+  ],
+  "H121": [
+   {
+    "at": "2026-12-14T20:58:22.420Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10479,
+    "uid": "gpt-oss-20b@groq|pilot|1|H121|1|b61751ea"
+   },
+   {
+    "at": "2026-12-14T20:58:32.592Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10167,
+    "uid": "gpt-oss-20b@groq|pilot|1|H121|2|42d81ca1"
+   },
+   {
+    "at": "2026-12-14T20:58:42.507Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9911,
+    "uid": "gpt-oss-20b@groq|pilot|1|H121|3|19232645"
+   }
+  ],
+  "H122": [
+   {
+    "at": "2026-12-14T21:04:44.315Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10177,
+    "uid": "gpt-oss-20b@groq|pilot|1|H122|1|74dd037b"
+   },
+   {
+    "at": "2026-12-14T21:04:54.331Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10012,
+    "uid": "gpt-oss-20b@groq|pilot|1|H122|2|15d4179b"
+   },
+   {
+    "at": "2026-12-14T21:05:04.596Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10260,
+    "uid": "gpt-oss-20b@groq|pilot|1|H122|3|8444de61"
+   }
+  ],
+  "H123": [
+   {
+    "at": "2026-12-14T21:10:25.279Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9913,
+    "uid": "gpt-oss-20b@groq|pilot|1|H123|1|8080a246"
+   },
+   {
+    "at": "2026-12-14T21:10:35.453Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10169,
+    "uid": "gpt-oss-20b@groq|pilot|1|H123|2|1b532c37"
+   },
+   {
+    "at": "2026-12-14T21:10:45.612Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10155,
+    "uid": "gpt-oss-20b@groq|pilot|1|H123|3|a11f82ca"
+   }
+  ],
+  "H124": [
+   {
+    "at": "2026-12-14T21:15:04.419Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9938,
+    "uid": "gpt-oss-20b@groq|pilot|1|H124|1|cc3c4816"
+   }
+  ],
+  "H127": [
+   {
+    "at": "2026-12-14T21:29:37.373Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9949,
+    "uid": "gpt-oss-20b@groq|pilot|1|H127|1|b0029477"
+   },
+   {
+    "at": "2026-12-14T21:29:47.389Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10011,
+    "uid": "gpt-oss-20b@groq|pilot|1|H127|2|52022bce"
+   },
+   {
+    "at": "2026-12-14T21:29:57.254Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9859,
+    "uid": "gpt-oss-20b@groq|pilot|1|H127|3|b0f5892f"
+   }
+  ],
+  "H129": [
+   {
+    "at": "2026-12-14T21:40:24.006Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10120,
+    "uid": "gpt-oss-20b@groq|pilot|1|H129|1|5b765404"
+   }
+  ],
+  "H130": [
+   {
+    "at": "2026-12-14T21:42:47.212Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9969,
+    "uid": "gpt-oss-20b@groq|pilot|1|H130|1|07b2f63a"
+   },
+   {
+    "at": "2026-12-14T21:42:57.096Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9876,
+    "uid": "gpt-oss-20b@groq|pilot|1|H130|2|f6db47c6"
+   },
+   {
+    "at": "2026-12-14T21:43:06.943Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9842,
+    "uid": "gpt-oss-20b@groq|pilot|1|H130|3|212093a8"
+   }
+  ],
+  "H131": [
+   {
+    "at": "2026-12-14T21:44:48.166Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10085,
+    "uid": "gpt-oss-20b@groq|pilot|1|H131|1|9414bf39"
+   },
+   {
+    "at": "2026-12-14T21:44:58.142Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9971,
+    "uid": "gpt-oss-20b@groq|pilot|1|H131|2|2215b170"
+   },
+   {
+    "at": "2026-12-14T21:45:07.994Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9846,
+    "uid": "gpt-oss-20b@groq|pilot|1|H131|3|bf1adbc0"
+   }
+  ],
+  "H132": [
+   {
+    "at": "2026-12-14T21:46:28.643Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10180,
+    "uid": "gpt-oss-20b@groq|pilot|1|H132|1|b0afde6c"
+   },
+   {
+    "at": "2026-12-14T21:46:38.417Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9769,
+    "uid": "gpt-oss-20b@groq|pilot|1|H132|2|04575b0d"
+   },
+   {
+    "at": "2026-12-14T21:46:48.431Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10009,
+    "uid": "gpt-oss-20b@groq|pilot|1|H132|3|72944dfd"
+   }
+  ],
+  "H135": [
+   {
+    "at": "2026-12-14T22:12:08.591Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9959,
+    "uid": "gpt-oss-20b@groq|pilot|1|H135|1|1b14b9fe"
+   },
+   {
+    "at": "2026-12-14T22:12:19.046Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10451,
+    "uid": "gpt-oss-20b@groq|pilot|1|H135|2|eff00e91"
+   },
+   {
+    "at": "2026-12-14T22:12:28.917Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9865,
+    "uid": "gpt-oss-20b@groq|pilot|1|H135|3|5be4cc7a"
+   }
+  ],
+  "H138": [
+   {
+    "at": "2026-12-14T22:20:25.231Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9852,
+    "uid": "gpt-oss-20b@groq|pilot|1|H138|1|90ba4fcc"
+   },
+   {
+    "at": "2026-12-14T22:20:35.076Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9840,
+    "uid": "gpt-oss-20b@groq|pilot|1|H138|2|04d202f2"
+   },
+   {
+    "at": "2026-12-14T22:20:45.149Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10068,
+    "uid": "gpt-oss-20b@groq|pilot|1|H138|3|315b732c"
+   }
+  ],
+  "H140": [
+   {
+    "at": "2026-12-14T22:33:09.418Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10317,
+    "uid": "gpt-oss-20b@groq|pilot|1|H140|1|1f558f4d"
+   },
+   {
+    "at": "2026-12-14T22:33:19.244Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9821,
+    "uid": "gpt-oss-20b@groq|pilot|1|H140|2|50fdfe32"
+   },
+   {
+    "at": "2026-12-14T22:33:29.351Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10102,
+    "uid": "gpt-oss-20b@groq|pilot|1|H140|3|177a06cd"
+   }
+  ],
+  "H141": [
+   {
+    "at": "2026-12-14T22:33:50.017Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10002,
+    "uid": "gpt-oss-20b@groq|pilot|1|H141|1|e7310bb1"
+   },
+   {
+    "at": "2026-12-14T22:34:00.095Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10073,
+    "uid": "gpt-oss-20b@groq|pilot|1|H141|2|47fa60dc"
+   },
+   {
+    "at": "2026-12-14T22:34:09.897Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9797,
+    "uid": "gpt-oss-20b@groq|pilot|1|H141|3|c364ed9f"
+   }
+  ],
+  "H144": [
+   {
+    "at": "2026-12-14T22:46:25.102Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10070,
+    "uid": "gpt-oss-20b@groq|pilot|1|H144|1|a134a74f"
+   },
+   {
+    "at": "2026-12-14T22:46:35.282Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10175,
+    "uid": "gpt-oss-20b@groq|pilot|1|H144|2|92cf9937"
+   },
+   {
+    "at": "2026-12-14T22:46:45.667Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10380,
+    "uid": "gpt-oss-20b@groq|pilot|1|H144|3|b8fbf701"
+   }
+  ],
+  "H147": [
+   {
+    "at": "2026-12-14T22:54:07.703Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9978,
+    "uid": "gpt-oss-20b@groq|pilot|1|H147|1|4aa06fe9"
+   }
+  ],
+  "H152": [
+   {
+    "at": "2026-12-14T23:10:10.518Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10129,
+    "uid": "gpt-oss-20b@groq|pilot|1|H152|1|9728aeb4"
+   },
+   {
+    "at": "2026-12-14T23:10:20.581Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10057,
+    "uid": "gpt-oss-20b@groq|pilot|1|H152|2|94665978"
+   }
+  ],
+  "H154": [
+   {
+    "at": "2026-12-14T23:14:32.996Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10076,
+    "uid": "gpt-oss-20b@groq|pilot|1|H154|1|50927f21"
+   },
+   {
+    "at": "2026-12-14T23:14:43.549Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10548,
+    "uid": "gpt-oss-20b@groq|pilot|1|H154|2|46334bbc"
+   },
+   {
+    "at": "2026-12-14T23:14:53.065Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9511,
+    "uid": "gpt-oss-20b@groq|pilot|1|H154|3|fbf0578d"
+   }
+  ],
+  "H155": [
+   {
+    "at": "2026-12-14T23:16:07.159Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10255,
+    "uid": "gpt-oss-20b@groq|pilot|1|H155|1|57e70d0a"
+   }
+  ],
+  "H157": [
+   {
+    "at": "2026-12-14T23:23:06.169Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9951,
+    "uid": "gpt-oss-20b@groq|pilot|1|H157|1|25f50149"
+   },
+   {
+    "at": "2026-12-14T23:23:15.678Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9503,
+    "uid": "gpt-oss-20b@groq|pilot|1|H157|2|0f663791"
+   },
+   {
+    "at": "2026-12-14T23:23:25.642Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9959,
+    "uid": "gpt-oss-20b@groq|pilot|1|H157|3|338dc2a1"
+   }
+  ],
+  "H158": [
+   {
+    "at": "2026-12-14T23:23:50.566Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9618,
+    "uid": "gpt-oss-20b@groq|pilot|1|H158|1|b11f568f"
+   },
+   {
+    "at": "2026-12-14T23:24:00.696Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10125,
+    "uid": "gpt-oss-20b@groq|pilot|1|H158|2|8774c36e"
+   }
+  ],
+  "H159": [
+   {
+    "at": "2026-12-14T23:31:57.494Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10074,
+    "uid": "gpt-oss-20b@groq|pilot|1|H159|1|c1f939fd"
+   }
+  ],
+  "H160": [
+   {
+    "at": "2026-12-14T23:36:05.033Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9939,
+    "uid": "gpt-oss-20b@groq|pilot|1|H160|1|7e420eea"
+   }
+  ],
+  "H162": [
+   {
+    "at": "2026-12-14T23:40:03.849Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9901,
+    "uid": "gpt-oss-20b@groq|pilot|1|H162|1|c5a462e1"
+   },
+   {
+    "at": "2026-12-14T23:40:13.560Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9705,
+    "uid": "gpt-oss-20b@groq|pilot|1|H162|2|97ad6067"
+   },
+   {
+    "at": "2026-12-14T23:40:23.362Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9797,
+    "uid": "gpt-oss-20b@groq|pilot|1|H162|3|64b3582b"
+   }
+  ],
+  "H163": [
+   {
+    "at": "2026-12-14T23:50:35.574Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10020,
+    "uid": "gpt-oss-20b@groq|pilot|1|H163|1|a7047f4a"
+   },
+   {
+    "at": "2026-12-14T23:50:45.417Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9837,
+    "uid": "gpt-oss-20b@groq|pilot|1|H163|2|0adcbf47"
+   },
+   {
+    "at": "2026-12-14T23:50:55.563Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10140,
+    "uid": "gpt-oss-20b@groq|pilot|1|H163|3|2cf9bc5f"
+   }
+  ],
+  "H165": [
+   {
+    "at": "2026-12-15T00:04:30.513Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10078,
+    "uid": "gpt-oss-20b@groq|pilot|1|H165|1|0d3eca63"
+   }
+  ],
+  "H166": [
+   {
+    "at": "2026-12-15T00:05:22.392Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10247,
+    "uid": "gpt-oss-20b@groq|pilot|1|H166|1|76de12e7"
+   },
+   {
+    "at": "2026-12-15T00:05:32.596Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10199,
+    "uid": "gpt-oss-20b@groq|pilot|1|H166|2|cb2d62c5"
+   },
+   {
+    "at": "2026-12-15T00:05:42.426Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9824,
+    "uid": "gpt-oss-20b@groq|pilot|1|H166|3|cb5d192b"
+   }
+  ],
+  "H167": [
+   {
+    "at": "2026-12-15T00:06:58.733Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9627,
+    "uid": "gpt-oss-20b@groq|pilot|1|H167|1|ce16f566"
+   },
+   {
+    "at": "2026-12-15T00:07:08.601Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9862,
+    "uid": "gpt-oss-20b@groq|pilot|1|H167|2|a370b609"
+   },
+   {
+    "at": "2026-12-15T00:07:18.333Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9727,
+    "uid": "gpt-oss-20b@groq|pilot|1|H167|3|29af3853"
+   }
+  ],
+  "H169": [
+   {
+    "at": "2026-12-15T00:19:25.222Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10243,
+    "uid": "gpt-oss-20b@groq|pilot|1|H169|1|c44b492e"
+   },
+   {
+    "at": "2026-12-15T00:19:35.177Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9948,
+    "uid": "gpt-oss-20b@groq|pilot|1|H169|2|3511525d"
+   },
+   {
+    "at": "2026-12-15T00:19:44.774Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9590,
+    "uid": "gpt-oss-20b@groq|pilot|1|H169|3|c89bc188"
+   }
+  ],
+  "H171": [
+   {
+    "at": "2026-12-15T00:32:18.919Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9730,
+    "uid": "gpt-oss-20b@groq|pilot|1|H171|1|65a92e8c"
+   },
+   {
+    "at": "2026-12-15T00:32:28.944Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10017,
+    "uid": "gpt-oss-20b@groq|pilot|1|H171|2|d3653166"
+   },
+   {
+    "at": "2026-12-15T00:32:38.769Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9819,
+    "uid": "gpt-oss-20b@groq|pilot|1|H171|3|97f51ad4"
+   }
+  ],
+  "H174": [
+   {
+    "at": "2026-12-15T00:47:04.946Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9747,
+    "uid": "gpt-oss-20b@groq|pilot|1|H174|1|502a7b87"
+   },
+   {
+    "at": "2026-12-15T00:47:15.160Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10208,
+    "uid": "gpt-oss-20b@groq|pilot|1|H174|2|a3080835"
+   }
+  ],
+  "H175": [
+   {
+    "at": "2026-12-15T00:50:10.081Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9915,
+    "uid": "gpt-oss-20b@groq|pilot|1|H175|1|2a910646"
+   }
+  ],
+  "H176": [
+   {
+    "at": "2026-12-15T00:51:33.927Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10304,
+    "uid": "gpt-oss-20b@groq|pilot|1|H176|1|579ae2c9"
+   },
+   {
+    "at": "2026-12-15T00:51:43.788Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9856,
+    "uid": "gpt-oss-20b@groq|pilot|1|H176|2|6f00a994"
+   },
+   {
+    "at": "2026-12-15T00:51:53.544Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9750,
+    "uid": "gpt-oss-20b@groq|pilot|1|H176|3|ca9b31ec"
+   }
+  ],
+  "H177": [
+   {
+    "at": "2026-12-15T00:53:27.008Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9882,
+    "uid": "gpt-oss-20b@groq|pilot|1|H177|1|4a6b7cea"
+   },
+   {
+    "at": "2026-12-15T00:53:36.854Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9840,
+    "uid": "gpt-oss-20b@groq|pilot|1|H177|2|e0f5d37b"
+   },
+   {
+    "at": "2026-12-15T00:53:46.587Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9729,
+    "uid": "gpt-oss-20b@groq|pilot|1|H177|3|f39b1d64"
+   }
+  ],
+  "H178": [
+   {
+    "at": "2026-12-15T00:58:07.236Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10246,
+    "uid": "gpt-oss-20b@groq|pilot|1|H178|1|467cd5bf"
+   },
+   {
+    "at": "2026-12-15T00:58:17.384Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10143,
+    "uid": "gpt-oss-20b@groq|pilot|1|H178|2|6010b8fc"
+   },
+   {
+    "at": "2026-12-15T00:58:26.977Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9589,
+    "uid": "gpt-oss-20b@groq|pilot|1|H178|3|21f56f3d"
+   }
+  ],
+  "H179": [
+   {
+    "at": "2026-12-15T01:12:51.619Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9910,
+    "uid": "gpt-oss-20b@groq|pilot|1|H179|1|09e9c9f7"
+   },
+   {
+    "at": "2026-12-15T01:13:01.452Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9827,
+    "uid": "gpt-oss-20b@groq|pilot|1|H179|2|cf31c2d6"
+   },
+   {
+    "at": "2026-12-15T01:13:11.609Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10152,
+    "uid": "gpt-oss-20b@groq|pilot|1|H179|3|b2bbb143"
+   }
+  ],
+  "H184": [
+   {
+    "at": "2026-12-15T01:34:53.231Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9723,
+    "uid": "gpt-oss-20b@groq|pilot|1|H184|1|bb9c9a26"
+   },
+   {
+    "at": "2026-12-15T01:35:02.909Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9672,
+    "uid": "gpt-oss-20b@groq|pilot|1|H184|2|1f12535a"
+   },
+   {
+    "at": "2026-12-15T01:35:12.739Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9824,
+    "uid": "gpt-oss-20b@groq|pilot|1|H184|3|4606c085"
+   }
+  ],
+  "H186": [
+   {
+    "at": "2026-12-15T01:44:35.705Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10135,
+    "uid": "gpt-oss-20b@groq|pilot|1|H186|1|abca44fb"
+   }
+  ],
+  "H188": [
+   {
+    "at": "2026-12-15T01:46:51.392Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10196,
+    "uid": "gpt-oss-20b@groq|pilot|1|H188|1|73575ad9"
+   }
+  ],
+  "H189": [
+   {
+    "at": "2026-12-15T02:00:48.487Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10218,
+    "uid": "gpt-oss-20b@groq|pilot|1|H189|1|511ed14e"
+   },
+   {
+    "at": "2026-12-15T02:00:58.390Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9898,
+    "uid": "gpt-oss-20b@groq|pilot|1|H189|2|e05cb807"
+   },
+   {
+    "at": "2026-12-15T02:01:08.247Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9850,
+    "uid": "gpt-oss-20b@groq|pilot|1|H189|3|5df26eda"
+   }
+  ],
+  "H191": [
+   {
+    "at": "2026-12-15T02:11:51.362Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9744,
+    "uid": "gpt-oss-20b@groq|pilot|1|H191|1|9c1f3291"
+   },
+   {
+    "at": "2026-12-15T02:12:01.389Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10022,
+    "uid": "gpt-oss-20b@groq|pilot|1|H191|2|20d37d9f"
+   }
+  ],
+  "H196": [
+   {
+    "at": "2026-12-15T02:35:59.411Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9758,
+    "uid": "gpt-oss-20b@groq|pilot|1|H196|1|57f05684"
+   },
+   {
+    "at": "2026-12-15T02:36:09.268Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 9851,
+    "uid": "gpt-oss-20b@groq|pilot|1|H196|2|65c7b9d5"
+   }
+  ],
+  "H200": [
+   {
+    "at": "2026-12-15T02:43:45.105Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10127,
+    "uid": "gpt-oss-20b@groq|pilot|1|H200|1|9eba6e84"
+   },
+   {
+    "at": "2026-12-15T02:43:55.173Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10062,
+    "uid": "gpt-oss-20b@groq|pilot|1|H200|2|eb1c4d4c"
+   },
+   {
+    "at": "2026-12-15T02:44:05.524Z",
+    "kind": "empty",
+    "note": "No provider could answer: OpenRouter empty (empty reply)",
+    "ms": 10346,
+    "uid": "gpt-oss-20b@groq|pilot|1|H200|3|0e58987b"
+   }
+  ]
+ },
+ "version_check": {
+  "gen_id": "gen-1797230084-R83DX7WowcdOYN2CoFom",
+  "model": "openai/gpt-oss-20b",
+  "provider_name": "Groq",
+  "at": "2026-12-14T06:34:54.764Z",
+  "pinned": "openai/gpt-oss-20b"
+ },
+ "resumed": [
+  {
+   "at": "2026-12-14T06:34:42.788Z",
+   "live": {
+    "quantization": "unknown",
+    "endpoint_status": 0,
+    "max_completion_tokens": 65536,
+    "context_length": 131072,
+    "price_per_1M": {
+     "in": 0.16999999999999998,
+     "out": 0.36
+    }
+   }
+  },
+  {
+   "at": "2026-12-14T14:14:04.640Z",
+   "live": {
+    "quantization": "unknown",
+    "endpoint_status": 0,
+    "max_completion_tokens": 65536,
+    "context_length": 131072,
+    "price_per_1M": {
+     "in": 0.16999999999999998,
+     "out": 0.36
+    }
+   }
+  },
+  {
+   "at": "2026-12-14T16:41:59.842Z",
+   "live": {
+    "quantization": "unknown",
+    "endpoint_status": 0,
+    "max_completion_tokens": 65536,
+    "context_length": 131072,
+    "price_per_1M": {
+     "in": 0.16999999999999998,
+     "out": 0.36
+    }
+   }
+  }
+ ],
+ "failures_local_outage": {
+  "H024": [
+   {
+    "at": "2026-12-14T10:46:16.299Z",
+    "kind": "outage",
+    "note": "No provider could answer: OpenRouter outage (timed out)",
+    "ms": 1248880,
+    "uid": "gpt-oss-20b@groq|pilot|1|H024|1|62ad31e7"
+   }
+  ],
+  "H025": [
+   {
+    "at": "2026-12-14T11:19:19.080Z",
+    "kind": "outage",
+    "note": "No provider could answer: OpenRouter outage (timed out)",
+    "ms": 900019,
+    "uid": "gpt-oss-20b@groq|pilot|1|H025|1|666d0cae"
+   },
+   {
+    "at": "2026-12-14T11:52:32.245Z",
+    "kind": "outage",
+    "note": "No provider could answer: OpenRouter outage (timed out)",
+    "ms": 926247,
+    "uid": "gpt-oss-20b@groq|pilot|1|H025|2|5bc46214"
+   }
+  ],
+  "H027": [
+   {
+    "at": "2026-12-14T12:15:54.282Z",
+    "kind": "outage",
+    "note": "No provider could answer: OpenRouter outage (timed out)",
+    "ms": 1031033,
+    "uid": "gpt-oss-20b@groq|pilot|1|H027|3|00f85796"
+   },
+   {
+    "at": "2026-12-14T12:54:30.477Z",
+    "kind": "outage",
+    "note": "No provider could answer: OpenRouter outage (timed out)",
+    "ms": 1366185,
+    "uid": "gpt-oss-20b@groq|pilot|1|H027|4|12c5ef49"
+   },
+   {
+    "at": "2026-12-14T13:29:31.447Z",
+    "kind": "outage",
+    "note": "No provider could answer: OpenRouter outage (timed out)",
+    "ms": 1063356,
+    "uid": "gpt-oss-20b@groq|pilot|1|H027|5|3c36bd47"
+   }
+  ],
+  "H026": [
+   {
+    "at": "2026-12-14T12:15:54.294Z",
+    "kind": "outage",
+    "note": "No provider could answer: OpenRouter outage (timed out)",
+    "ms": 1030996,
+    "uid": "gpt-oss-20b@groq|pilot|1|H026|3|05cd3cad"
+   },
+   {
+    "at": "2026-12-14T12:54:30.500Z",
+    "kind": "outage",
+    "note": "No provider could answer: OpenRouter outage (timed out)",
+    "ms": 1366204,
+    "uid": "gpt-oss-20b@groq|pilot|1|H026|4|a90a7a60"
+   },
+   {
+    "at": "2026-12-14T13:29:31.467Z",
+    "kind": "outage",
+    "note": "No provider could answer: OpenRouter outage (timed out)",
+    "ms": 1063372,
+    "uid": "gpt-oss-20b@groq|pilot|1|H026|5|33c7b04e"
+   }
+  ]
+ },
+ "reopened_after_local_outage": {
+  "H025": {
+   "answer": null,
+   "answer_pinned": null,
+   "from": "unavailable",
+   "reason": "empty: No provider could answer: OpenRouter empty (empty reply)",
+   "attempts": 3,
+   "raw": {
+    "file": "raw/gpt-oss-20b@groq/pilot-pass1.jsonl.gz",
+    "uid": "gpt-oss-20b@groq|pilot|1|H025|3|045ff831"
+   }
+  }
+ },
+ "local_outage_repairs": [
+  {
+   "at": "2026-12-14T14:13:47.043Z",
+   "note": "sleep-timed outages moved out of the try count; see PILOT-RUN-NOTES.md"
+  }
+ ],
+ "cost": {
+  "billed_usd_answers": 0.21795067000000004,
+  "spent_all_sources_usd": 19.26713086000008,
+  "key_usage_usd": 23.054092113
+ },
+ "finished": "2026-12-15T03:44:31.444Z"
+}

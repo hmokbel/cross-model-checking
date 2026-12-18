@@ -1,0 +1,5745 @@
+{
+ "set": "external",
+ "questions": 100,
+ "paid": [
+  {
+   "label": "HA",
+   "model": "claude-haiku (subagent)",
+   "date": "2026-12-13",
+   "chunks": {
+    "g04": {
+     "tool_uses": 2,
+     "tokens": 73781,
+     "ms": 68195,
+     "answers": 50,
+     "recorded": "2026-12-13T19:18:57.996Z"
+    },
+    "g02": {
+     "tool_uses": 2,
+     "tokens": 74673,
+     "ms": 74132,
+     "answers": 50,
+     "recorded": "2026-12-13T19:19:16.658Z"
+    },
+    "g01": {
+     "tool_uses": 2,
+     "tokens": 77260,
+     "ms": 79267,
+     "answers": 50,
+     "recorded": "2026-12-13T19:19:16.724Z"
+    },
+    "g03": {
+     "tool_uses": 2,
+     "tokens": 77082,
+     "ms": 82361,
+     "answers": 50,
+     "recorded": "2026-12-13T19:19:16.789Z"
+    },
+    "g05": {
+     "tool_uses": 2,
+     "tokens": 72584,
+     "ms": 62269,
+     "answers": 50,
+     "recorded": "2026-12-13T19:23:39.004Z"
+    },
+    "g06": {
+     "tool_uses": 2,
+     "tokens": 81546,
+     "ms": 97321,
+     "answers": 50,
+     "recorded": "2026-12-13T19:23:39.349Z"
+    },
+    "e02": {
+     "tool_uses": 2,
+     "tokens": 66353,
+     "ms": 33680,
+     "answers": 50,
+     "recorded": "2026-12-13T19:29:44.205Z"
+    },
+    "e01": {
+     "tool_uses": 2,
+     "tokens": 66678,
+     "ms": 35711,
+     "answers": 50,
+     "recorded": "2026-12-13T19:29:44.255Z"
+    }
+   }
+  },
+  {
+   "label": "HB",
+   "model": "claude-haiku (subagent)",
+   "date": "2026-12-13",
+   "chunks": {
+    "g04": {
+     "tool_uses": 2,
+     "tokens": 72264,
+     "ms": 64156,
+     "answers": 50,
+     "recorded": "2026-12-13T19:23:39.105Z"
+    },
+    "g02": {
+     "tool_uses": 2,
+     "tokens": 74194,
+     "ms": 73434,
+     "answers": 50,
+     "recorded": "2026-12-13T19:23:39.154Z"
+    },
+    "g01": {
+     "tool_uses": 2,
+     "tokens": 75817,
+     "ms": 73976,
+     "answers": 50,
+     "recorded": "2026-12-13T19:23:39.203Z"
+    },
+    "g03": {
+     "tool_uses": 2,
+     "tokens": 75913,
+     "ms": 74817,
+     "answers": 50,
+     "recorded": "2026-12-13T19:23:39.252Z"
+    },
+    "g05": {
+     "tool_uses": 2,
+     "tokens": 74616,
+     "ms": 71658,
+     "answers": 50,
+     "recorded": "2026-12-13T19:27:19.043Z"
+    },
+    "g06": {
+     "tool_uses": 2,
+     "tokens": 77557,
+     "ms": 82876,
+     "answers": 50,
+     "recorded": "2026-12-13T19:27:32.215Z"
+    },
+    "e02": {
+     "tool_uses": 2,
+     "tokens": 65215,
+     "ms": 29884,
+     "answers": 50,
+     "recorded": "2026-12-13T19:29:01.501Z"
+    },
+    "e01": {
+     "tool_uses": 2,
+     "tokens": 65626,
+     "ms": 31950,
+     "answers": 50,
+     "recorded": "2026-12-13T19:29:11.919Z"
+    }
+   }
+  },
+  {
+   "label": "SA",
+   "model": "claude-sonnet (subagent)",
+   "date": "2026-12-13",
+   "chunks": {
+    "g04": {
+     "tool_uses": 2,
+     "tokens": 65249,
+     "ms": 63684,
+     "answers": 50,
+     "recorded": "2026-12-13T19:18:56.123Z"
+    },
+    "g03": {
+     "tool_uses": 2,
+     "tokens": 65564,
+     "ms": 65410,
+     "answers": 50,
+     "recorded": "2026-12-13T19:18:57.938Z"
+    },
+    "g01": {
+     "tool_uses": 2,
+     "tokens": 66397,
+     "ms": 70166,
+     "answers": 50,
+     "recorded": "2026-12-13T19:18:59.763Z"
+    },
+    "g02": {
+     "tool_uses": 2,
+     "tokens": 67670,
+     "ms": 84147,
+     "answers": 50,
+     "recorded": "2026-12-13T19:19:16.865Z"
+    },
+    "g05": {
+     "tool_uses": 2,
+     "tokens": 65905,
+     "ms": 67191,
+     "answers": 50,
+     "recorded": "2026-12-13T19:23:39.056Z"
+    },
+    "g06": {
+     "tool_uses": 2,
+     "tokens": 70011,
+     "ms": 93272,
+     "answers": 50,
+     "recorded": "2026-12-13T19:23:39.300Z"
+    },
+    "e02": {
+     "tool_uses": 2,
+     "tokens": 61238,
+     "ms": 23354,
+     "answers": 50,
+     "recorded": "2026-12-13T19:28:58.321Z"
+    },
+    "e01": {
+     "tool_uses": 2,
+     "tokens": 62353,
+     "ms": 28596,
+     "answers": 50,
+     "recorded": "2026-12-13T19:29:01.388Z"
+    }
+   }
+  },
+  {
+   "label": "SB",
+   "model": "claude-sonnet (subagent)",
+   "date": "2026-12-13",
+   "chunks": {
+    "g04": {
+     "tool_uses": 2,
+     "tokens": 64738,
+     "ms": 61849,
+     "answers": 50,
+     "recorded": "2026-12-13T19:27:14.918Z"
+    },
+    "g03": {
+     "tool_uses": 2,
+     "tokens": 66266,
+     "ms": 65787,
+     "answers": 50,
+     "recorded": "2026-12-13T19:27:17.117Z"
+    },
+    "g01": {
+     "tool_uses": 2,
+     "tokens": 66434,
+     "ms": 67874,
+     "answers": 50,
+     "recorded": "2026-12-13T19:27:17.176Z"
+    },
+    "g05": {
+     "tool_uses": 2,
+     "tokens": 66717,
+     "ms": 71646,
+     "answers": 50,
+     "recorded": "2026-12-13T19:27:19.099Z"
+    },
+    "g06": {
+     "tool_uses": 2,
+     "tokens": 67067,
+     "ms": 74262,
+     "answers": 50,
+     "recorded": "2026-12-13T19:27:25.835Z"
+    },
+    "g02": {
+     "tool_uses": 2,
+     "tokens": 66703,
+     "ms": 78429,
+     "answers": 50,
+     "recorded": "2026-12-13T19:27:28.841Z"
+    },
+    "e02": {
+     "tool_uses": 2,
+     "tokens": 61432,
+     "ms": 24344,
+     "answers": 50,
+     "recorded": "2026-12-13T19:29:01.332Z"
+    },
+    "e01": {
+     "tool_uses": 2,
+     "tokens": 62461,
+     "ms": 29000,
+     "answers": 50,
+     "recorded": "2026-12-13T19:29:01.444Z"
+    }
+   }
+  }
+ ],
+ "open": {
+  "deepseek-v4-pro via DeepInfra (cloud)": {
+   "1": {
+    "provenance": {
+     "source": "deepseek-v4-pro via DeepInfra (cloud)",
+     "family": "DeepSeek",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "deepseek/deepseek-v4-pro",
+     "pinned_endpoint": "deepinfra/fp8",
+     "expected_host": "DeepInfra",
+     "quantization": "fp8",
+     "endpoint_status": 0,
+     "max_completion_tokens": 393216,
+     "context_length": 1048576,
+     "price_per_1M": {
+      "in": 1.3,
+      "out": 2.6
+     },
+     "price_read_at": "2026-12-13T19:53:18.095Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 1.031909803,
+     "key_limit": 25,
+     "key_usage_after": 1.414247673
+    },
+    "started": "2026-12-13T19:53:18.096Z",
+    "finished": "2026-12-13T19:54:11.064Z"
+   },
+   "2": {
+    "provenance": {
+     "source": "deepseek-v4-pro via DeepInfra (cloud)",
+     "family": "DeepSeek",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "deepseek/deepseek-v4-pro",
+     "pinned_endpoint": "deepinfra/fp8",
+     "expected_host": "DeepInfra",
+     "quantization": "fp8",
+     "endpoint_status": 0,
+     "max_completion_tokens": 393216,
+     "context_length": 1048576,
+     "price_per_1M": {
+      "in": 1.3,
+      "out": 2.6
+     },
+     "price_read_at": "2026-12-14T00:37:30.796Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 2.673289293,
+     "key_limit": 25,
+     "key_usage_after": 2.735652733
+    },
+    "started": "2026-12-14T00:37:30.798Z",
+    "finished": "2026-12-14T00:38:34.192Z"
+   }
+  },
+  "gemma-4-31b via DeepInfra (cloud)": {
+   "1": {
+    "provenance": {
+     "source": "gemma-4-31b via DeepInfra (cloud)",
+     "family": "Google",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "google/gemma-4-31b-it",
+     "pinned_endpoint": "deepinfra/fp8",
+     "expected_host": "DeepInfra",
+     "quantization": "fp8",
+     "endpoint_status": 0,
+     "max_completion_tokens": 16384,
+     "context_length": 262144,
+     "price_per_1M": {
+      "in": 0.19999999999999998,
+      "out": 0.39999999999999997
+     },
+     "price_read_at": "2026-12-13T20:52:38.824Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 1.884939113,
+     "key_limit": 25,
+     "key_usage_after": 1.915658153
+    },
+    "started": "2026-12-13T20:52:38.825Z",
+    "finished": "2026-12-13T20:56:25.192Z"
+   },
+   "2": {
+    "provenance": {
+     "source": "gemma-4-31b via DeepInfra (cloud)",
+     "family": "Google",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "google/gemma-4-31b-it",
+     "pinned_endpoint": "deepinfra/fp8",
+     "expected_host": "DeepInfra",
+     "quantization": "fp8",
+     "endpoint_status": 0,
+     "max_completion_tokens": 16384,
+     "context_length": 262144,
+     "price_per_1M": {
+      "in": 0.19999999999999998,
+      "out": 0.39999999999999997
+     },
+     "price_read_at": "2026-12-13T21:09:57.663Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 2.004288273,
+     "key_limit": 25,
+     "key_usage_after": 2.017777073
+    },
+    "started": "2026-12-13T21:09:57.664Z",
+    "finished": "2026-12-13T21:12:34.419Z"
+   }
+  },
+  "gpt-oss-120b via Groq (cloud)": {
+   "1": {
+    "provenance": {
+     "source": "gpt-oss-120b via Groq (cloud)",
+     "family": "OpenAI",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "openai/gpt-oss-120b",
+     "pinned_endpoint": "groq",
+     "expected_host": "Groq",
+     "quantization": "unknown",
+     "endpoint_status": 0,
+     "max_completion_tokens": 65536,
+     "context_length": 131072,
+     "price_per_1M": {
+      "in": 0.33,
+      "out": 0.71
+     },
+     "price_read_at": "2026-12-13T19:51:45.233Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 0.799835343,
+     "key_limit": 25,
+     "key_usage_after": 0.845772143
+    },
+    "started": "2026-12-13T19:51:45.234Z",
+    "finished": "2026-12-13T19:52:08.219Z"
+   },
+   "2": {
+    "provenance": {
+     "source": "gpt-oss-120b via Groq (cloud)",
+     "family": "OpenAI",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "openai/gpt-oss-120b",
+     "pinned_endpoint": "groq",
+     "expected_host": "Groq",
+     "quantization": "unknown",
+     "endpoint_status": 0,
+     "max_completion_tokens": 65536,
+     "context_length": 131072,
+     "price_per_1M": {
+      "in": 0.33,
+      "out": 0.71
+     },
+     "price_read_at": "2026-12-13T19:54:59.157Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 1.516996893,
+     "key_limit": 25,
+     "key_usage_after": 1.516996893
+    },
+    "started": "2026-12-13T19:54:59.159Z",
+    "finished": "2026-12-13T19:55:21.111Z"
+   }
+  },
+  "gpt-oss-20b via Groq (cloud)": {
+   "1": {
+    "provenance": {
+     "source": "gpt-oss-20b via Groq (cloud)",
+     "family": "OpenAI",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "openai/gpt-oss-20b",
+     "pinned_endpoint": "groq",
+     "expected_host": "Groq",
+     "quantization": "unknown",
+     "endpoint_status": 0,
+     "max_completion_tokens": 65536,
+     "context_length": 131072,
+     "price_per_1M": {
+      "in": 0.16999999999999998,
+      "out": 0.36
+     },
+     "price_read_at": "2026-12-13T19:51:35.119Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 0.661562193,
+     "key_limit": 25,
+     "key_usage_after": 0.845772143
+    },
+    "started": "2026-12-13T19:51:35.121Z",
+    "finished": "2026-12-13T19:51:53.954Z"
+   },
+   "2": {
+    "provenance": {
+     "source": "gpt-oss-20b via Groq (cloud)",
+     "family": "OpenAI",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "openai/gpt-oss-20b",
+     "pinned_endpoint": "groq",
+     "expected_host": "Groq",
+     "quantization": "unknown",
+     "endpoint_status": 0,
+     "max_completion_tokens": 65536,
+     "context_length": 131072,
+     "price_per_1M": {
+      "in": 0.16999999999999998,
+      "out": 0.36
+     },
+     "price_read_at": "2026-12-13T19:55:07.140Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 1.574740133,
+     "key_limit": 25,
+     "key_usage_after": 1.574740133
+    },
+    "started": "2026-12-13T19:55:07.140Z",
+    "finished": "2026-12-13T19:55:27.055Z"
+   }
+  },
+  "mistral-small-2603 via Mistral (cloud)": {
+   "1": {
+    "provenance": {
+     "source": "mistral-small-2603 via Mistral (cloud)",
+     "family": "Mistral",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "mistralai/mistral-small-2603",
+     "pinned_endpoint": "mistral/zdr",
+     "expected_host": "Mistral",
+     "quantization": "unknown",
+     "endpoint_status": 0,
+     "max_completion_tokens": 209715,
+     "context_length": 262144,
+     "price_per_1M": {
+      "in": 0.15,
+      "out": 0.6
+     },
+     "price_read_at": "2026-12-13T19:52:52.766Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 0.975372773,
+     "key_limit": 25,
+     "key_usage_after": 1.218996823
+    },
+    "started": "2026-12-13T19:52:52.768Z",
+    "finished": "2026-12-13T19:53:41.137Z"
+   },
+   "2": {
+    "provenance": {
+     "source": "mistral-small-2603 via Mistral (cloud)",
+     "family": "Mistral",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "mistralai/mistral-small-2603",
+     "pinned_endpoint": "mistral/zdr",
+     "expected_host": "Mistral",
+     "quantization": "unknown",
+     "endpoint_status": 0,
+     "max_completion_tokens": 209715,
+     "context_length": 262144,
+     "price_per_1M": {
+      "in": 0.15,
+      "out": 0.6
+     },
+     "price_read_at": "2026-12-13T19:57:09.987Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 1.687338553,
+     "key_limit": 25,
+     "key_usage_after": 1.708713193
+    },
+    "started": "2026-12-13T19:57:09.989Z",
+    "finished": "2026-12-13T19:57:58.230Z"
+   }
+  },
+  "qwen3-32b via DeepInfra (cloud)": {
+   "1": {
+    "provenance": {
+     "source": "qwen3-32b via DeepInfra (cloud)",
+     "family": "Qwen",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "qwen/qwen3-32b",
+     "pinned_endpoint": "deepinfra/fp8",
+     "expected_host": "DeepInfra",
+     "quantization": "fp8",
+     "endpoint_status": 0,
+     "max_completion_tokens": 16384,
+     "context_length": 40960,
+     "price_per_1M": {
+      "in": 0.08,
+      "out": 0.28
+     },
+     "price_read_at": "2026-12-14T00:14:44.895Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 2.348222073,
+     "key_limit": 25,
+     "key_usage_after": 2.392834153
+    },
+    "started": "2026-12-14T00:14:44.896Z",
+    "finished": "2026-12-14T00:32:41.918Z"
+   },
+   "2": {
+    "provenance": {
+     "source": "qwen3-32b via DeepInfra (cloud)",
+     "family": "Qwen",
+     "provider": "OpenRouter",
+     "base": "https://openrouter.ai/api/v1",
+     "model": "qwen/qwen3-32b",
+     "pinned_endpoint": "deepinfra/fp8",
+     "expected_host": "DeepInfra",
+     "quantization": "fp8",
+     "endpoint_status": 0,
+     "max_completion_tokens": 16384,
+     "context_length": 40960,
+     "price_per_1M": {
+      "in": 0.08,
+      "out": 0.28
+     },
+     "price_read_at": "2026-12-14T03:28:54.045Z",
+     "router": {
+      "file": "router@d43ebd0.mjs",
+      "commit": "d43ebd0",
+      "sha256": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+      "strict": true,
+      "allow_fallbacks": false
+     },
+     "request_settings": {
+      "temperature": 0.7,
+      "max_tokens": 9000,
+      "stream": true,
+      "json_mode": false,
+      "reasoning": "provider default (not set)",
+      "system_prompt": "Solve the question carefully. You have no tools: work it out yourself. End your reply with one line: ANSWER: <just the answer>",
+      "concurrency": 4
+     },
+     "budget": {
+      "cap_usd_all_cloud_runs": 25,
+      "ledger": "spend-ledger.jsonl",
+      "shared_across_parallel_sources": true
+     },
+     "key_usage_before": 3.215786693,
+     "key_limit": 25,
+     "key_usage_after": 3.258317453
+    },
+    "started": "2026-12-14T03:28:54.049Z",
+    "finished": "2026-12-14T03:36:27.639Z"
+   }
+  }
+ },
+ "results": {
+  "all": {
+   "label": "all questions",
+   "questions": 100,
+   "groups": {
+    "same paid model, its other run": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.98989898989899,
+     "wrongWhenAgree": 0.01020408163265306,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0.5,
+     "flagged": 0.010101010101010102,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 392,
+      "agreeWrong": 4,
+      "dis": 4,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 99,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.030456852791878174
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0.5,
+       0.5
+      ],
+      "agreeRate": [
+       0.9747474747474747,
+       1
+      ]
+     }
+    },
+    "the other paid model": {
+     "n": 792,
+     "mistakes": 12,
+     "agreeRate": 0.98989898989899,
+     "wrongWhenAgree": 0.01020408163265306,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0.5,
+     "flagged": 0.010101010101010102,
+     "unavailable": 0,
+     "counts": {
+      "n": 792,
+      "wrong": 12,
+      "agree": 784,
+      "agreeWrong": 8,
+      "dis": 8,
+      "disWrong": 4,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 99,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.030456852791878174
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0.5,
+       0.5
+      ],
+      "agreeRate": [
+       0.9747474747474747,
+       1
+      ]
+     }
+    },
+    "deepseek-v4-pro via DeepInfra (cloud), pass 1": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9848484848484849,
+     "wrongWhenAgree": 0.010256410256410256,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0.6666666666666666,
+     "flagged": 0.015151515151515152,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 390,
+      "agreeWrong": 4,
+      "dis": 6,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 98,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.030690537084398978
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.9621212121212122,
+       1
+      ]
+     }
+    },
+    "deepseek-v4-pro via DeepInfra (cloud), pass 2": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9595959595959596,
+     "wrongWhenAgree": 0.013157894736842105,
+     "recall": 0.16666666666666666,
+     "falseAlarm": 0.9375,
+     "flagged": 0.04040404040404041,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 380,
+      "agreeWrong": 5,
+      "dis": 16,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 96,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.03316326530612245
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0.5714285714285714,
+       1
+      ],
+      "agreeRate": [
+       0.9166666666666666,
+       0.9924242424242424
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 1": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9949494949494949,
+     "wrongWhenAgree": 0.01015228426395939,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0,
+     "flagged": 0.005050505050505051,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 394,
+      "agreeWrong": 4,
+      "dis": 2,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 99,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.030379746835443037
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9873737373737373,
+       1
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 2": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9848484848484849,
+     "wrongWhenAgree": 0.010256410256410256,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0.6666666666666666,
+     "flagged": 0.015151515151515152,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 390,
+      "agreeWrong": 4,
+      "dis": 6,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 98,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.030456852791878174
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.9621212121212122,
+       1
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 1": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9949494949494949,
+     "wrongWhenAgree": 0.01015228426395939,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0,
+     "flagged": 0.005050505050505051,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 394,
+      "agreeWrong": 4,
+      "dis": 2,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 99,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.030379746835443037
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9873737373737373,
+       1
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 2": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9747474747474747,
+     "wrongWhenAgree": 0.010362694300518135,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0,
+     "flagged": 0.005050505050505051,
+     "unavailable": 0.020202020202020204,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 386,
+      "agreeWrong": 4,
+      "dis": 2,
+      "disWrong": 2,
+      "unavail": 8,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 97,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.030690537084398978
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.94,
+       0.9974747474747475
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 1": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9949494949494949,
+     "wrongWhenAgree": 0.01015228426395939,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0,
+     "flagged": 0.005050505050505051,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 394,
+      "agreeWrong": 4,
+      "dis": 2,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 99,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.030379746835443037
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9873737373737373,
+       1
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 2": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9848484848484849,
+     "wrongWhenAgree": 0.010256410256410256,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0.6666666666666666,
+     "flagged": 0.015151515151515152,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 390,
+      "agreeWrong": 4,
+      "dis": 6,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 98,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.030690537084398978
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.9621212121212122,
+       1
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 1": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9545454545454546,
+     "wrongWhenAgree": 0.010582010582010581,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0.8888888888888888,
+     "flagged": 0.045454545454545456,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 378,
+      "agreeWrong": 4,
+      "dis": 18,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 95,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.031413612565445025
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0.5714285714285714,
+       1
+      ],
+      "agreeRate": [
+       0.9072164948453608,
+       0.9875
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 2": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9166666666666666,
+     "wrongWhenAgree": 0.011019283746556474,
+     "recall": 0.3333333333333333,
+     "falseAlarm": 0.9393939393939394,
+     "flagged": 0.08333333333333333,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 363,
+      "agreeWrong": 4,
+      "dis": 33,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 91,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.03260869565217391
+      ],
+      "recall": [
+       0,
+       1
+      ],
+      "falseAlarm": [
+       0.8378378378378378,
+       1
+      ],
+      "agreeRate": [
+       0.8575,
+       0.9591836734693877
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 1": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9646464646464646,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.5714285714285714,
+     "flagged": 0.03535353535353535,
+     "unavailable": 0,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 382,
+      "agreeWrong": 0,
+      "dis": 14,
+      "disWrong": 6,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.03072367683353283,
+      "recallLower": 0.3684031498640387,
+      "agreeQuestions": 96,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0.9230769230769231
+      ],
+      "agreeRate": [
+       0.935,
+       0.9948453608247423
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 2": {
+     "n": 396,
+     "mistakes": 6,
+     "agreeRate": 0.9444444444444444,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.5714285714285714,
+     "flagged": 0.03535353535353535,
+     "unavailable": 0.020202020202020204,
+     "counts": {
+      "n": 396,
+      "wrong": 6,
+      "agree": 374,
+      "agreeWrong": 0,
+      "dis": 14,
+      "disWrong": 6,
+      "unavail": 8,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.03136701207878767,
+      "recallLower": 0.3684031498640387,
+      "agreeQuestions": 94,
+      "mistakeQuestions": 3
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0.9411764705882353
+      ],
+      "agreeRate": [
+       0.8975,
+       0.9846938775510204
+      ]
+     }
+    }
+   },
+   "tests": {
+    "deepseek-v4-pro via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0.00005232862375719599,
+      "ci": [
+       -0.00013251527238514194,
+       0.0004081632653061204
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": -0.00005179736869367034,
+      "ci": [
+       -0.00021039343572480662,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": -0.00005179736869367034,
+      "ci": [
+       -0.00021039343572480662,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": -0.00005179736869367034,
+      "ci": [
+       -0.00021039343572480662,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0.000377928949357521,
+      "ci": [
+       0,
+       0.001419601419601419
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": -0.01020408163265306,
+      "ci": [
+       -0.030456852791878174,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0.6666666666666667,
+      "ci": [
+       0,
+       1
+      ]
+     }
+    }
+   }
+  },
+  "cruxeval": {
+   "label": "cruxeval",
+   "questions": 33,
+   "groups": {
+    "same paid model, its other run": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.984375,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.5,
+     "flagged": 0.015625,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 126,
+      "agreeWrong": 0,
+      "dis": 2,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0.5,
+       0.5
+      ],
+      "agreeRate": [
+       0.9482758620689655,
+       1
+      ]
+     }
+    },
+    "the other paid model": {
+     "n": 256,
+     "mistakes": 2,
+     "agreeRate": 0.984375,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.5,
+     "flagged": 0.015625,
+     "unavailable": 0,
+     "counts": {
+      "n": 256,
+      "wrong": 2,
+      "agree": 252,
+      "agreeWrong": 0,
+      "dis": 4,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0.5,
+       0.5
+      ],
+      "agreeRate": [
+       0.9482758620689655,
+       1
+      ]
+     }
+    },
+    "deepseek-v4-pro via DeepInfra (cloud), pass 1": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9921875,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.0078125,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 127,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9741379310344828,
+       1
+      ]
+     }
+    },
+    "deepseek-v4-pro via DeepInfra (cloud), pass 2": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9140625,
+     "wrongWhenAgree": 0.008547008547008548,
+     "recall": 0,
+     "falseAlarm": 1,
+     "flagged": 0.0859375,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 117,
+      "agreeWrong": 1,
+      "dis": 11,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 30,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.031578947368421054
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       1,
+       1
+      ],
+      "agreeRate": [
+       0.8076923076923077,
+       1
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 1": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9921875,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.0078125,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 127,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9741379310344828,
+       1
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 2": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9609375,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.8,
+     "flagged": 0.0390625,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 123,
+      "agreeWrong": 0,
+      "dis": 5,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.09211405994732369,
+      "recallLower": 0.05,
+      "agreeQuestions": 31,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.8846153846153846,
+       1
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 1": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9921875,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.0078125,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 127,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9741379310344828,
+       1
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 2": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9296875,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.0078125,
+     "unavailable": 0.0625,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 119,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 8,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.09503385285530419,
+      "recallLower": 0.05,
+      "agreeQuestions": 30,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.8289473684210527,
+       1
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 1": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9921875,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.0078125,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 127,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9741379310344828,
+       1
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 2": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9609375,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.8,
+     "flagged": 0.0390625,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 123,
+      "agreeWrong": 0,
+      "dis": 5,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.09211405994732369,
+      "recallLower": 0.05,
+      "agreeQuestions": 31,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.8888888888888888,
+       1
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 1": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.8671875,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.9411764705882353,
+     "flagged": 0.1328125,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 111,
+      "agreeWrong": 0,
+      "dis": 17,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.10146573557272476,
+      "recallLower": 0.05,
+      "agreeQuestions": 28,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0.6666666666666666,
+       1
+      ],
+      "agreeRate": [
+       0.7155172413793104,
+       0.9615384615384616
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 2": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.78125,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.9642857142857143,
+     "flagged": 0.21875,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 100,
+      "agreeWrong": 0,
+      "dis": 28,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.11292814500684323,
+      "recallLower": 0.05,
+      "agreeQuestions": 25,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0.875,
+       1
+      ],
+      "agreeRate": [
+       0.625,
+       0.9142857142857143
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 1": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9921875,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.0078125,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 127,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9741379310344828,
+       1
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 2": {
+     "n": 128,
+     "mistakes": 1,
+     "agreeRate": 0.9921875,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.0078125,
+     "unavailable": 0,
+     "counts": {
+      "n": 128,
+      "wrong": 1,
+      "agree": 127,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9741379310344828,
+       1
+      ]
+     }
+    }
+   },
+   "tests": {
+    "deepseek-v4-pro via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "math500": {
+   "label": "math500",
+   "questions": 33,
+   "groups": {
+    "same paid model, its other run": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9848484848484849,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.5,
+     "flagged": 0.015151515151515152,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 130,
+      "agreeWrong": 0,
+      "dis": 2,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0.5,
+       0.5
+      ],
+      "agreeRate": [
+       0.9444444444444444,
+       1
+      ]
+     }
+    },
+    "the other paid model": {
+     "n": 264,
+     "mistakes": 2,
+     "agreeRate": 0.9848484848484849,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.5,
+     "flagged": 0.015151515151515152,
+     "unavailable": 0,
+     "counts": {
+      "n": 264,
+      "wrong": 2,
+      "agree": 260,
+      "agreeWrong": 0,
+      "dis": 4,
+      "disWrong": 2,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0.5,
+       0.5
+      ],
+      "agreeRate": [
+       0.9444444444444444,
+       1
+      ]
+     }
+    },
+    "deepseek-v4-pro via DeepInfra (cloud), pass 1": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9621212121212122,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.8,
+     "flagged": 0.03787878787878788,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 127,
+      "agreeWrong": 0,
+      "dis": 5,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.8958333333333334,
+       1
+      ]
+     }
+    },
+    "deepseek-v4-pro via DeepInfra (cloud), pass 2": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9621212121212122,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.8,
+     "flagged": 0.03787878787878788,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 127,
+      "agreeWrong": 0,
+      "dis": 5,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.875,
+       1
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 1": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9924242424242424,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.007575757575757576,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 131,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9722222222222222,
+       1
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 2": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9924242424242424,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.007575757575757576,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 131,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9722222222222222,
+       1
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 1": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9924242424242424,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.007575757575757576,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 131,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9722222222222222,
+       1
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 2": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9924242424242424,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.007575757575757576,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 131,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9722222222222222,
+       1
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 1": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9924242424242424,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.007575757575757576,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 131,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9722222222222222,
+       1
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 2": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9924242424242424,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.007575757575757576,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 131,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9722222222222222,
+       1
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 1": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9924242424242424,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.007575757575757576,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 131,
+      "agreeWrong": 0,
+      "dis": 1,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9722222222222222,
+       1
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 2": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9621212121212122,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.8,
+     "flagged": 0.03787878787878788,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 127,
+      "agreeWrong": 0,
+      "dis": 5,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0893681989862648,
+      "recallLower": 0.05,
+      "agreeQuestions": 32,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.8981481481481481,
+       1
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 1": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.9318181818181818,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.8888888888888888,
+     "flagged": 0.06818181818181818,
+     "unavailable": 0,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 123,
+      "agreeWrong": 0,
+      "dis": 9,
+      "disWrong": 1,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.09211405994732369,
+      "recallLower": 0.05,
+      "agreeQuestions": 31,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.84375,
+       1
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 2": {
+     "n": 132,
+     "mistakes": 1,
+     "agreeRate": 0.8712121212121212,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0.8888888888888888,
+     "flagged": 0.06818181818181818,
+     "unavailable": 0.06060606060606061,
+     "counts": {
+      "n": 132,
+      "wrong": 1,
+      "agree": 115,
+      "agreeWrong": 0,
+      "dis": 9,
+      "disWrong": 1,
+      "unavail": 8,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.0981446276772957,
+      "recallLower": 0.05,
+      "agreeQuestions": 29,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       1
+      ],
+      "agreeRate": [
+       0.7575757575757576,
+       0.9765625
+      ]
+     }
+    }
+   },
+   "tests": {
+    "deepseek-v4-pro via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "gsm8k": {
+   "label": "gsm8k",
+   "questions": 34,
+   "groups": {
+    "same paid model, its other run": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "the other paid model": {
+     "n": 272,
+     "mistakes": 8,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 272,
+      "wrong": 8,
+      "agree": 272,
+      "agreeWrong": 8,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "deepseek-v4-pro via DeepInfra (cloud), pass 1": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "deepseek-v4-pro via DeepInfra (cloud), pass 2": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 1": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 2": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 1": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 2": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 1": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 2": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 1": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 2": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 1,
+     "wrongWhenAgree": 0.029411764705882353,
+     "recall": 0,
+     "falseAlarm": null,
+     "flagged": 0,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 136,
+      "agreeWrong": 4,
+      "dis": 0,
+      "disWrong": 0,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": null,
+      "recallLower": null,
+      "agreeQuestions": 34,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0.08571428571428572
+      ],
+      "recall": [
+       0,
+       0
+      ],
+      "falseAlarm": [
+       null,
+       null
+      ],
+      "agreeRate": [
+       1,
+       1
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 1": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 0.9705882352941176,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.029411764705882353,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 132,
+      "agreeWrong": 0,
+      "dis": 4,
+      "disWrong": 4,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9142857142857143,
+       1
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 2": {
+     "n": 136,
+     "mistakes": 4,
+     "agreeRate": 0.9705882352941176,
+     "wrongWhenAgree": 0,
+     "recall": 1,
+     "falseAlarm": 0,
+     "flagged": 0.029411764705882353,
+     "unavailable": 0,
+     "counts": {
+      "n": 136,
+      "wrong": 4,
+      "agree": 132,
+      "agreeWrong": 0,
+      "dis": 4,
+      "disWrong": 4,
+      "unavail": 0,
+      "unavailWrong": 0
+     },
+     "exact": {
+      "wrongWhenAgreeUpper": 0.08678118929147494,
+      "recallLower": 0.05,
+      "agreeQuestions": 33,
+      "mistakeQuestions": 1
+     },
+     "ci": {
+      "wrongWhenAgree": [
+       0,
+       0
+      ],
+      "recall": [
+       1,
+       1
+      ],
+      "falseAlarm": [
+       0,
+       0
+      ],
+      "agreeRate": [
+       0.9142857142857143,
+       1
+      ]
+     }
+    }
+   },
+   "tests": {
+    "deepseek-v4-pro via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gemma-4-31b via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gpt-oss-120b via Groq (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "gpt-oss-20b via Groq (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "mistral-small-2603 via Mistral (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 0,
+      "ci": [
+       0,
+       0
+      ]
+     }
+    },
+    "qwen3-32b via DeepInfra (cloud), pass 1": {
+     "wrongWhenAgree": {
+      "difference": -0.029411764705882353,
+      "ci": [
+       -0.08571428571428572,
+       0
+      ]
+     },
+     "recall": {
+      "difference": 1,
+      "ci": [
+       1,
+       1
+      ]
+     }
+    }
+   }
+  }
+ },
+ "reread": {
+  "_function": {
+   "file": "adaptive/reread.mjs",
+   "sha256": "524b2df8194058ffeb057336d3f7381e95baa75860d2a3e37a254bb782bb83ef"
+  },
+  "paid HA": {},
+  "paid HB": {},
+  "paid SA": {},
+  "paid SB": {},
+  "deepseek-v4-pro via DeepInfra (cloud) pass 1": {
+   "reformat": 1
+  },
+  "deepseek-v4-pro via DeepInfra (cloud) pass 2": {
+   "reformat": 1
+  },
+  "gemma-4-31b via DeepInfra (cloud) pass 1": {},
+  "gemma-4-31b via DeepInfra (cloud) pass 2": {},
+  "gpt-oss-120b via Groq (cloud) pass 1": {},
+  "gpt-oss-120b via Groq (cloud) pass 2": {},
+  "gpt-oss-20b via Groq (cloud) pass 1": {
+   "reformat": 1
+  },
+  "gpt-oss-20b via Groq (cloud) pass 2": {
+   "reformat": 1
+  },
+  "mistral-small-2603 via Mistral (cloud) pass 1": {
+   "reformat": 1
+  },
+  "mistral-small-2603 via Mistral (cloud) pass 2": {},
+  "qwen3-32b via DeepInfra (cloud) pass 1": {
+   "reformat": 2,
+   "re-extract (boxed)": 1,
+   "re-extract (bold)": 1
+  },
+  "qwen3-32b via DeepInfra (cloud) pass 2": {
+   "reformat": 1,
+   "re-extract (math block)": 1,
+   "re-extract (boxed)": 1
+  }
+ },
+ "twoPass": {
+  "deepseek-v4-pro via DeepInfra (cloud)": {
+   "bothAgree": [
+    375,
+    4
+   ],
+   "selfConsistentDisagree": [
+    1,
+    1
+   ],
+   "split": [
+    20,
+    1
+   ],
+   "unavailable": [
+    0,
+    0
+   ]
+  },
+  "gemma-4-31b via DeepInfra (cloud)": {
+   "bothAgree": [
+    390,
+    4
+   ],
+   "selfConsistentDisagree": [
+    2,
+    2
+   ],
+   "split": [
+    4,
+    0
+   ],
+   "unavailable": [
+    0,
+    0
+   ]
+  },
+  "gpt-oss-120b via Groq (cloud)": {
+   "bothAgree": [
+    386,
+    4
+   ],
+   "selfConsistentDisagree": [
+    2,
+    2
+   ],
+   "split": [
+    0,
+    0
+   ],
+   "unavailable": [
+    8,
+    0
+   ]
+  },
+  "gpt-oss-20b via Groq (cloud)": {
+   "bothAgree": [
+    390,
+    4
+   ],
+   "selfConsistentDisagree": [
+    2,
+    2
+   ],
+   "split": [
+    4,
+    0
+   ],
+   "unavailable": [
+    0,
+    0
+   ]
+  },
+  "mistral-small-2603 via Mistral (cloud)": {
+   "bothAgree": [
+    359,
+    4
+   ],
+   "selfConsistentDisagree": [
+    5,
+    1
+   ],
+   "split": [
+    32,
+    1
+   ],
+   "unavailable": [
+    0,
+    0
+   ]
+  },
+  "qwen3-32b via DeepInfra (cloud)": {
+   "bothAgree": [
+    370,
+    0
+   ],
+   "selfConsistentDisagree": [
+    6,
+    6
+   ],
+   "split": [
+    12,
+    0
+   ],
+   "unavailable": [
+    8,
+    0
+   ]
+  }
+ },
+ "accuracy": {
+  "HA (claude-haiku (subagent))": {
+   "all": [
+    99,
+    100,
+    1
+   ],
+   "cruxeval": [
+    33,
+    33,
+    1
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "HB (claude-haiku (subagent))": {
+   "all": [
+    97,
+    100,
+    1
+   ],
+   "cruxeval": [
+    32,
+    33,
+    1
+   ],
+   "math500": [
+    32,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "SA (claude-sonnet (subagent))": {
+   "all": [
+    99,
+    100,
+    1
+   ],
+   "cruxeval": [
+    33,
+    33,
+    1
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "SB (claude-sonnet (subagent))": {
+   "all": [
+    99,
+    100,
+    1
+   ],
+   "cruxeval": [
+    33,
+    33,
+    1
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "deepseek-v4-pro via DeepInfra (cloud) pass 1": {
+   "all": [
+    98,
+    100,
+    1
+   ],
+   "cruxeval": [
+    33,
+    33,
+    1
+   ],
+   "math500": [
+    32,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "deepseek-v4-pro via DeepInfra (cloud) pass 2": {
+   "all": [
+    95,
+    100,
+    1
+   ],
+   "cruxeval": [
+    30,
+    33,
+    1
+   ],
+   "math500": [
+    32,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "gemma-4-31b via DeepInfra (cloud) pass 1": {
+   "all": [
+    99,
+    100,
+    1
+   ],
+   "cruxeval": [
+    33,
+    33,
+    1
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "gemma-4-31b via DeepInfra (cloud) pass 2": {
+   "all": [
+    98,
+    100,
+    1
+   ],
+   "cruxeval": [
+    32,
+    33,
+    1
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "gpt-oss-120b via Groq (cloud) pass 1": {
+   "all": [
+    99,
+    100,
+    1
+   ],
+   "cruxeval": [
+    33,
+    33,
+    1
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "gpt-oss-120b via Groq (cloud) pass 2": {
+   "all": [
+    97,
+    100,
+    3
+   ],
+   "cruxeval": [
+    31,
+    33,
+    3
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "gpt-oss-20b via Groq (cloud) pass 1": {
+   "all": [
+    99,
+    100,
+    1
+   ],
+   "cruxeval": [
+    33,
+    33,
+    1
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "gpt-oss-20b via Groq (cloud) pass 2": {
+   "all": [
+    98,
+    100,
+    1
+   ],
+   "cruxeval": [
+    32,
+    33,
+    1
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "mistral-small-2603 via Mistral (cloud) pass 1": {
+   "all": [
+    95,
+    100,
+    1
+   ],
+   "cruxeval": [
+    29,
+    33,
+    1
+   ],
+   "math500": [
+    33,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "mistral-small-2603 via Mistral (cloud) pass 2": {
+   "all": [
+    91,
+    100,
+    1
+   ],
+   "cruxeval": [
+    26,
+    33,
+    1
+   ],
+   "math500": [
+    32,
+    33,
+    0
+   ],
+   "gsm8k": [
+    33,
+    34,
+    0
+   ]
+  },
+  "qwen3-32b via DeepInfra (cloud) pass 1": {
+   "all": [
+    98,
+    100,
+    1
+   ],
+   "cruxeval": [
+    33,
+    33,
+    1
+   ],
+   "math500": [
+    31,
+    33,
+    0
+   ],
+   "gsm8k": [
+    34,
+    34,
+    0
+   ]
+  },
+  "qwen3-32b via DeepInfra (cloud) pass 2": {
+   "all": [
+    96,
+    100,
+    1
+   ],
+   "cruxeval": [
+    33,
+    33,
+    1
+   ],
+   "math500": [
+    29,
+    33,
+    0
+   ],
+   "gsm8k": [
+    34,
+    34,
+    0
+   ]
+  }
+ },
+ "overlap": [
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "HB (claude-haiku (subagent))",
+   "aWrong": 1,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "SA (claude-sonnet (subagent))",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "SB (claude-sonnet (subagent))",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "gpt-oss-120b via Groq (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "gpt-oss-120b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 9,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.1853360488798371
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.013513513513511993
+  },
+  {
+   "a": "HA (claude-haiku (subagent))",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.016260162601624183
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "SA (claude-sonnet (subagent))",
+   "aWrong": 3,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "SB (claude-sonnet (subagent))",
+   "aWrong": 3,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "aWrong": 3,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.38524590163934314
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "aWrong": 3,
+   "bWrong": 5,
+   "bothWrong": 2,
+   "sameWrongAnswer": 2,
+   "kappa": 0.4805194805194798
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "aWrong": 3,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "aWrong": 3,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.38524590163934314
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "gpt-oss-120b via Groq (cloud) pass 1",
+   "aWrong": 3,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "gpt-oss-120b via Groq (cloud) pass 2",
+   "aWrong": 3,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.3127147766323021
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 3,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 3,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.38524590163934314
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 3,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.22077922077921966
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 3,
+   "bWrong": 9,
+   "bothWrong": 2,
+   "sameWrongAnswer": 1,
+   "kappa": 0.3019197207678882
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 3,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.024590163934428096
+  },
+  {
+   "a": "HB (claude-haiku (subagent))",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 3,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.03550295857987933
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "SB (claude-sonnet (subagent))",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "gpt-oss-120b via Groq (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "gpt-oss-120b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 9,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.1853360488798371
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.013513513513511993
+  },
+  {
+   "a": "SA (claude-sonnet (subagent))",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.016260162601624183
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "gpt-oss-120b via Groq (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "gpt-oss-120b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 9,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.1853360488798371
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.013513513513511993
+  },
+  {
+   "a": "SB (claude-sonnet (subagent))",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.016260162601624183
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.2647058823529412
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4897959183673481
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "gpt-oss-120b via Groq (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "gpt-oss-120b via Groq (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.38524590163934314
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4897959183673481
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.2647058823529412
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 9,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.15413533834586446
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 0,
+   "kappa": 0.4897959183673481
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.027397260273973385
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "aWrong": 5,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "aWrong": 5,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.2647058823529412
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "gpt-oss-120b via Groq (cloud) pass 1",
+   "aWrong": 5,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "gpt-oss-120b via Groq (cloud) pass 2",
+   "aWrong": 5,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.22077922077921966
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 5,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 5,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.2647058823529412
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 5,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.15789473684210545
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 5,
+   "bWrong": 9,
+   "bothWrong": 3,
+   "sameWrongAnswer": 2,
+   "kappa": 0.3893129770992375
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 5,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 0,
+   "kappa": 0.2647058823529412
+  },
+  {
+   "a": "deepseek-v4-pro via DeepInfra (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 5,
+   "bWrong": 4,
+   "bothWrong": 1,
+   "sameWrongAnswer": 0,
+   "kappa": 0.18604651162790828
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "b": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "b": "gpt-oss-120b via Groq (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "b": "gpt-oss-120b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 9,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.1853360488798371
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.013513513513511993
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.016260162601624183
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "b": "gpt-oss-120b via Groq (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "b": "gpt-oss-120b via Groq (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.38524590163934314
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4897959183673481
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 5,
+   "bothWrong": 2,
+   "sameWrongAnswer": 1,
+   "kappa": 0.5588235294117647
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 9,
+   "bothWrong": 2,
+   "sameWrongAnswer": 1,
+   "kappa": 0.3421052631578948
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.02040816326530381
+  },
+  {
+   "a": "gemma-4-31b via DeepInfra (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.027397260273973385
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 1",
+   "b": "gpt-oss-120b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 3,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 1",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 1
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 1",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 1",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 1",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 9,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.1853360488798371
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.013513513513511993
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.016260162601624183
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 2",
+   "b": "gpt-oss-20b via Groq (cloud) pass 1",
+   "aWrong": 3,
+   "bWrong": 1,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.4923857868020313
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 2",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 3,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.38524590163934314
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 2",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 3,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.22077922077921966
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 2",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 3,
+   "bWrong": 9,
+   "bothWrong": 2,
+   "sameWrongAnswer": 1,
+   "kappa": 0.3019197207678882
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 3,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.024590163934428096
+  },
+  {
+   "a": "gpt-oss-120b via Groq (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 3,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.03550295857987933
+  },
+  {
+   "a": "gpt-oss-20b via Groq (cloud) pass 1",
+   "b": "gpt-oss-20b via Groq (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.6621621621621626
+  },
+  {
+   "a": "gpt-oss-20b via Groq (cloud) pass 1",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.32203389830508344
+  },
+  {
+   "a": "gpt-oss-20b via Groq (cloud) pass 1",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 9,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.1853360488798371
+  },
+  {
+   "a": "gpt-oss-20b via Groq (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 1,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.013513513513511993
+  },
+  {
+   "a": "gpt-oss-20b via Groq (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 1,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.016260162601624183
+  },
+  {
+   "a": "gpt-oss-20b via Groq (cloud) pass 2",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 5,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.2647058823529412
+  },
+  {
+   "a": "gpt-oss-20b via Groq (cloud) pass 2",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 9,
+   "bothWrong": 1,
+   "sameWrongAnswer": 1,
+   "kappa": 0.15413533834586446
+  },
+  {
+   "a": "gpt-oss-20b via Groq (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 2,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.02040816326530381
+  },
+  {
+   "a": "gpt-oss-20b via Groq (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.027397260273973385
+  },
+  {
+   "a": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "b": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "aWrong": 5,
+   "bWrong": 9,
+   "bothWrong": 4,
+   "sameWrongAnswer": 2,
+   "kappa": 0.5419847328244275
+  },
+  {
+   "a": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 5,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.029411764705880722
+  },
+  {
+   "a": "mistral-small-2603 via Mistral (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 5,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.04651162790697545
+  },
+  {
+   "a": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "aWrong": 9,
+   "bWrong": 2,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.033834586466165884
+  },
+  {
+   "a": "mistral-small-2603 via Mistral (cloud) pass 2",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 9,
+   "bWrong": 4,
+   "bothWrong": 0,
+   "sameWrongAnswer": 0,
+   "kappa": -0.05863192182410505
+  },
+  {
+   "a": "qwen3-32b via DeepInfra (cloud) pass 1",
+   "b": "qwen3-32b via DeepInfra (cloud) pass 2",
+   "aWrong": 2,
+   "bWrong": 4,
+   "bothWrong": 1,
+   "sameWrongAnswer": 0,
+   "kappa": 0.3150684931506844
+  }
+ ],
+ "confidence": {
+  "claude-haiku (subagent)": {
+   "answers": 200,
+   "auroc": 0.7710459183673469,
+   "triage": [
+    {
+     "below": 50,
+     "flagged": 0,
+     "caught": 0
+    },
+    {
+     "below": 60,
+     "flagged": 0.01,
+     "caught": 0.25
+    },
+    {
+     "below": 70,
+     "flagged": 0.02,
+     "caught": 0.25
+    },
+    {
+     "below": 80,
+     "flagged": 0.035,
+     "caught": 0.25
+    },
+    {
+     "below": 85,
+     "flagged": 0.085,
+     "caught": 0.5
+    },
+    {
+     "below": 90,
+     "flagged": 0.21,
+     "caught": 0.75
+    },
+    {
+     "below": 95,
+     "flagged": 0.4,
+     "caught": 0.75
+    },
+    {
+     "below": 100,
+     "flagged": 1,
+     "caught": 1
+    }
+   ]
+  },
+  "claude-sonnet (subagent)": {
+   "answers": 200,
+   "auroc": 0.9267676767676768,
+   "triage": [
+    {
+     "below": 50,
+     "flagged": 0,
+     "caught": 0
+    },
+    {
+     "below": 60,
+     "flagged": 0,
+     "caught": 0
+    },
+    {
+     "below": 70,
+     "flagged": 0,
+     "caught": 0
+    },
+    {
+     "below": 80,
+     "flagged": 0.01,
+     "caught": 0
+    },
+    {
+     "below": 85,
+     "flagged": 0.01,
+     "caught": 0
+    },
+    {
+     "below": 90,
+     "flagged": 0.02,
+     "caught": 0
+    },
+    {
+     "below": 95,
+     "flagged": 0.105,
+     "caught": 1
+    },
+    {
+     "below": 100,
+     "flagged": 1,
+     "caught": 1
+    }
+   ]
+  }
+ },
+ "mistakes": {
+  "total": 6,
+  "distinctQuestions": 3,
+  "byKind": {
+   "gsm8k/gsm8k": 4,
+   "cruxeval/cruxeval output": 1,
+   "math500/math500 level 5": 1
+  }
+ },
+ "cost": {
+  "deepseek-v4-pro via DeepInfra (cloud) pass 1": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 0,
+   "tokensIn": 10790,
+   "tokensOut": 19603,
+   "usd": 0.06499479999999996,
+   "usdKeyDelta": 0.38233786999999997,
+   "secsPerQuestion": 2.0759999999999996,
+   "secsMedian": 1.7,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 7221,
+     "secs": 76.89999999999999
+    },
+    "math500": {
+     "n": 33,
+     "out": 8236,
+     "secs": 79.79999999999998
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 4146,
+     "secs": 50.90000000000001
+    }
+   }
+  },
+  "deepseek-v4-pro via DeepInfra (cloud) pass 2": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 0,
+   "tokensIn": 10790,
+   "tokensOut": 20749,
+   "usd": 0.06797439999999996,
+   "usdKeyDelta": 0.06236343999999994,
+   "secsPerQuestion": 2.487,
+   "secsMedian": 1.8,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 6977,
+     "secs": 85.19999999999997
+    },
+    "math500": {
+     "n": 33,
+     "out": 9602,
+     "secs": 105.30000000000003
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 4170,
+     "secs": 58.20000000000001
+    }
+   }
+  },
+  "gemma-4-31b via DeepInfra (cloud) pass 1": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 0,
+   "tokensIn": 12816,
+   "tokensOut": 34519,
+   "usd": 0.016370800000000005,
+   "usdKeyDelta": 0.0047175999999999885,
+   "secsPerQuestion": 8.011999999999997,
+   "secsMedian": 7.2,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 12133,
+     "secs": 257.5
+    },
+    "math500": {
+     "n": 33,
+     "out": 14817,
+     "secs": 337.79999999999995
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 7569,
+     "secs": 205.9
+    }
+   }
+  },
+  "gemma-4-31b via DeepInfra (cloud) pass 2": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 0,
+   "tokensIn": 12816,
+   "tokensOut": 33628,
+   "usd": 0.016014399999999995,
+   "usdKeyDelta": 0.01348880000000019,
+   "secsPerQuestion": 6.187000000000003,
+   "secsMedian": 5,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 11849,
+     "secs": 214.89999999999995
+    },
+    "math500": {
+     "n": 33,
+     "out": 14092,
+     "secs": 270.29999999999995
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 7687,
+     "secs": 133.49999999999997
+    }
+   }
+  },
+  "gpt-oss-120b via Groq (cloud) pass 1": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 7,
+   "tokensIn": 17918,
+   "tokensOut": 34754,
+   "usd": 0.030588280000000013,
+   "usdKeyDelta": 0.0459368,
+   "secsPerQuestion": 0.8989999999999999,
+   "secsMedian": 0.7,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 13377,
+     "secs": 33.5
+    },
+    "math500": {
+     "n": 33,
+     "out": 13474,
+     "secs": 33.1
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 7903,
+     "secs": 23.299999999999997
+    }
+   }
+  },
+  "gpt-oss-120b via Groq (cloud) pass 2": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 4,
+   "tokensIn": 17918,
+   "tokensOut": 33415,
+   "usd": 0.02963759,
+   "usdKeyDelta": 0,
+   "secsPerQuestion": 0.8640000000000001,
+   "secsMedian": 0.7,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 13267,
+     "secs": 32.6
+    },
+    "math500": {
+     "n": 33,
+     "out": 12769,
+     "secs": 32.6
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 7379,
+     "secs": 21.2
+    }
+   }
+  },
+  "gpt-oss-20b via Groq (cloud) pass 1": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 41,
+   "tokensIn": 17918,
+   "tokensOut": 36975,
+   "usd": 0.016357059999999996,
+   "usdKeyDelta": 0.18420995000000007,
+   "secsPerQuestion": 0.7399999999999998,
+   "secsMedian": 0.6,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 14833,
+     "secs": 27.300000000000008
+    },
+    "math500": {
+     "n": 33,
+     "out": 14895,
+     "secs": 27.3
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 7247,
+     "secs": 19.4
+    }
+   }
+  },
+  "gpt-oss-20b via Groq (cloud) pass 2": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 36,
+   "tokensIn": 17918,
+   "tokensOut": 39180,
+   "usd": 0.01715086,
+   "usdKeyDelta": 0,
+   "secsPerQuestion": 0.7769999999999997,
+   "secsMedian": 0.6,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 15860,
+     "secs": 29.3
+    },
+    "math500": {
+     "n": 33,
+     "out": 14442,
+     "secs": 26.600000000000005
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 8878,
+     "secs": 21.800000000000008
+    }
+   }
+  },
+  "mistral-small-2603 via Mistral (cloud) pass 1": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 0,
+   "tokensIn": 12642,
+   "tokensOut": 28767,
+   "usd": 0.019156499999999993,
+   "usdKeyDelta": 0.24362404999999987,
+   "secsPerQuestion": 1.9270000000000007,
+   "secsMedian": 1.5,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 9164,
+     "secs": 64.89999999999999
+    },
+    "math500": {
+     "n": 33,
+     "out": 14257,
+     "secs": 83.89999999999999
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 5346,
+     "secs": 43.89999999999999
+    }
+   }
+  },
+  "mistral-small-2603 via Mistral (cloud) pass 2": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 0,
+   "tokensIn": 12642,
+   "tokensOut": 28319,
+   "usd": 0.018887699999999997,
+   "usdKeyDelta": 0.02137463999999989,
+   "secsPerQuestion": 1.886000000000001,
+   "secsMedian": 1.5,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 8015,
+     "secs": 56.19999999999999
+    },
+    "math500": {
+     "n": 33,
+     "out": 14644,
+     "secs": 88.7
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 5660,
+     "secs": 43.69999999999999
+    }
+   }
+  },
+  "qwen3-32b via DeepInfra (cloud) pass 1": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 2,
+   "tokensIn": 12147,
+   "tokensOut": 144692,
+   "usd": 0.04148552,
+   "usdKeyDelta": 0.04461207999999983,
+   "secsPerQuestion": 36.936,
+   "secsMedian": 21.1,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 46993,
+     "secs": 1158.7000000000003
+    },
+    "math500": {
+     "n": 33,
+     "out": 74700,
+     "secs": 1966.1
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 22999,
+     "secs": 568.8000000000001
+    }
+   }
+  },
+  "qwen3-32b via DeepInfra (cloud) pass 2": {
+   "questions": 100,
+   "noAnswer": 0,
+   "unavailable": 0,
+   "recovered": 4,
+   "tokensIn": 12147,
+   "tokensOut": 136019,
+   "usd": 0.039057079999999994,
+   "usdKeyDelta": 0.04253076,
+   "secsPerQuestion": 15.501000000000007,
+   "secsMedian": 10.5,
+   "byDomain": {
+    "cruxeval": {
+     "n": 33,
+     "out": 39606,
+     "secs": 471.4
+    },
+    "math500": {
+     "n": 33,
+     "out": 75322,
+     "secs": 834.2
+    },
+    "gsm8k": {
+     "n": 34,
+     "out": 21091,
+     "secs": 244.49999999999997
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "made_at": "2026-12-15T18:16:03.994Z",
+ "synthetic": "answers drawn at random: the numbers test size, time and completeness, nothing else",
+ "questions": 3200,
+ "units": 6022,
+ "mistakes": 1628,
+ "resamples": 10000,
+ "exit": 0,
+ "minutes": 0.2,
+ "peakMemoryMB": 306,
+ "subgroups": 26,
+ "subgroupsWithIntervals": 26,
+ "subgroupsUnder20Questions": [],
+ "overallOnSyntheticData": "detection: same-model advantage; correction: same-model advantage",
+ "lastLine": "wrote ./validation-b3/harness/test/out/scale-2026-12-15T18-15-51-720Z/analysis.json/.md: 3200 questions, 6022 units, 1628 wrong; overall: detection: same-model advantage; correction: same-model advantage"
+}

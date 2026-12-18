@@ -1,0 +1,151 @@
+{
+ "made_at": "2026-12-15T18:56:05.386Z",
+ "minutes": 17.7,
+ "replicates": 1000,
+ "completed": 1000,
+ "failed": [],
+ "resamplesPerReplicate": 1000,
+ "synthetic": "answers drawn at random; Gemma pass 1 and Claude run C exchangeable, so X1, X2, X3 and X6 are truly zero; X4 and X5 are not (two Gemma passes against one Claude answer)",
+ "frozen": {
+  "analysis_sha256": "d7b079aeb66540a80b18b337e2514021b70cfc25bdb7e7ec8242dcf53b6a4bce",
+  "params_sha256": "08a262aa3fc59ae06ba8d19cce6b2bedee00b79565c40a51f1b9fd0a5a72858a"
+ },
+ "meanUnitsPerReplicate": 6027.794,
+ "falseDirectionalClaim": {
+  "anyOfX1X2X3X6": {
+   "rate": 0.026,
+   "ci95": [
+    0.01613670043038335,
+    0.03586329956961665
+   ]
+  },
+  "detectionX3orX6": {
+   "rate": 0.016,
+   "ci95": [
+    0.008222972907337922,
+    0.02377702709266208
+   ]
+  },
+  "correctionX1orX2": {
+   "rate": 0.017,
+   "ci95": [
+    0.008987698358149516,
+    0.025012301641850487
+   ]
+  },
+  "designBound": "at most 0.025 per claim type (Holm), 0.05 for the two directions together"
+ },
+ "perComparison": {
+  "X1": {
+   "meanEstimate": -0.011327152988891646,
+   "oneSidedP_at_0_025": {
+    "crossModelBetter": 0.023,
+    "sameModelBetter": 0.029
+   },
+   "oneSidedP_at_0_05": {
+    "crossModelBetter": 0.055,
+    "sameModelBetter": 0.049
+   },
+   "holmClaims": {
+    "crossModelBetter": 0.007,
+    "sameModelBetter": 0.005,
+    "equivalent": 0
+   }
+  },
+  "X2": {
+   "meanEstimate": -0.0064357252001026035,
+   "oneSidedP_at_0_025": {
+    "crossModelBetter": 0.022,
+    "sameModelBetter": 0.022
+   },
+   "oneSidedP_at_0_05": {
+    "crossModelBetter": 0.045,
+    "sameModelBetter": 0.046
+   },
+   "holmClaims": {
+    "crossModelBetter": 0.007,
+    "sameModelBetter": 0.003,
+    "equivalent": 0
+   }
+  },
+  "X3": {
+   "meanEstimate": -0.00007205457490027745,
+   "oneSidedP_at_0_025": {
+    "crossModelBetter": 0.014,
+    "sameModelBetter": 0.016
+   },
+   "oneSidedP_at_0_05": {
+    "crossModelBetter": 0.041,
+    "sameModelBetter": 0.051
+   },
+   "holmClaims": {
+    "crossModelBetter": 0.002,
+    "sameModelBetter": 0.002,
+    "equivalent": 1
+   }
+  },
+  "X6": {
+   "meanEstimate": -0.06112752746707915,
+   "oneSidedP_at_0_025": {
+    "crossModelBetter": 0.027,
+    "sameModelBetter": 0.033
+   },
+   "oneSidedP_at_0_05": {
+    "crossModelBetter": 0.046,
+    "sameModelBetter": 0.07
+   },
+   "holmClaims": {
+    "crossModelBetter": 0.008,
+    "sameModelBetter": 0.007,
+    "equivalent": 0.999
+   }
+  },
+  "X4": {
+   "meanEstimate": 0.014359257388717407,
+   "oneSidedP_at_0_025": {
+    "crossModelBetter": 0.999,
+    "sameModelBetter": 0
+   },
+   "oneSidedP_at_0_05": {
+    "crossModelBetter": 0.999,
+    "sameModelBetter": 0
+   },
+   "holmClaims": {
+    "crossModelBetter": 0.994,
+    "sameModelBetter": 0,
+    "equivalent": 0.287
+   }
+  },
+  "X5": {
+   "meanEstimate": 1.67595429746502,
+   "oneSidedP_at_0_025": {
+    "crossModelBetter": 0.874,
+    "sameModelBetter": 0
+   },
+   "oneSidedP_at_0_05": {
+    "crossModelBetter": 0.924,
+    "sameModelBetter": 0
+   },
+   "holmClaims": {
+    "crossModelBetter": 0.678,
+    "sameModelBetter": 0,
+    "equivalent": 0
+   }
+  }
+ },
+ "verdicts": {
+  "detection": {
+   "cross-model advantage, smaller than the practical margin": 276,
+   "cross-model advantage": 711,
+   "mixed": 7,
+   "no practically meaningful advantage": 5,
+   "same-model advantage, smaller than the practical margin": 1
+  },
+  "correction": {
+   "cross-model advantage": 678,
+   "inconclusive": 315,
+   "same-model advantage": 7
+  },
+  "note": "the detection verdict can be a true cross-model advantage here through X4 (two Gemma passes vs one Claude answer), and the correction verdict through X5"
+ }
+}

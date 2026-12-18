@@ -1,0 +1,2115 @@
+{
+ "made_at": "2026-12-14T05:07:40.097Z",
+ "exploratory": true,
+ "reading": "primary (pinned)",
+ "pass": "1",
+ "cheapest": "gemma-4-31b@deepinfra",
+ "items": 1600,
+ "questions": 400,
+ "mistakes": 37,
+ "strategies": {
+  "No check": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.976875,
+   "errorReductionPts": 0,
+   "errorReductionRel": 0,
+   "fixesPer100": 0,
+   "breaksPer100": 0,
+   "netPer100": 0,
+   "costPerAnswer": 0,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    0,
+    0
+   ],
+   "errorReductionPtsCI": [
+    0,
+    0
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ]
+  },
+  "Self-check, flag only": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.976875,
+   "errorReductionPts": 0,
+   "errorReductionRel": 0,
+   "fixesPer100": 0,
+   "breaksPer100": 0,
+   "netPer100": 0,
+   "costPerAnswer": 0.00524762401249996,
+   "costPerNetError": null,
+   "reviewPer100": 3.25,
+   "netPer100CI": [
+    0,
+    0
+   ],
+   "errorReductionPtsCI": [
+    0,
+    0
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ]
+  },
+  "Self-check, tie-break by cheapest checker": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.989375,
+   "errorReductionPts": 1.25,
+   "errorReductionRel": 0.5405405405405406,
+   "fixesPer100": 1.25,
+   "breaksPer100": 0,
+   "netPer100": 1.25,
+   "costPerAnswer": 0.005256779262499961,
+   "costPerNetError": 0.4205423409999969,
+   "reviewPer100": 0.75,
+   "netPer100CI": [
+    0.75,
+    1.875
+   ],
+   "errorReductionPtsCI": [
+    0.75,
+    1.875
+   ],
+   "costPerNetErrorCI": [
+    0.28078688066666474,
+    0.7008108016666615
+   ]
+  },
+  "Full panel (6), majority answer": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.993125,
+   "errorReductionPts": 1.625,
+   "errorReductionRel": 0.7027027027027027,
+   "fixesPer100": 1.625,
+   "breaksPer100": 0,
+   "netPer100": 1.625,
+   "costPerAnswer": 0.0032300820729217433,
+   "costPerNetError": 0.19877428141056883,
+   "reviewPer100": 29.4375,
+   "netPer100CI": [
+    1,
+    2.3125
+   ],
+   "errorReductionPtsCI": [
+    1,
+    2.3125
+   ],
+   "costPerNetErrorCI": [
+    0.1400497258080814,
+    0.3330195778226906
+   ]
+  },
+  "Fixed deepseek-v4-pro@deepinfra, replace on disagreement": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.895,
+   "errorReductionPts": -8.1875,
+   "errorReductionRel": -3.5405405405405403,
+   "fixesPer100": 1.125,
+   "breaksPer100": 9.3125,
+   "netPer100": -8.1875,
+   "costPerAnswer": 0.0009002012500000015,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    -11,
+    -5.4375
+   ],
+   "errorReductionPtsCI": [
+    -11,
+    -5.4375
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ]
+  },
+  "Fixed gemma-4-31b@deepinfra, replace on disagreement": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.943125,
+   "errorReductionPts": -3.375,
+   "errorReductionRel": -1.4594594594594594,
+   "fixesPer100": 1.5625,
+   "breaksPer100": 4.9375,
+   "netPer100": -3.375,
+   "costPerAnswer": 0.0002217999999999998,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    -5.75,
+    -1.125
+   ],
+   "errorReductionPtsCI": [
+    -5.75,
+    -1.125
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ]
+  },
+  "Fixed gpt-oss-120b@groq, replace on disagreement": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.97,
+   "errorReductionPts": -0.6875,
+   "errorReductionRel": -0.2972972972972973,
+   "fixesPer100": 1.8125,
+   "breaksPer100": 2.5,
+   "netPer100": -0.6875,
+   "costPerAnswer": 0.0006643662999999998,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    -2.375,
+    0.9375
+   ],
+   "errorReductionPtsCI": [
+    -2.375,
+    0.9375
+   ],
+   "costPerNetErrorCI": [
+    0.07007133866666664,
+    null
+   ]
+  },
+  "Fixed gpt-oss-20b@groq, replace on disagreement": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.93875,
+   "errorReductionPts": -3.8125,
+   "errorReductionRel": -1.6486486486486487,
+   "fixesPer100": 1.3125,
+   "breaksPer100": 5.125,
+   "netPer100": -3.8125,
+   "costPerAnswer": 0.0003920962585435058,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    -5.9375,
+    -1.75
+   ],
+   "errorReductionPtsCI": [
+    -5.9375,
+    -1.75
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ]
+  },
+  "Fixed mistral-small-2603@mistral, replace on disagreement": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.755,
+   "errorReductionPts": -22.1875,
+   "errorReductionRel": -9.594594594594595,
+   "fixesPer100": 0.6875,
+   "breaksPer100": 22.875,
+   "netPer100": -22.1875,
+   "costPerAnswer": 0.0002499247500000001,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    -26.3125,
+    -18.125
+   ],
+   "errorReductionPtsCI": [
+    -26.3125,
+    -18.125
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ]
+  },
+  "Fixed qwen3-32b@deepinfra, replace on disagreement": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.956875,
+   "errorReductionPts": -2,
+   "errorReductionRel": -0.8648648648648649,
+   "fixesPer100": 1.25,
+   "breaksPer100": 3.25,
+   "netPer100": -2,
+   "costPerAnswer": 0.0008016935143782384,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    -4,
+    -0.25
+   ],
+   "errorReductionPtsCI": [
+    -4,
+    -0.25
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ]
+  },
+  "Escalate deepseek-v4-pro@deepinfra -> gemma-4-31b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.985,
+   "errorReductionPts": 0.8125,
+   "errorReductionRel": 0.35135135135135137,
+   "fixesPer100": 1.0625,
+   "breaksPer100": 0.25,
+   "netPer100": 0.8125,
+   "costPerAnswer": 0.0009324810000000005,
+   "costPerNetError": 0.11476689230769238,
+   "reviewPer100": 3.6875,
+   "netPer100CI": [
+    0.0625,
+    1.5625
+   ],
+   "errorReductionPtsCI": [
+    0.0625,
+    1.5625
+   ],
+   "costPerNetErrorCI": [
+    0.060005516666666696,
+    1.5776565999999994
+   ]
+  },
+  "Escalate deepseek-v4-pro@deepinfra -> gpt-oss-120b@groq": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.984375,
+   "errorReductionPts": 0.75,
+   "errorReductionRel": 0.32432432432432434,
+   "fixesPer100": 1,
+   "breaksPer100": 0.25,
+   "netPer100": 0.75,
+   "costPerAnswer": 0.0010717841125000003,
+   "costPerNetError": 0.14290454833333338,
+   "reviewPer100": 1.5625,
+   "netPer100CI": [
+    0,
+    1.4375
+   ],
+   "errorReductionPtsCI": [
+    0,
+    1.4375
+   ],
+   "costPerNetErrorCI": [
+    0.07465025478260866,
+    null
+   ]
+  },
+  "Escalate deepseek-v4-pro@deepinfra -> gpt-oss-20b@groq": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.984375,
+   "errorReductionPts": 0.75,
+   "errorReductionRel": 0.32432432432432434,
+   "fixesPer100": 0.75,
+   "breaksPer100": 0,
+   "netPer100": 0.75,
+   "costPerAnswer": 0.0009937837189076299,
+   "costPerNetError": 0.13250449585435065,
+   "reviewPer100": 3.25,
+   "netPer100CI": [
+    0.3125,
+    1.25
+   ],
+   "errorReductionPtsCI": [
+    0.3125,
+    1.25
+   ],
+   "costPerNetErrorCI": [
+    0.07988489874617188,
+    0.3019913606834805
+   ]
+  },
+  "Escalate deepseek-v4-pro@deepinfra -> mistral-small-2603@mistral": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.975,
+   "errorReductionPts": -0.1875,
+   "errorReductionRel": -0.08108108108108109,
+   "fixesPer100": 0.5625,
+   "breaksPer100": 0.75,
+   "netPer100": -0.1875,
+   "costPerAnswer": 0.0009350237500000006,
+   "costPerNetError": null,
+   "reviewPer100": 7.875,
+   "netPer100CI": [
+    -1.25,
+    0.625
+   ],
+   "errorReductionPtsCI": [
+    -1.25,
+    0.625
+   ],
+   "costPerNetErrorCI": [
+    0.1426040050000001,
+    null
+   ]
+  },
+  "Escalate deepseek-v4-pro@deepinfra -> qwen3-32b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.984375,
+   "errorReductionPts": 0.75,
+   "errorReductionRel": 0.32432432432432434,
+   "fixesPer100": 0.75,
+   "breaksPer100": 0,
+   "netPer100": 0.75,
+   "costPerAnswer": 0.0010307201773316072,
+   "costPerNetError": 0.13742935697754763,
+   "reviewPer100": 4.0625,
+   "netPer100CI": [
+    0.375,
+    1.25
+   ],
+   "errorReductionPtsCI": [
+    0.375,
+    1.25
+   ],
+   "costPerNetErrorCI": [
+    0.08276085832560676,
+    0.30128885803108824
+   ]
+  },
+  "Escalate gemma-4-31b@deepinfra -> deepseek-v4-pro@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.985,
+   "errorReductionPts": 0.8125,
+   "errorReductionRel": 0.35135135135135137,
+   "fixesPer100": 1.0625,
+   "breaksPer100": 0.25,
+   "netPer100": 0.8125,
+   "costPerAnswer": 0.00029393212499999983,
+   "costPerNetError": 0.03617626153846151,
+   "reviewPer100": 3.6875,
+   "netPer100CI": [
+    0.0625,
+    1.5625
+   ],
+   "errorReductionPtsCI": [
+    0.0625,
+    1.5625
+   ],
+   "costPerNetErrorCI": [
+    0.01896752608695653,
+    0.5165911000000004
+   ]
+  },
+  "Escalate gemma-4-31b@deepinfra -> gpt-oss-120b@groq": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.98875,
+   "errorReductionPts": 1.1875,
+   "errorReductionRel": 0.5135135135135135,
+   "fixesPer100": 1.4375,
+   "breaksPer100": 0.25,
+   "netPer100": 1.1875,
+   "costPerAnswer": 0.00033780057500000044,
+   "costPerNetError": 0.02844636421052635,
+   "reviewPer100": 1.25,
+   "netPer100CI": [
+    0.375,
+    1.9375
+   ],
+   "errorReductionPtsCI": [
+    0.375,
+    1.9375
+   ],
+   "costPerNetErrorCI": [
+    0.016594729032258067,
+    0.09415772666666661
+   ]
+  },
+  "Escalate gemma-4-31b@deepinfra -> gpt-oss-20b@groq": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.98375,
+   "errorReductionPts": 0.6875,
+   "errorReductionRel": 0.2972972972972973,
+   "fixesPer100": 1.0625,
+   "breaksPer100": 0.375,
+   "netPer100": 0.6875,
+   "costPerAnswer": 0.00028247985015762895,
+   "costPerNetError": 0.04108797820474603,
+   "reviewPer100": 1.9375,
+   "netPer100CI": [
+    -0.125,
+    1.4375
+   ],
+   "errorReductionPtsCI": [
+    -0.125,
+    1.4375
+   ],
+   "costPerNetErrorCI": [
+    0.01910723279529211,
+    null
+   ]
+  },
+  "Escalate gemma-4-31b@deepinfra -> mistral-small-2603@mistral": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.97875,
+   "errorReductionPts": 0.1875,
+   "errorReductionRel": 0.08108108108108109,
+   "fixesPer100": 0.6875,
+   "breaksPer100": 0.5,
+   "netPer100": 0.1875,
+   "costPerAnswer": 0.0002402974374999998,
+   "costPerNetError": 0.12815863333333322,
+   "reviewPer100": 4.8125,
+   "netPer100CI": [
+    -0.6875,
+    0.875
+   ],
+   "errorReductionPtsCI": [
+    -0.6875,
+    0.875
+   ],
+   "costPerNetErrorCI": [
+    0.02681551785714284,
+    null
+   ]
+  },
+  "Escalate gemma-4-31b@deepinfra -> qwen3-32b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.986875,
+   "errorReductionPts": 1,
+   "errorReductionRel": 0.43243243243243246,
+   "fixesPer100": 1,
+   "breaksPer100": 0,
+   "netPer100": 1,
+   "costPerAnswer": 0.000304827377331606,
+   "costPerNetError": 0.030482737733160598,
+   "reviewPer100": 3.5,
+   "netPer100CI": [
+    0.5,
+    1.5625
+   ],
+   "errorReductionPtsCI": [
+    0.5,
+    1.5625
+   ],
+   "costPerNetErrorCI": [
+    0.019441318728411042,
+    0.05959767117443869
+   ]
+  },
+  "Escalate gpt-oss-120b@groq -> deepseek-v4-pro@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.984375,
+   "errorReductionPts": 0.75,
+   "errorReductionRel": 0.32432432432432434,
+   "fixesPer100": 1,
+   "breaksPer100": 0.25,
+   "netPer100": 0.75,
+   "costPerAnswer": 0.0007098386749999998,
+   "costPerNetError": 0.09464515666666663,
+   "reviewPer100": 1.5625,
+   "netPer100CI": [
+    0,
+    1.4375
+   ],
+   "errorReductionPtsCI": [
+    0,
+    1.4375
+   ],
+   "costPerNetErrorCI": [
+    0.049876426086956534,
+    null
+   ]
+  },
+  "Escalate gpt-oss-120b@groq -> gemma-4-31b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.98875,
+   "errorReductionPts": 1.1875,
+   "errorReductionRel": 0.5135135135135135,
+   "fixesPer100": 1.4375,
+   "breaksPer100": 0.25,
+   "netPer100": 1.1875,
+   "costPerAnswer": 0.000674847425,
+   "costPerNetError": 0.05682925684210526,
+   "reviewPer100": 1.25,
+   "netPer100CI": [
+    0.375,
+    1.9375
+   ],
+   "errorReductionPtsCI": [
+    0.375,
+    1.9375
+   ],
+   "costPerNetErrorCI": [
+    0.03388532275862069,
+    0.18932400000000008
+   ]
+  },
+  "Escalate gpt-oss-120b@groq -> mistral-small-2603@mistral": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.98125,
+   "errorReductionPts": 0.4375,
+   "errorReductionRel": 0.1891891891891892,
+   "fixesPer100": 0.6875,
+   "breaksPer100": 0.25,
+   "netPer100": 0.4375,
+   "costPerAnswer": 0.0006752742062499997,
+   "costPerNetError": 0.15434838999999995,
+   "reviewPer100": 2.875,
+   "netPer100CI": [
+    -0.3125,
+    1.0625
+   ],
+   "errorReductionPtsCI": [
+    -0.3125,
+    1.0625
+   ],
+   "costPerNetErrorCI": [
+    0.06444051562500004,
+    null
+   ]
+  },
+  "Escalate gpt-oss-120b@groq -> qwen3-32b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.983125,
+   "errorReductionPts": 0.625,
+   "errorReductionRel": 0.2702702702702703,
+   "fixesPer100": 0.875,
+   "breaksPer100": 0.25,
+   "netPer100": 0.625,
+   "costPerAnswer": 0.0007231773886658033,
+   "costPerNetError": 0.11570838218652853,
+   "reviewPer100": 2.3125,
+   "netPer100CI": [
+    -0.1875,
+    1.25
+   ],
+   "errorReductionPtsCI": [
+    -0.1875,
+    1.25
+   ],
+   "costPerNetErrorCI": [
+    0.055851081832560656,
+    null
+   ]
+  },
+  "Escalate gpt-oss-20b@groq -> deepseek-v4-pro@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.984375,
+   "errorReductionPts": 0.75,
+   "errorReductionRel": 0.32432432432432434,
+   "fixesPer100": 0.75,
+   "breaksPer100": 0,
+   "netPer100": 0.75,
+   "costPerAnswer": 0.0004683225710435059,
+   "costPerNetError": 0.062443009472467455,
+   "reviewPer100": 2.875,
+   "netPer100CI": [
+    0.3125,
+    1.25
+   ],
+   "errorReductionPtsCI": [
+    0.3125,
+    1.25
+   ],
+   "costPerNetErrorCI": [
+    0.038078001870533805,
+    0.13800017455653638
+   ]
+  },
+  "Escalate gpt-oss-20b@groq -> gemma-4-31b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.988125,
+   "errorReductionPts": 1.125,
+   "errorReductionRel": 0.4864864864864865,
+   "fixesPer100": 1.125,
+   "breaksPer100": 0,
+   "netPer100": 1.125,
+   "costPerAnswer": 0.0004106165085435057,
+   "costPerNetError": 0.03649924520386717,
+   "reviewPer100": 1.5625,
+   "netPer100CI": [
+    0.625,
+    1.75
+   ],
+   "errorReductionPtsCI": [
+    0.625,
+    1.75
+   ],
+   "costPerNetErrorCI": [
+    0.023376187537729316,
+    0.06885116894493483
+   ]
+  },
+  "Escalate gpt-oss-20b@groq -> mistral-small-2603@mistral": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.976875,
+   "errorReductionPts": 0,
+   "errorReductionRel": 0,
+   "fixesPer100": 0.5,
+   "breaksPer100": 0.5,
+   "netPer100": 0,
+   "costPerAnswer": 0.0004128963835435057,
+   "costPerNetError": null,
+   "reviewPer100": 4.75,
+   "netPer100CI": [
+    -0.875,
+    0.6875
+   ],
+   "errorReductionPtsCI": [
+    -0.875,
+    0.6875
+   ],
+   "costPerNetErrorCI": [
+    0.06287263436696088,
+    null
+   ]
+  },
+  "Escalate gpt-oss-20b@groq -> qwen3-32b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.985625,
+   "errorReductionPts": 0.875,
+   "errorReductionRel": 0.3783783783783784,
+   "fixesPer100": 0.875,
+   "breaksPer100": 0,
+   "netPer100": 0.875,
+   "costPerAnswer": 0.0004744581588997233,
+   "costPerNetError": 0.05422378958853981,
+   "reviewPer100": 3.8125,
+   "netPer100CI": [
+    0.4375,
+    1.4375
+   ],
+   "errorReductionPtsCI": [
+    0.4375,
+    1.4375
+   ],
+   "costPerNetErrorCI": [
+    0.033267247176836184,
+    0.11047824509731245
+   ]
+  },
+  "Escalate mistral-small-2603@mistral -> deepseek-v4-pro@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.9775,
+   "errorReductionPts": 0.0625,
+   "errorReductionRel": 0.02702702702702703,
+   "fixesPer100": 0.5625,
+   "breaksPer100": 0.5,
+   "netPer100": 0.0625,
+   "costPerAnswer": 0.0005353316249999997,
+   "costPerNetError": 0.8565305999999995,
+   "reviewPer100": 7.875,
+   "netPer100CI": [
+    -0.8125,
+    0.8125
+   ],
+   "errorReductionPtsCI": [
+    -0.8125,
+    0.8125
+   ],
+   "costPerNetErrorCI": [
+    0.06457171538461533,
+    null
+   ]
+  },
+  "Escalate mistral-small-2603@mistral -> gemma-4-31b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.97875,
+   "errorReductionPts": 0.1875,
+   "errorReductionRel": 0.08108108108108109,
+   "fixesPer100": 0.6875,
+   "breaksPer100": 0.5,
+   "netPer100": 0.1875,
+   "costPerAnswer": 0.00031911162499999963,
+   "costPerNetError": 0.17019286666666647,
+   "reviewPer100": 4.8125,
+   "netPer100CI": [
+    -0.6875,
+    0.875
+   ],
+   "errorReductionPtsCI": [
+    -0.6875,
+    0.875
+   ],
+   "costPerNetErrorCI": [
+    0.03515244615384614,
+    null
+   ]
+  },
+  "Escalate mistral-small-2603@mistral -> gpt-oss-120b@groq": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.98125,
+   "errorReductionPts": 0.4375,
+   "errorReductionRel": 0.1891891891891892,
+   "fixesPer100": 0.6875,
+   "breaksPer100": 0.25,
+   "netPer100": 0.4375,
+   "costPerAnswer": 0.0005590348624999999,
+   "costPerNetError": 0.12777939714285713,
+   "reviewPer100": 2.875,
+   "netPer100CI": [
+    -0.3125,
+    1.0625
+   ],
+   "errorReductionPtsCI": [
+    -0.3125,
+    1.0625
+   ],
+   "costPerNetErrorCI": [
+    0.053061976874999986,
+    null
+   ]
+  },
+  "Escalate mistral-small-2603@mistral -> gpt-oss-20b@groq": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.976875,
+   "errorReductionPts": 0,
+   "errorReductionRel": 0,
+   "fixesPer100": 0.5,
+   "breaksPer100": 0.5,
+   "netPer100": 0,
+   "costPerAnswer": 0.0004410554272935054,
+   "costPerNetError": null,
+   "reviewPer100": 5.25,
+   "netPer100CI": [
+    -0.875,
+    0.6875
+   ],
+   "errorReductionPtsCI": [
+    -0.875,
+    0.6875
+   ],
+   "costPerNetErrorCI": [
+    0.06602377068348045,
+    null
+   ]
+  },
+  "Escalate mistral-small-2603@mistral -> qwen3-32b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.981875,
+   "errorReductionPts": 0.5,
+   "errorReductionRel": 0.21621621621621623,
+   "fixesPer100": 0.5,
+   "breaksPer100": 0,
+   "netPer100": 0.5,
+   "costPerAnswer": 0.000527266670854922,
+   "costPerNetError": 0.10545333417098442,
+   "reviewPer100": 6.6875,
+   "netPer100CI": [
+    0.1875,
+    0.875
+   ],
+   "errorReductionPtsCI": [
+    0.1875,
+    0.875
+   ],
+   "costPerNetErrorCI": [
+    0.06022707196150998,
+    0.2855845693955097
+   ]
+  },
+  "Escalate qwen3-32b@deepinfra -> deepseek-v4-pro@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.984375,
+   "errorReductionPts": 0.75,
+   "errorReductionRel": 0.32432432432432434,
+   "fixesPer100": 0.75,
+   "breaksPer100": 0,
+   "netPer100": 0.75,
+   "costPerAnswer": 0.0008397908268782382,
+   "costPerNetError": 0.11197211025043176,
+   "reviewPer100": 1.375,
+   "netPer100CI": [
+    0.375,
+    1.25
+   ],
+   "errorReductionPtsCI": [
+    0.375,
+    1.25
+   ],
+   "costPerNetErrorCI": [
+    0.06803990315025903,
+    0.2484724006010363
+   ]
+  },
+  "Escalate qwen3-32b@deepinfra -> gemma-4-31b@deepinfra": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.986875,
+   "errorReductionPts": 1,
+   "errorReductionRel": 0.43243243243243246,
+   "fixesPer100": 1,
+   "breaksPer100": 0,
+   "netPer100": 1,
+   "costPerAnswer": 0.0008125488893782384,
+   "costPerNetError": 0.08125488893782384,
+   "reviewPer100": 1,
+   "netPer100CI": [
+    0.5,
+    1.5625
+   ],
+   "errorReductionPtsCI": [
+    0.5,
+    1.5625
+   ],
+   "costPerNetErrorCI": [
+    0.05184011284974095,
+    0.15952859528497404
+   ]
+  },
+  "Escalate qwen3-32b@deepinfra -> gpt-oss-120b@groq": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.983125,
+   "errorReductionPts": 0.625,
+   "errorReductionRel": 0.2702702702702703,
+   "fixesPer100": 0.875,
+   "breaksPer100": 0.25,
+   "netPer100": 0.625,
+   "costPerAnswer": 0.0008715998081282383,
+   "costPerNetError": 0.13945596930051812,
+   "reviewPer100": 0.625,
+   "netPer100CI": [
+    -0.1875,
+    1.25
+   ],
+   "errorReductionPtsCI": [
+    -0.1875,
+    1.25
+   ],
+   "costPerNetErrorCI": [
+    0.06846375623943275,
+    null
+   ]
+  },
+  "Escalate qwen3-32b@deepinfra -> gpt-oss-20b@groq": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.985625,
+   "errorReductionPts": 0.875,
+   "errorReductionRel": 0.3783783783783784,
+   "fixesPer100": 0.875,
+   "breaksPer100": 0,
+   "netPer100": 0.875,
+   "costPerAnswer": 0.0008451763686499912,
+   "costPerNetError": 0.09659158498857043,
+   "reviewPer100": 2.1875,
+   "netPer100CI": [
+    0.4375,
+    1.4375
+   ],
+   "errorReductionPtsCI": [
+    0.4375,
+    1.4375
+   ],
+   "costPerNetErrorCI": [
+    0.0592593458660744,
+    0.19688727873296413
+   ]
+  },
+  "Escalate qwen3-32b@deepinfra -> mistral-small-2603@mistral": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.981875,
+   "errorReductionPts": 0.5,
+   "errorReductionRel": 0.21621621621621623,
+   "fixesPer100": 0.5,
+   "breaksPer100": 0,
+   "netPer100": 0.5,
+   "costPerAnswer": 0.0008116482643782384,
+   "costPerNetError": 0.16232965287564768,
+   "reviewPer100": 3.125,
+   "netPer100CI": [
+    0.1875,
+    0.875
+   ],
+   "errorReductionPtsCI": [
+    0.1875,
+    0.875
+   ],
+   "costPerNetErrorCI": [
+    0.09458975980470302,
+    0.4323870780310879
+   ]
+  },
+  "Adaptive engine (frozen) β=0": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.985625,
+   "errorReductionPts": 0.875,
+   "errorReductionRel": 0.3783783783783784,
+   "fixesPer100": 1.375,
+   "breaksPer100": 0.5,
+   "netPer100": 0.875,
+   "costPerAnswer": 0.0007393437159090907,
+   "costPerNetError": 0.08449642467532466,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    -0.125,
+    1.75
+   ],
+   "errorReductionPtsCI": [
+    -0.125,
+    1.75
+   ],
+   "costPerNetErrorCI": [
+    0.04142764010101007,
+    null
+   ]
+  },
+  "Adaptive engine (frozen) β=10": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.98625,
+   "errorReductionPts": 0.9375,
+   "errorReductionRel": 0.40540540540540543,
+   "fixesPer100": 1.4375,
+   "breaksPer100": 0.5,
+   "netPer100": 0.9375,
+   "costPerAnswer": 0.0004957199147727276,
+   "costPerNetError": 0.05287679090909094,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    -0.0625,
+    1.8125
+   ],
+   "errorReductionPtsCI": [
+    -0.0625,
+    1.8125
+   ],
+   "costPerNetErrorCI": [
+    0.02635816954545455,
+    null
+   ]
+  },
+  "Adaptive engine (frozen) β=30": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.98875,
+   "errorReductionPts": 1.1875,
+   "errorReductionRel": 0.5135135135135135,
+   "fixesPer100": 1.1875,
+   "breaksPer100": 0,
+   "netPer100": 1.1875,
+   "costPerAnswer": 0.0003716275216145838,
+   "costPerNetError": 0.03129494918859653,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    0.625,
+    1.75
+   ],
+   "errorReductionPtsCI": [
+    0.625,
+    1.75
+   ],
+   "costPerNetErrorCI": [
+    0.0211065158779762,
+    0.05768612348484845
+   ]
+  },
+  "Adaptive engine (frozen) β=100": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.9875,
+   "errorReductionPts": 1.0625,
+   "errorReductionRel": 0.4594594594594595,
+   "fixesPer100": 1.0625,
+   "breaksPer100": 0,
+   "netPer100": 1.0625,
+   "costPerAnswer": 0.00020843553072916668,
+   "costPerNetError": 0.019617461715686273,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    0.5625,
+    1.6875
+   ],
+   "errorReductionPtsCI": [
+    0.5625,
+    1.6875
+   ],
+   "costPerNetErrorCI": [
+    0.012454640381944451,
+    0.03755458638888895
+   ]
+  },
+  "Adaptive engine (frozen) β=300": {
+   "n": 1600,
+   "accuracyBefore": 0.976875,
+   "accuracyAfter": 0.979375,
+   "errorReductionPts": 0.25,
+   "errorReductionRel": 0.10810810810810811,
+   "fixesPer100": 0.25,
+   "breaksPer100": 0,
+   "netPer100": 0.25,
+   "costPerAnswer": 0.00003353549661458332,
+   "costPerNetError": 0.01341419864583333,
+   "reviewPer100": 0,
+   "netPer100CI": [
+    0,
+    0.5625
+   ],
+   "errorReductionPtsCI": [
+    0,
+    0.5625
+   ],
+   "costPerNetErrorCI": [
+    0.00585293101851852,
+    null
+   ]
+  }
+ },
+ "budgetMatched": {
+  "A": {
+   "budgetPerAnswer": 0.00033780057500000044,
+   "strategies": {
+    "A: Escalate gemma-4-31b@deepinfra -> gpt-oss-120b@groq": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.98875,
+     "errorReductionPts": 1.1875,
+     "errorReductionRel": 0.5135135135135135,
+     "fixesPer100": 1.4375,
+     "breaksPer100": 0.25,
+     "netPer100": 1.1875,
+     "costPerAnswer": 0.00033780057500000044,
+     "costPerNetError": 0.02844636421052635,
+     "reviewPer100": 1.25,
+     "netPer100CI": [
+      0.375,
+      1.9375
+     ],
+     "errorReductionPtsCI": [
+      0.375,
+      1.9375
+     ],
+     "costPerNetErrorCI": [
+      0.016594729032258067,
+      0.09415772666666661
+     ],
+     "netDiffVsRuleCI": null
+    },
+    "Self-check, tie-break (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.981875,
+     "errorReductionPts": 0.5,
+     "errorReductionRel": 0.21621621621621623,
+     "fixesPer100": 0.5,
+     "breaksPer100": 0,
+     "netPer100": 0.5,
+     "costPerAnswer": 0.0003353423916250002,
+     "costPerNetError": 0.06706847832500004,
+     "reviewPer100": 0.5625,
+     "netPer100CI": [
+      0.1875,
+      0.875
+     ],
+     "errorReductionPtsCI": [
+      0.1875,
+      0.875
+     ],
+     "costPerNetErrorCI": [
+      0.038650418967857154,
+      0.17225843941666685
+     ],
+     "netDiffVsRuleCI": [
+      -0.125,
+      1.4375
+     ]
+    },
+    "Full panel majority (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.979375,
+     "errorReductionPts": 0.25,
+     "errorReductionRel": 0.10810810810810811,
+     "fixesPer100": 0.25,
+     "breaksPer100": 0,
+     "netPer100": 0.25,
+     "costPerAnswer": 0.00033617174653211555,
+     "costPerNetError": 0.13446869861284622,
+     "reviewPer100": 4,
+     "netPer100CI": [
+      0.0625,
+      0.5
+     ],
+     "errorReductionPtsCI": [
+      0.0625,
+      0.5
+     ],
+     "costPerNetErrorCI": [
+      0.06602040927346799,
+      0.610577054300518
+     ],
+     "netDiffVsRuleCI": [
+      0.125,
+      1.6875
+     ]
+    },
+    "Fixed deepseek-v4-pro@deepinfra (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.9175,
+     "errorReductionPts": -5.9375,
+     "errorReductionRel": -2.5675675675675675,
+     "fixesPer100": 0.4375,
+     "breaksPer100": 6.375,
+     "netPer100": -5.9375,
+     "costPerAnswer": 0.0003367463125000001,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -8.1875,
+      -3.875
+     ],
+     "errorReductionPtsCI": [
+      -8.1875,
+      -3.875
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      4.875,
+      9.5
+     ]
+    },
+    "Fixed gemma-4-31b@deepinfra (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.943125,
+     "errorReductionPts": -3.375,
+     "errorReductionRel": -1.4594594594594594,
+     "fixesPer100": 1.5625,
+     "breaksPer100": 4.9375,
+     "netPer100": -3.375,
+     "costPerAnswer": 0.0002217999999999998,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -5.75,
+      -1.125
+     ],
+     "errorReductionPtsCI": [
+      -5.75,
+      -1.125
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      2.5625,
+      6.6875
+     ]
+    },
+    "Fixed gpt-oss-120b@groq (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.971875,
+     "errorReductionPts": -0.5,
+     "errorReductionRel": -0.21621621621621623,
+     "fixesPer100": 1,
+     "breaksPer100": 1.5,
+     "netPer100": -0.5,
+     "costPerAnswer": 0.0003377855937500002,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -1.6875,
+      0.5625
+     ],
+     "errorReductionPtsCI": [
+      -1.6875,
+      0.5625
+     ],
+     "costPerNetErrorCI": [
+      0.05999184624999999,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      0.6875,
+      2.875
+     ]
+    },
+    "Fixed gpt-oss-20b@groq (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.943125,
+     "errorReductionPts": -3.375,
+     "errorReductionRel": -1.4594594594594594,
+     "fixesPer100": 1.125,
+     "breaksPer100": 4.5,
+     "netPer100": -3.375,
+     "costPerAnswer": 0.0003376735522935058,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -5.3125,
+      -1.5
+     ],
+     "errorReductionPtsCI": [
+      -5.3125,
+      -1.5
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      2.5,
+      6.625
+     ]
+    },
+    "Fixed mistral-small-2603@mistral (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.755,
+     "errorReductionPts": -22.1875,
+     "errorReductionRel": -9.594594594594595,
+     "fixesPer100": 0.6875,
+     "breaksPer100": 22.875,
+     "netPer100": -22.1875,
+     "costPerAnswer": 0.0002499247500000001,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -26.3125,
+      -18.125
+     ],
+     "errorReductionPtsCI": [
+      -26.3125,
+      -18.125
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      19.25,
+      27.5
+     ]
+    },
+    "Fixed qwen3-32b@deepinfra (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.968125,
+     "errorReductionPts": -0.875,
+     "errorReductionRel": -0.3783783783783784,
+     "fixesPer100": 0.75,
+     "breaksPer100": 1.625,
+     "netPer100": -0.875,
+     "costPerAnswer": 0.00033761740268782375,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -2.1875,
+      0.1875
+     ],
+     "errorReductionPtsCI": [
+      -2.1875,
+      0.1875
+     ],
+     "costPerNetErrorCI": [
+      0.19378580680483595,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      0.75,
+      3.4375
+     ]
+    },
+    "Adaptive engine (frozen) β=100": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.9875,
+     "errorReductionPts": 1.0625,
+     "errorReductionRel": 0.4594594594594595,
+     "fixesPer100": 1.0625,
+     "breaksPer100": 0,
+     "netPer100": 1.0625,
+     "costPerAnswer": 0.00020843553072916668,
+     "costPerNetError": 0.019617461715686273,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      0.5625,
+      1.6875
+     ],
+     "errorReductionPtsCI": [
+      0.5625,
+      1.6875
+     ],
+     "costPerNetErrorCI": [
+      0.012454640381944451,
+      0.03755458638888895
+     ],
+     "netDiffVsRuleCI": [
+      -0.625,
+      0.75
+     ]
+    }
+   }
+  },
+  "B": {
+   "budgetPerAnswer": 0.000674847425,
+   "strategies": {
+    "B: Escalate gpt-oss-120b@groq -> gemma-4-31b@deepinfra": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.98875,
+     "errorReductionPts": 1.1875,
+     "errorReductionRel": 0.5135135135135135,
+     "fixesPer100": 1.4375,
+     "breaksPer100": 0.25,
+     "netPer100": 1.1875,
+     "costPerAnswer": 0.000674847425,
+     "costPerNetError": 0.05682925684210526,
+     "reviewPer100": 1.25,
+     "netPer100CI": [
+      0.375,
+      1.9375
+     ],
+     "errorReductionPtsCI": [
+      0.375,
+      1.9375
+     ],
+     "costPerNetErrorCI": [
+      0.03388532275862069,
+      0.18932400000000008
+     ],
+     "netDiffVsRuleCI": null
+    },
+    "Self-check, tie-break (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.983125,
+     "errorReductionPts": 0.625,
+     "errorReductionRel": 0.2702702702702703,
+     "fixesPer100": 0.625,
+     "breaksPer100": 0,
+     "netPer100": 0.625,
+     "costPerAnswer": 0.0006701975724374997,
+     "costPerNetError": 0.10723161158999997,
+     "reviewPer100": 0.625,
+     "netPer100CI": [
+      0.25,
+      1
+     ],
+     "errorReductionPtsCI": [
+      0.25,
+      1
+     ],
+     "costPerNetErrorCI": [
+      0.06604685225937496,
+      0.23796935235000014
+     ],
+     "netDiffVsRuleCI": [
+      -0.1875,
+      1.25
+     ]
+    },
+    "Full panel majority (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.980625,
+     "errorReductionPts": 0.375,
+     "errorReductionRel": 0.16216216216216217,
+     "fixesPer100": 0.375,
+     "breaksPer100": 0,
+     "netPer100": 0.375,
+     "costPerAnswer": 0.0006742983109413078,
+     "costPerNetError": 0.17981288291768208,
+     "reviewPer100": 8.0625,
+     "netPer100CI": [
+      0.125,
+      0.6875
+     ],
+     "errorReductionPtsCI": [
+      0.125,
+      0.6875
+     ],
+     "costPerNetErrorCI": [
+      0.09833815747292088,
+      0.5581939972763624
+     ],
+     "netDiffVsRuleCI": [
+      0,
+      1.5625
+     ]
+    },
+    "Fixed deepseek-v4-pro@deepinfra (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.9,
+     "errorReductionPts": -7.6875,
+     "errorReductionRel": -3.324324324324324,
+     "fixesPer100": 0.9375,
+     "breaksPer100": 8.625,
+     "netPer100": -7.6875,
+     "costPerAnswer": 0.0006735113125000004,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -10.4375,
+      -5.0625
+     ],
+     "errorReductionPtsCI": [
+      -10.4375,
+      -5.0625
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      6.125,
+      11.75
+     ]
+    },
+    "Fixed gemma-4-31b@deepinfra (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.943125,
+     "errorReductionPts": -3.375,
+     "errorReductionRel": -1.4594594594594594,
+     "fixesPer100": 1.5625,
+     "breaksPer100": 4.9375,
+     "netPer100": -3.375,
+     "costPerAnswer": 0.0002217999999999998,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -5.75,
+      -1.125
+     ],
+     "errorReductionPtsCI": [
+      -5.75,
+      -1.125
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      2.5625,
+      6.6875
+     ]
+    },
+    "Fixed gpt-oss-120b@groq (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.97,
+     "errorReductionPts": -0.6875,
+     "errorReductionRel": -0.2972972972972973,
+     "fixesPer100": 1.8125,
+     "breaksPer100": 2.5,
+     "netPer100": -0.6875,
+     "costPerAnswer": 0.0006643662999999998,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -2.375,
+      0.9375
+     ],
+     "errorReductionPtsCI": [
+      -2.375,
+      0.9375
+     ],
+     "costPerNetErrorCI": [
+      0.07007133866666664,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      0.5,
+      3.5
+     ]
+    },
+    "Fixed gpt-oss-20b@groq (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.93875,
+     "errorReductionPts": -3.8125,
+     "errorReductionRel": -1.6486486486486487,
+     "fixesPer100": 1.3125,
+     "breaksPer100": 5.125,
+     "netPer100": -3.8125,
+     "costPerAnswer": 0.0003920962585435058,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -5.9375,
+      -1.75
+     ],
+     "errorReductionPtsCI": [
+      -5.9375,
+      -1.75
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      2.8125,
+      7.3125
+     ]
+    },
+    "Fixed mistral-small-2603@mistral (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.755,
+     "errorReductionPts": -22.1875,
+     "errorReductionRel": -9.594594594594595,
+     "fixesPer100": 0.6875,
+     "breaksPer100": 22.875,
+     "netPer100": -22.1875,
+     "costPerAnswer": 0.0002499247500000001,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -26.3125,
+      -18.125
+     ],
+     "errorReductionPtsCI": [
+      -26.3125,
+      -18.125
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      19.25,
+      27.5
+     ]
+    },
+    "Fixed qwen3-32b@deepinfra (gated)": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.96,
+     "errorReductionPts": -1.6875,
+     "errorReductionRel": -0.7297297297297297,
+     "fixesPer100": 1.125,
+     "breaksPer100": 2.8125,
+     "netPer100": -1.6875,
+     "costPerAnswer": 0.0006747947393782386,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -3.5,
+      -0.0625
+     ],
+     "errorReductionPtsCI": [
+      -3.5,
+      -0.0625
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      1.125,
+      4.6875
+     ]
+    },
+    "Adaptive engine (frozen) β=0": {
+     "n": 1600,
+     "accuracyBefore": 0.976875,
+     "accuracyAfter": 0.985625,
+     "errorReductionPts": 0.875,
+     "errorReductionRel": 0.3783783783783784,
+     "fixesPer100": 1.375,
+     "breaksPer100": 0.5,
+     "netPer100": 0.875,
+     "costPerAnswer": 0.0007393437159090907,
+     "costPerNetError": 0.08449642467532466,
+     "reviewPer100": 0,
+     "netPer100CI": [
+      -0.125,
+      1.75
+     ],
+     "errorReductionPtsCI": [
+      -0.125,
+      1.75
+     ],
+     "costPerNetErrorCI": [
+      0.04142764010101007,
+      null
+     ],
+     "netDiffVsRuleCI": [
+      0,
+      1
+     ]
+    }
+   }
+  }
+ },
+ "split": {
+  "Self-check, tie-break by cheapest checker": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9975369458128078,
+    "errorReductionPts": 1.2315270935960592,
+    "errorReductionRel": 0.8333333333333334,
+    "fixesPer100": 1.2315270935960592,
+    "breaksPer100": 0,
+    "netPer100": 1.2315270935960592,
+    "costPerAnswer": 0.005255978199692118,
+    "costPerNetError": 0.42678542981499995,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9809644670050761,
+    "errorReductionPts": 1.2690355329949239,
+    "errorReductionRel": 0.4,
+    "fixesPer100": 1.2690355329949239,
+    "breaksPer100": 0,
+    "netPer100": 1.2690355329949239,
+    "costPerAnswer": 0.005257604723159902,
+    "costPerNetError": 0.4142992521850003,
+    "reviewPer100": 1.5228426395939085
+   }
+  },
+  "Full panel (6), majority answer": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9987684729064039,
+    "errorReductionPts": 1.354679802955665,
+    "errorReductionRel": 0.9166666666666666,
+    "fixesPer100": 1.354679802955665,
+    "breaksPer100": 0,
+    "netPer100": 1.354679802955665,
+    "costPerAnswer": 0.0031902919489920274,
+    "costPerNetError": 0.23550155114377513,
+    "reviewPer100": 28.940886699507388
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9873096446700508,
+    "errorReductionPts": 1.9035532994923858,
+    "errorReductionRel": 0.6,
+    "fixesPer100": 1.9035532994923858,
+    "breaksPer100": 0,
+    "netPer100": 1.9035532994923858,
+    "costPerAnswer": 0.003271084078798561,
+    "costPerNetError": 0.1718409502728844,
+    "reviewPer100": 29.949238578680202
+   }
+  },
+  "Escalate gemma-4-31b@deepinfra -> gpt-oss-120b@groq": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9913793103448276,
+    "errorReductionPts": 0.6157635467980296,
+    "errorReductionRel": 0.4166666666666667,
+    "fixesPer100": 1.1083743842364533,
+    "breaksPer100": 0.49261083743842365,
+    "netPer100": 0.6157635467980296,
+    "costPerAnswer": 0.00033191342364532,
+    "costPerNetError": 0.05390273999999996,
+    "reviewPer100": 0.8620689655172413
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9860406091370558,
+    "errorReductionPts": 1.7766497461928934,
+    "errorReductionRel": 0.56,
+    "fixesPer100": 1.7766497461928934,
+    "breaksPer100": 0,
+    "netPer100": 1.7766497461928934,
+    "costPerAnswer": 0.00034386703045685273,
+    "costPerNetError": 0.019354801428571426,
+    "reviewPer100": 1.649746192893401
+   }
+  },
+  "Escalate gpt-oss-120b@groq -> gemma-4-31b@deepinfra": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9913793103448276,
+    "errorReductionPts": 0.6157635467980296,
+    "errorReductionRel": 0.4166666666666667,
+    "fixesPer100": 1.1083743842364533,
+    "breaksPer100": 0.49261083743842365,
+    "netPer100": 0.6157635467980296,
+    "costPerAnswer": 0.000664144630541872,
+    "costPerNetError": 0.107857088,
+    "reviewPer100": 0.8620689655172413
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9860406091370558,
+    "errorReductionPts": 1.7766497461928934,
+    "errorReductionRel": 0.56,
+    "fixesPer100": 1.7766497461928934,
+    "breaksPer100": 0,
+    "netPer100": 1.7766497461928934,
+    "costPerAnswer": 0.0006858761928934006,
+    "costPerNetError": 0.038605031428571406,
+    "reviewPer100": 1.649746192893401
+   }
+  },
+  "Adaptive engine (frozen) β=0": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9864532019704434,
+    "errorReductionPts": 0.12315270935960591,
+    "errorReductionRel": 0.08333333333333333,
+    "fixesPer100": 1.1083743842364533,
+    "breaksPer100": 0.9852216748768473,
+    "netPer100": 0.12315270935960591,
+    "costPerAnswer": 0.0007362839296909993,
+    "costPerNetError": 0.5978625509090915,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9847715736040609,
+    "errorReductionPts": 1.649746192893401,
+    "errorReductionRel": 0.52,
+    "fixesPer100": 1.649746192893401,
+    "breaksPer100": 0,
+    "netPer100": 1.649746192893401,
+    "costPerAnswer": 0.0007424966935856022,
+    "costPerNetError": 0.04500672265734266,
+    "reviewPer100": 0
+   }
+  },
+  "Adaptive engine (frozen) β=10": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9876847290640394,
+    "errorReductionPts": 0.24630541871921183,
+    "errorReductionRel": 0.16666666666666666,
+    "fixesPer100": 1.2315270935960592,
+    "breaksPer100": 0.9852216748768473,
+    "netPer100": 0.24630541871921183,
+    "costPerAnswer": 0.000475231798029557,
+    "costPerNetError": 0.19294411000000014,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9847715736040609,
+    "errorReductionPts": 1.649746192893401,
+    "errorReductionRel": 0.52,
+    "fixesPer100": 1.649746192893401,
+    "breaksPer100": 0,
+    "netPer100": 1.649746192893401,
+    "costPerAnswer": 0.0005168320350715273,
+    "costPerNetError": 0.031327972587412586,
+    "reviewPer100": 0
+   }
+  },
+  "Adaptive engine (frozen) β=30": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9950738916256158,
+    "errorReductionPts": 0.9852216748768473,
+    "errorReductionRel": 0.6666666666666666,
+    "fixesPer100": 0.9852216748768473,
+    "breaksPer100": 0,
+    "netPer100": 0.9852216748768473,
+    "costPerAnswer": 0.0003530331706691297,
+    "costPerNetError": 0.03583286682291666,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9822335025380711,
+    "errorReductionPts": 1.3959390862944163,
+    "errorReductionRel": 0.44,
+    "fixesPer100": 1.3959390862944163,
+    "breaksPer100": 0,
+    "netPer100": 1.3959390862944163,
+    "costPerAnswer": 0.00039078819796954287,
+    "costPerNetError": 0.027994645454545438,
+    "reviewPer100": 0
+   }
+  },
+  "Adaptive engine (frozen) β=100": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9950738916256158,
+    "errorReductionPts": 0.9852216748768473,
+    "errorReductionRel": 0.6666666666666666,
+    "fixesPer100": 0.9852216748768473,
+    "breaksPer100": 0,
+    "netPer100": 0.9852216748768473,
+    "costPerAnswer": 0.00020124212951559928,
+    "costPerNetError": 0.020426076145833326,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9796954314720813,
+    "errorReductionPts": 1.1421319796954315,
+    "errorReductionRel": 0.36,
+    "fixesPer100": 1.1421319796954315,
+    "breaksPer100": 0,
+    "netPer100": 1.1421319796954315,
+    "costPerAnswer": 0.00021584802030456867,
+    "costPerNetError": 0.018898693333333345,
+    "reviewPer100": 0
+   }
+  },
+  "Adaptive engine (frozen) β=300": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9901477832512315,
+    "errorReductionPts": 0.49261083743842365,
+    "errorReductionRel": 0.3333333333333333,
+    "fixesPer100": 0.49261083743842365,
+    "breaksPer100": 0,
+    "netPer100": 0.49261083743842365,
+    "costPerAnswer": 0.000035781877565681434,
+    "costPerNetError": 0.007263721145833331,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9682741116751269,
+    "errorReductionPts": 0,
+    "errorReductionRel": 0,
+    "fixesPer100": 0,
+    "breaksPer100": 0,
+    "netPer100": 0,
+    "costPerAnswer": 0.00003122069796954313,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   }
+  },
+  "Fixed deepseek-v4-pro@deepinfra, replace on disagreement": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.896551724137931,
+    "errorReductionPts": -8.866995073891626,
+    "errorReductionRel": -6,
+    "fixesPer100": 1.1083743842364533,
+    "breaksPer100": 9.975369458128078,
+    "netPer100": -8.866995073891626,
+    "costPerAnswer": 0.0009214566502463059,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.8934010152284264,
+    "errorReductionPts": -7.4873096446700504,
+    "errorReductionRel": -2.36,
+    "fixesPer100": 1.1421319796954315,
+    "breaksPer100": 8.629441624365482,
+    "netPer100": -7.4873096446700504,
+    "costPerAnswer": 0.0008782984771573607,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   }
+  },
+  "Fixed gemma-4-31b@deepinfra, replace on disagreement": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.937192118226601,
+    "errorReductionPts": -4.802955665024631,
+    "errorReductionRel": -3.25,
+    "fixesPer100": 1.354679802955665,
+    "breaksPer100": 6.157635467980295,
+    "netPer100": -4.802955665024631,
+    "costPerAnswer": 0.00022108768472906413,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.949238578680203,
+    "errorReductionPts": -1.9035532994923858,
+    "errorReductionRel": -0.6,
+    "fixesPer100": 1.7766497461928934,
+    "breaksPer100": 3.6802030456852792,
+    "netPer100": -1.9035532994923858,
+    "costPerAnswer": 0.00022253401015228416,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   }
+  },
+  "Fixed gpt-oss-120b@groq, replace on disagreement": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9655172413793104,
+    "errorReductionPts": -1.9704433497536946,
+    "errorReductionRel": -1.3333333333333333,
+    "fixesPer100": 1.2315270935960592,
+    "breaksPer100": 3.2019704433497536,
+    "netPer100": -1.9704433497536946,
+    "costPerAnswer": 0.0006535330541871921,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9746192893401016,
+    "errorReductionPts": 0.6345177664974619,
+    "errorReductionRel": 0.2,
+    "fixesPer100": 2.4111675126903553,
+    "breaksPer100": 1.7766497461928934,
+    "netPer100": 0.6345177664974619,
+    "costPerAnswer": 0.0006755294923857862,
+    "costPerNetError": 0.10646344799999992,
+    "reviewPer100": 0
+   }
+  },
+  "Fixed gpt-oss-20b@groq, replace on disagreement": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9532019704433498,
+    "errorReductionPts": -3.2019704433497536,
+    "errorReductionRel": -2.1666666666666665,
+    "fixesPer100": 1.1083743842364533,
+    "breaksPer100": 4.310344827586207,
+    "netPer100": -3.2019704433497536,
+    "costPerAnswer": 0.0003664886375241488,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9238578680203046,
+    "errorReductionPts": -4.441624365482234,
+    "errorReductionRel": -1.4,
+    "fixesPer100": 1.5228426395939085,
+    "breaksPer100": 5.964467005076142,
+    "netPer100": -4.441624365482234,
+    "costPerAnswer": 0.0004184838071065989,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   }
+  },
+  "Fixed mistral-small-2603@mistral, replace on disagreement": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.7536945812807881,
+    "errorReductionPts": -23.15270935960591,
+    "errorReductionRel": -15.666666666666666,
+    "fixesPer100": 0.49261083743842365,
+    "breaksPer100": 23.645320197044335,
+    "netPer100": -23.15270935960591,
+    "costPerAnswer": 0.00024023866995073897,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.7563451776649746,
+    "errorReductionPts": -21.19289340101523,
+    "errorReductionRel": -6.68,
+    "fixesPer100": 0.8883248730964467,
+    "breaksPer100": 22.081218274111674,
+    "netPer100": -21.19289340101523,
+    "costPerAnswer": 0.0002599058375634519,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   }
+  },
+  "Fixed qwen3-32b@deepinfra, replace on disagreement": {
+   "dev": {
+    "n": 812,
+    "accuracyBefore": 0.9852216748768473,
+    "accuracyAfter": 0.9679802955665024,
+    "errorReductionPts": -1.7241379310344827,
+    "errorReductionRel": -1.1666666666666667,
+    "fixesPer100": 0.9852216748768473,
+    "breaksPer100": 2.70935960591133,
+    "netPer100": -1.7241379310344827,
+    "costPerAnswer": 0.0007874872523545781,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   },
+   "holdout": {
+    "n": 788,
+    "accuracyBefore": 0.9682741116751269,
+    "accuracyAfter": 0.9454314720812182,
+    "errorReductionPts": -2.284263959390863,
+    "errorReductionRel": -0.72,
+    "fixesPer100": 1.5228426395939085,
+    "breaksPer100": 3.8071065989847717,
+    "netPer100": -2.284263959390863,
+    "costPerAnswer": 0.0008163324544330765,
+    "costPerNetError": null,
+    "reviewPer100": 0
+   }
+  }
+ },
+ "rules": {
+  "A": "Escalate gemma-4-31b@deepinfra -> gpt-oss-120b@groq",
+  "B": "Escalate gpt-oss-120b@groq -> gemma-4-31b@deepinfra",
+  "accuracy": {
+   "deepseek-v4-pro@deepinfra": 0.8925,
+   "gemma-4-31b@deepinfra": 0.94,
+   "gpt-oss-120b@groq": 0.9575,
+   "gpt-oss-20b@groq": 0.93,
+   "mistral-small-2603@mistral": 0.7375,
+   "qwen3-32b@deepinfra": 0.8875
+  },
+  "meanCost": {
+   "deepseek-v4-pro@deepinfra": 0.0009049852500000007,
+   "gemma-4-31b@deepinfra": 0.00022327449999999982,
+   "gpt-oss-120b@groq": 0.0006592924624999998,
+   "gpt-oss-20b@groq": 0.0003968167087011352,
+   "mistral-small-2603@mistral": 0.00024840524999999986,
+   "qwen3-32b@deepinfra": 0.0007950587046632124
+  }
+ }
+}

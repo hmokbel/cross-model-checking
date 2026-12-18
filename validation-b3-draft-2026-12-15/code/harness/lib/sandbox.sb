@@ -1,0 +1,18 @@
+;; Sandbox profile for the program checker's programs (macOS sandbox-exec). Later rules take precedence.
+;; @TMP@ is the program's own fresh temp folder, @HOME@ the user's home folder, @PY@ the Python binary (real path),
+;; @LAUNCHER@ lib/sandbox_run.py. All are filled in by lib/sandbox.mjs, which records this file's sha256.
+(version 1)
+(allow default)
+;; No network of any kind, including name lookups through the system resolver (which could leak data in DNS queries).
+(deny network*)
+(deny mach-lookup (global-name "com.apple.mDNSResponder") (global-name "com.apple.dnssd.service") (global-name "com.apple.mDNSResponderHelper"))
+;; No writes anywhere except the program's own temp folder and the null/tty devices.
+(deny file-write*)
+(allow file-write* (subpath "@TMP@") (literal "/dev/null") (literal "/dev/zero") (literal "/dev/dtracehelper"))
+;; Nothing under the home folder can be read (keys, .env files, ~/.ssh, this project), except the launcher itself.
+(deny file-read* (subpath "@HOME@"))
+(allow file-read* (literal "@LAUNCHER@"))
+;; No new processes: no fork, and no exec of anything but the Python binary that runs the launcher.
+(deny process-fork)
+(deny process-exec)
+(allow process-exec (literal "@PY@"))

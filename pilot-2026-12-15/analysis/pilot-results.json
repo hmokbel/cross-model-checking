@@ -1,0 +1,4055 @@
+{
+ "made_at": "2026-12-15T03:45:14.499Z",
+ "plan_sha256": "34d4a7aefe0107108210f39bf56ac2e57a9b993aaa0a732ae33da5f3f845b160",
+ "analysis_sha256": "309c69e298b011a0248bc7a3472a2e923e31926acd5017b1fe2e5da4a512fc31",
+ "partial": false,
+ "questions": {
+  "planned": 200,
+  "completed": 200,
+  "cap_reached": false
+ },
+ "paidAnswers": {
+  "HA": 200,
+  "HB": 200,
+  "SA": 200,
+  "SB": 200
+ },
+ "unreadablePaid": {
+  "HA": 35,
+  "HB": 35,
+  "SA": 15,
+  "SB": 12
+ },
+ "items": 703,
+ "mistakes": 146,
+ "paidAccuracy": {
+  "HA": {
+   "readable": 165,
+   "wrong": 46,
+   "accuracyReadable": 0.7212121212121212,
+   "accuracyUnreadableAsWrong": 0.595
+  },
+  "HB": {
+   "readable": 165,
+   "wrong": 44,
+   "accuracyReadable": 0.7333333333333334,
+   "accuracyUnreadableAsWrong": 0.605
+  },
+  "SA": {
+   "readable": 185,
+   "wrong": 25,
+   "accuracyReadable": 0.8648648648648649,
+   "accuracyUnreadableAsWrong": 0.8
+  },
+  "SB": {
+   "readable": 188,
+   "wrong": 31,
+   "accuracyReadable": 0.8351063829787234,
+   "accuracyUnreadableAsWrong": 0.785
+  }
+ },
+ "calibration": {
+  "HA": {
+   "<70": {
+    "n": 46,
+    "accuracy": 0.45652173913043476,
+    "meanConfidence": 45.45652173913044
+   },
+   "70-84": {
+    "n": 43,
+    "accuracy": 0.6976744186046512,
+    "meanConfidence": 75.86046511627907
+   },
+   "85-94": {
+    "n": 70,
+    "accuracy": 0.9,
+    "meanConfidence": 87.68571428571428
+   },
+   "95+": {
+    "n": 6,
+    "accuracy": 0.8333333333333334,
+    "meanConfidence": 97
+   },
+   "na": {
+    "n": 0,
+    "accuracy": null,
+    "meanConfidence": null
+   }
+  },
+  "HB": {
+   "<70": {
+    "n": 35,
+    "accuracy": 0.4857142857142857,
+    "meanConfidence": 46.6
+   },
+   "70-84": {
+    "n": 55,
+    "accuracy": 0.6727272727272727,
+    "meanConfidence": 76.58181818181818
+   },
+   "85-94": {
+    "n": 65,
+    "accuracy": 0.8923076923076924,
+    "meanConfidence": 88.13846153846154
+   },
+   "95+": {
+    "n": 10,
+    "accuracy": 0.9,
+    "meanConfidence": 96.5
+   },
+   "na": {
+    "n": 0,
+    "accuracy": null,
+    "meanConfidence": null
+   }
+  },
+  "SA": {
+   "<70": {
+    "n": 26,
+    "accuracy": 0.5,
+    "meanConfidence": 46.5
+   },
+   "70-84": {
+    "n": 53,
+    "accuracy": 0.8679245283018868,
+    "meanConfidence": 79.20754716981132
+   },
+   "85-94": {
+    "n": 68,
+    "accuracy": 0.9264705882352942,
+    "meanConfidence": 89.26470588235294
+   },
+   "95+": {
+    "n": 38,
+    "accuracy": 1,
+    "meanConfidence": 96.94736842105263
+   },
+   "na": {
+    "n": 0,
+    "accuracy": null,
+    "meanConfidence": null
+   }
+  },
+  "SB": {
+   "<70": {
+    "n": 29,
+    "accuracy": 0.5517241379310345,
+    "meanConfidence": 49.172413793103445
+   },
+   "70-84": {
+    "n": 52,
+    "accuracy": 0.7307692307692307,
+    "meanConfidence": 79.57692307692308
+   },
+   "85-94": {
+    "n": 68,
+    "accuracy": 0.9411764705882353,
+    "meanConfidence": 89.70588235294117
+   },
+   "95+": {
+    "n": 39,
+    "accuracy": 1,
+    "meanConfidence": 96.82051282051282
+   },
+   "na": {
+    "n": 0,
+    "accuracy": null,
+    "meanConfidence": null
+   }
+  }
+ },
+ "checkers": {
+  "deepseek-v4-pro@deepinfra": {
+   "pass1": {
+    "questions": 200,
+    "answered": 184,
+    "coverage": 0.92,
+    "accuracyWhenAnswered": 0.391304347826087
+   },
+   "pass2": {
+    "questions": 200,
+    "answered": 187,
+    "coverage": 0.935,
+    "accuracyWhenAnswered": 0.41711229946524064
+   }
+  },
+  "gemma-4-31b@deepinfra": {
+   "pass1": {
+    "questions": 200,
+    "answered": 187,
+    "coverage": 0.935,
+    "accuracyWhenAnswered": 0.6631016042780749
+   },
+   "pass2": {
+    "questions": 200,
+    "answered": 186,
+    "coverage": 0.93,
+    "accuracyWhenAnswered": 0.6451612903225806
+   }
+  },
+  "gpt-oss-120b@groq": {
+   "pass1": {
+    "questions": 200,
+    "answered": 164,
+    "coverage": 0.82,
+    "accuracyWhenAnswered": 0.6219512195121951
+   },
+   "pass2": {
+    "questions": 200,
+    "answered": 174,
+    "coverage": 0.87,
+    "accuracyWhenAnswered": 0.5804597701149425
+   }
+  },
+  "gpt-oss-20b@groq": {
+   "pass1": {
+    "questions": 200,
+    "answered": 130,
+    "coverage": 0.65,
+    "accuracyWhenAnswered": 0.6384615384615384
+   },
+   "pass2": {
+    "questions": 200,
+    "answered": 132,
+    "coverage": 0.66,
+    "accuracyWhenAnswered": 0.5757575757575758
+   }
+  },
+  "mistral-small-2603@mistral": {
+   "pass1": {
+    "questions": 200,
+    "answered": 185,
+    "coverage": 0.925,
+    "accuracyWhenAnswered": 0.3081081081081081
+   },
+   "pass2": {
+    "questions": 200,
+    "answered": 186,
+    "coverage": 0.93,
+    "accuracyWhenAnswered": 0.2956989247311828
+   }
+  },
+  "qwen3-32b@deepinfra": {
+   "pass1": {
+    "questions": 200,
+    "answered": 93,
+    "coverage": 0.465,
+    "accuracyWhenAnswered": 0.5053763440860215
+   },
+   "pass2": {
+    "questions": 200,
+    "answered": 88,
+    "coverage": 0.44,
+    "accuracyWhenAnswered": 0.4659090909090909
+   }
+  },
+  "gpt-oss-120b-program@groq": {
+   "pass1": {
+    "questions": 200,
+    "answered": 148,
+    "coverage": 0.74,
+    "accuracyWhenAnswered": 0.6554054054054054
+   },
+   "pass2": {
+    "questions": 200,
+    "answered": 154,
+    "coverage": 0.77,
+    "accuracyWhenAnswered": 0.6753246753246753
+   }
+  }
+ },
+ "strategies": {
+  "B0 No check": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7923186344238976,
+   "errorReductionPts": 0,
+   "errorReductionRel": 0,
+   "fixesPer100": 0,
+   "breaksPer100": 0,
+   "netPer100": 0,
+   "costPerAnswer": 0,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "secsPerAnswer": 0,
+   "recall": 0,
+   "falseAlarm": 0,
+   "netPer100CI": [
+    0,
+    0
+   ],
+   "breaksPer100CI": [
+    0,
+    0
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ],
+   "errorReductionPtsCI": [
+    0,
+    0
+   ]
+  },
+  "C-E Frozen engine β=0": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7923186344238976,
+   "errorReductionPts": 0,
+   "errorReductionRel": 0,
+   "fixesPer100": 3.1294452347083928,
+   "breaksPer100": 3.1294452347083928,
+   "netPer100": 0,
+   "costPerAnswer": 0.0032690190753911783,
+   "costPerNetError": null,
+   "reviewPer100": 30.867709815078236,
+   "secsPerAnswer": 85.11621621621623,
+   "recall": 0.726027397260274,
+   "falseAlarm": 0.2980251346499102,
+   "netPer100CI": [
+    -3.2167832167832167,
+    2.805049088359046
+   ],
+   "breaksPer100CI": [
+    1.1412268188302426,
+    5.6417489421720735
+   ],
+   "costPerNetErrorCI": [
+    0.11399377449999996,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.2167832167832167,
+    2.805049088359046
+   ]
+  },
+  "C-E Frozen engine β=30 (equal budget)": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7965860597439545,
+   "errorReductionPts": 0.4267425320056899,
+   "errorReductionRel": 0.02054794520547945,
+   "fixesPer100": 1.5647226173541964,
+   "breaksPer100": 1.1379800853485065,
+   "netPer100": 0.4267425320056899,
+   "costPerAnswer": 0.000534197041251778,
+   "costPerNetError": 0.1251801733333333,
+   "reviewPer100": 13.229018492176387,
+   "secsPerAnswer": 17.811095305832158,
+   "recall": 0.4863013698630137,
+   "falseAlarm": 0.07540394973070018,
+   "netPer100CI": [
+    -1.2784090909090908,
+    2.1802325581395348
+   ],
+   "breaksPer100CI": [
+    0.2785515320334262,
+    2.3391812865497075
+   ],
+   "costPerNetErrorCI": [
+    0.024845258749999995,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -1.2784090909090908,
+    2.1802325581395348
+   ]
+  },
+  "(exploratory) Frozen engine β=10": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.79800853485064,
+   "errorReductionPts": 0.5689900426742532,
+   "errorReductionRel": 0.0273972602739726,
+   "fixesPer100": 2.7027027027027026,
+   "breaksPer100": 2.1337126600284493,
+   "netPer100": 0.5689900426742532,
+   "costPerAnswer": 0.0016750950497866296,
+   "costPerNetError": 0.29439795500000016,
+   "reviewPer100": 20.910384068278805,
+   "secsPerAnswer": 17.39516358463727,
+   "recall": 0.541095890410959,
+   "falseAlarm": 0.18850987432675045,
+   "netPer100CI": [
+    -1.6901408450704225,
+    2.8612303290414878
+   ],
+   "breaksPer100CI": [
+    0.851063829787234,
+    3.6984352773826457
+   ],
+   "costPerNetErrorCI": [
+    0.05867520888888891,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -1.6901408450704225,
+    2.8612303290414878
+   ]
+  },
+  "(exploratory) Frozen engine β=100": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7908961593172119,
+   "errorReductionPts": -0.1422475106685633,
+   "errorReductionRel": -0.00684931506849315,
+   "fixesPer100": 0.2844950213371266,
+   "breaksPer100": 0.4267425320056899,
+   "netPer100": -0.1422475106685633,
+   "costPerAnswer": 0.00013320378378378376,
+   "costPerNetError": null,
+   "reviewPer100": 7.112375533428165,
+   "secsPerAnswer": 3.829302987197724,
+   "recall": 0.2671232876712329,
+   "falseAlarm": 0.02872531418312388,
+   "netPer100CI": [
+    -0.9510869565217391,
+    0.5673758865248227
+   ],
+   "breaksPer100CI": [
+    0,
+    1.1412268188302426
+   ],
+   "costPerNetErrorCI": [
+    0.023394214999999993,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -0.9510869565217391,
+    0.5673758865248227
+   ]
+  },
+  "(exploratory) Frozen engine β=300": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7937411095305832,
+   "errorReductionPts": 0.1422475106685633,
+   "errorReductionRel": 0.00684931506849315,
+   "fixesPer100": 0.8534850640113798,
+   "breaksPer100": 0.7112375533428165,
+   "netPer100": 0.1422475106685633,
+   "costPerAnswer": 0.00015336512091038406,
+   "costPerNetError": 0.10781568,
+   "reviewPer100": 6.116642958748222,
+   "secsPerAnswer": 4.33556187766714,
+   "recall": 0.2671232876712329,
+   "falseAlarm": 0.03052064631956912,
+   "netPer100CI": [
+    -1.1267605633802817,
+    1.402524544179523
+   ],
+   "breaksPer100CI": [
+    0,
+    1.6783216783216783
+   ],
+   "costPerNetErrorCI": [
+    0.010637615999999999,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -1.1267605633802817,
+    1.402524544179523
+   ]
+  },
+  "C-S Escalation gemma -> gpt-oss-120b": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.786628733997155,
+   "errorReductionPts": -0.5689900426742532,
+   "errorReductionRel": -0.0273972602739726,
+   "fixesPer100": 3.9829302987197726,
+   "breaksPer100": 4.551920341394026,
+   "netPer100": -0.5689900426742532,
+   "costPerAnswer": 0.0018499041109530585,
+   "costPerNetError": null,
+   "reviewPer100": 19.630156472261735,
+   "secsPerAnswer": 43.5408250355619,
+   "recall": 0.7808219178082192,
+   "falseAlarm": 0.2244165170556553,
+   "netPer100CI": [
+    -4.360056258790436,
+    2.937062937062937
+   ],
+   "breaksPer100CI": [
+    1.8813314037626627,
+    7.5524475524475525
+   ],
+   "costPerNetErrorCI": [
+    0.06182427947368423,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -4.360056258790436,
+    2.937062937062937
+   ]
+  },
+  "(exploratory) Escalation deepseek-v4-pro@deepinfra -> gemma-4-31b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.786628733997155,
+   "errorReductionPts": -0.5689900426742532,
+   "errorReductionRel": -0.0273972602739726,
+   "fixesPer100": 2.844950213371266,
+   "breaksPer100": 3.413940256045519,
+   "netPer100": -0.5689900426742532,
+   "costPerAnswer": 0.0035286816500711238,
+   "costPerNetError": null,
+   "reviewPer100": 19.7724039829303,
+   "secsPerAnswer": 35.35348506401139,
+   "recall": 0.636986301369863,
+   "falseAlarm": 0.5224416517055656,
+   "netPer100CI": [
+    -3.932584269662921,
+    2.710413694721826
+   ],
+   "breaksPer100CI": [
+    1.1095700416088765,
+    6.278026905829597
+   ],
+   "costPerNetErrorCI": [
+    0.1310036857142857,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.932584269662921,
+    2.710413694721826
+   ]
+  },
+  "(exploratory) Escalation deepseek-v4-pro@deepinfra -> gpt-oss-120b@groq": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7894736842105263,
+   "errorReductionPts": -0.2844950213371266,
+   "errorReductionRel": -0.0136986301369863,
+   "fixesPer100": 3.1294452347083928,
+   "breaksPer100": 3.413940256045519,
+   "netPer100": -0.2844950213371266,
+   "costPerAnswer": 0.004675281607396868,
+   "costPerNetError": null,
+   "reviewPer100": 25.462304409672832,
+   "secsPerAnswer": 17.124893314367004,
+   "recall": 0.636986301369863,
+   "falseAlarm": 0.5224416517055656,
+   "netPer100CI": [
+    -3.6984352773826457,
+    3.012912482065997
+   ],
+   "breaksPer100CI": [
+    1.1283497884344147,
+    6.051873198847262
+   ],
+   "costPerNetErrorCI": [
+    0.1564909384999999,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.6984352773826457,
+    3.012912482065997
+   ]
+  },
+  "(exploratory) Escalation deepseek-v4-pro@deepinfra -> gpt-oss-20b@groq": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7852062588904694,
+   "errorReductionPts": -0.7112375533428165,
+   "errorReductionRel": -0.03424657534246575,
+   "fixesPer100": 2.987197724039829,
+   "breaksPer100": 3.6984352773826457,
+   "netPer100": -0.7112375533428165,
+   "costPerAnswer": 0.0036353160881934586,
+   "costPerNetError": null,
+   "reviewPer100": 30.867709815078236,
+   "secsPerAnswer": 14.00611664295875,
+   "recall": 0.636986301369863,
+   "falseAlarm": 0.5224416517055656,
+   "netPer100CI": [
+    -4.2492917847025495,
+    2.6049204052098407
+   ],
+   "breaksPer100CI": [
+    1.4144271570014144,
+    6.552706552706553
+   ],
+   "costPerNetErrorCI": [
+    0.1383412994736842,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -4.2492917847025495,
+    2.6049204052098407
+   ]
+  },
+  "(exploratory) Escalation deepseek-v4-pro@deepinfra -> mistral-small-2603@mistral": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7268847795163584,
+   "errorReductionPts": -6.543385490753912,
+   "errorReductionRel": -0.3150684931506849,
+   "fixesPer100": 1.1379800853485065,
+   "breaksPer100": 7.681365576102418,
+   "netPer100": -6.543385490753912,
+   "costPerAnswer": 0.003787234523470838,
+   "costPerNetError": null,
+   "reviewPer100": 34.99288762446657,
+   "secsPerAnswer": 20.551920341394027,
+   "recall": 0.636986301369863,
+   "falseAlarm": 0.5224416517055656,
+   "netPer100CI": [
+    -10.821917808219178,
+    -2.706766917293233
+   ],
+   "breaksPer100CI": [
+    4.063860667634253,
+    11.715481171548117
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -10.821917808219178,
+    -2.706766917293233
+   ]
+  },
+  "(exploratory) Escalation deepseek-v4-pro@deepinfra -> qwen3-32b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7894736842105263,
+   "errorReductionPts": -0.2844950213371266,
+   "errorReductionRel": -0.0136986301369863,
+   "fixesPer100": 2.1337126600284493,
+   "breaksPer100": 2.418207681365576,
+   "netPer100": -0.2844950213371266,
+   "costPerAnswer": 0.0033375918065433833,
+   "costPerNetError": null,
+   "reviewPer100": 40.6827880512091,
+   "secsPerAnswer": 50.223328591749606,
+   "recall": 0.636986301369863,
+   "falseAlarm": 0.5224416517055656,
+   "netPer100CI": [
+    -2.9282576866764276,
+    2.275960170697013
+   ],
+   "breaksPer100CI": [
+    0.5722460658082976,
+    4.714285714285714
+   ],
+   "costPerNetErrorCI": [
+    0.1453524374999999,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -2.9282576866764276,
+    2.275960170697013
+   ]
+  },
+  "(exploratory) Escalation gemma-4-31b@deepinfra -> deepseek-v4-pro@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.786628733997155,
+   "errorReductionPts": -0.5689900426742532,
+   "errorReductionRel": -0.0273972602739726,
+   "fixesPer100": 2.844950213371266,
+   "breaksPer100": 3.413940256045519,
+   "netPer100": -0.5689900426742532,
+   "costPerAnswer": 0.0018457743954480791,
+   "costPerNetError": null,
+   "reviewPer100": 20.056899004267425,
+   "secsPerAnswer": 44.864438122332864,
+   "recall": 0.7808219178082192,
+   "falseAlarm": 0.2244165170556553,
+   "netPer100CI": [
+    -3.932584269662921,
+    2.710413694721826
+   ],
+   "breaksPer100CI": [
+    1.1095700416088765,
+    6.278026905829597
+   ],
+   "costPerNetErrorCI": [
+    0.06873505789473681,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.932584269662921,
+    2.710413694721826
+   ]
+  },
+  "(exploratory) Escalation gemma-4-31b@deepinfra -> gpt-oss-20b@groq": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7837837837837838,
+   "errorReductionPts": -0.8534850640113798,
+   "errorReductionRel": -0.0410958904109589,
+   "fixesPer100": 2.418207681365576,
+   "breaksPer100": 3.271692745376956,
+   "netPer100": -0.8534850640113798,
+   "costPerAnswer": 0.0012353748079658603,
+   "costPerNetError": null,
+   "reviewPer100": 24.608819345661452,
+   "secsPerAnswer": 41.85092460881937,
+   "recall": 0.7808219178082192,
+   "falseAlarm": 0.2244165170556553,
+   "netPer100CI": [
+    -3.9829302987197726,
+    2.275960170697013
+   ],
+   "breaksPer100CI": [
+    1.0115606936416186,
+    5.865921787709497
+   ],
+   "costPerNetErrorCI": [
+    0.054100092499999974,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.9829302987197726,
+    2.275960170697013
+   ]
+  },
+  "(exploratory) Escalation gemma-4-31b@deepinfra -> mistral-small-2603@mistral": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7724039829302987,
+   "errorReductionPts": -1.9914651493598863,
+   "errorReductionRel": -0.0958904109589041,
+   "fixesPer100": 2.1337126600284493,
+   "breaksPer100": 4.125177809388336,
+   "netPer100": -1.9914651493598863,
+   "costPerAnswer": 0.0013601657610241822,
+   "costPerNetError": null,
+   "reviewPer100": 23.32859174964438,
+   "secsPerAnswer": 45.007254623044105,
+   "recall": 0.7808219178082192,
+   "falseAlarm": 0.2244165170556553,
+   "netPer100CI": [
+    -5.063291139240507,
+    1.1019283746556474
+   ],
+   "breaksPer100CI": [
+    1.7341040462427746,
+    6.966618287373004
+   ],
+   "costPerNetErrorCI": [
+    0.12768251125000005,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -5.063291139240507,
+    1.1019283746556474
+   ]
+  },
+  "(exploratory) Escalation gemma-4-31b@deepinfra -> qwen3-32b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.8008534850640114,
+   "errorReductionPts": 0.8534850640113798,
+   "errorReductionRel": 0.0410958904109589,
+   "fixesPer100": 1.7069701280227596,
+   "breaksPer100": 0.8534850640113798,
+   "netPer100": 0.8534850640113798,
+   "costPerAnswer": 0.0011312814793741108,
+   "costPerNetError": 0.13254848,
+   "reviewPer100": 28.02275960170697,
+   "secsPerAnswer": 66.80583214793747,
+   "recall": 0.7808219178082192,
+   "falseAlarm": 0.2244165170556553,
+   "netPer100CI": [
+    -1.0263929618768328,
+    2.7576197387518144
+   ],
+   "breaksPer100CI": [
+    0,
+    2.328966521106259
+   ],
+   "costPerNetErrorCI": [
+    0.04151225523809519,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -1.0263929618768328,
+    2.7576197387518144
+   ]
+  },
+  "(exploratory) Escalation gpt-oss-120b@groq -> deepseek-v4-pro@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7894736842105263,
+   "errorReductionPts": -0.2844950213371266,
+   "errorReductionRel": -0.0136986301369863,
+   "fixesPer100": 3.1294452347083928,
+   "breaksPer100": 3.413940256045519,
+   "netPer100": -0.2844950213371266,
+   "costPerAnswer": 0.0037655774253200543,
+   "costPerNetError": null,
+   "reviewPer100": 20.19914651493599,
+   "secsPerAnswer": 12.119630156472262,
+   "recall": 0.7191780821917808,
+   "falseAlarm": 0.22800718132854578,
+   "netPer100CI": [
+    -3.6984352773826457,
+    3.012912482065997
+   ],
+   "breaksPer100CI": [
+    1.1283497884344147,
+    6.051873198847262
+   ],
+   "costPerNetErrorCI": [
+    0.12579490555555553,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.6984352773826457,
+    3.012912482065997
+   ]
+  },
+  "(exploratory) Escalation gpt-oss-120b@groq -> gemma-4-31b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.786628733997155,
+   "errorReductionPts": -0.5689900426742532,
+   "errorReductionRel": -0.0273972602739726,
+   "fixesPer100": 3.9829302987197726,
+   "breaksPer100": 4.551920341394026,
+   "netPer100": -0.5689900426742532,
+   "costPerAnswer": 0.0031100761450924604,
+   "costPerNetError": null,
+   "reviewPer100": 14.22475106685633,
+   "secsPerAnswer": 21.17083926031294,
+   "recall": 0.7191780821917808,
+   "falseAlarm": 0.22800718132854578,
+   "netPer100CI": [
+    -4.360056258790436,
+    2.937062937062937
+   ],
+   "breaksPer100CI": [
+    1.8813314037626627,
+    7.5524475524475525
+   ],
+   "costPerNetErrorCI": [
+    0.10411488666666659,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -4.360056258790436,
+    2.937062937062937
+   ]
+  },
+  "(exploratory) Escalation gpt-oss-120b@groq -> mistral-small-2603@mistral": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.77524893314367,
+   "errorReductionPts": -1.7069701280227596,
+   "errorReductionRel": -0.0821917808219178,
+   "fixesPer100": 1.1379800853485065,
+   "breaksPer100": 2.844950213371266,
+   "netPer100": -1.7069701280227596,
+   "costPerAnswer": 0.0032202283072546205,
+   "costPerNetError": null,
+   "reviewPer100": 25.889046941678522,
+   "secsPerAnswer": 11.97226173541963,
+   "recall": 0.7191780821917808,
+   "falseAlarm": 0.22800718132854578,
+   "netPer100CI": [
+    -4.539007092198582,
+    0.7142857142857143
+   ],
+   "breaksPer100CI": [
+    0.8450704225352113,
+    5.547850208044383
+   ],
+   "costPerNetErrorCI": [
+    0.45716915199999963,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -4.539007092198582,
+    0.7142857142857143
+   ]
+  },
+  "(exploratory) Escalation gpt-oss-120b@groq -> qwen3-32b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.79800853485064,
+   "errorReductionPts": 0.5689900426742532,
+   "errorReductionRel": 0.0273972602739726,
+   "fixesPer100": 2.275960170697013,
+   "breaksPer100": 1.7069701280227596,
+   "netPer100": 0.5689900426742532,
+   "costPerAnswer": 0.0030291984779516343,
+   "costPerNetError": 0.5323816324999997,
+   "reviewPer100": 24.608819345661452,
+   "secsPerAnswer": 32.44096728307256,
+   "recall": 0.7191780821917808,
+   "falseAlarm": 0.22800718132854578,
+   "netPer100CI": [
+    -1.9914651493598863,
+    2.987197724039829
+   ],
+   "breaksPer100CI": [
+    0.28169014084507044,
+    3.751803751803752
+   ],
+   "costPerNetErrorCI": [
+    0.10141900850000003,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -1.9914651493598863,
+    2.987197724039829
+   ]
+  },
+  "(exploratory) Escalation gpt-oss-20b@groq -> deepseek-v4-pro@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7852062588904694,
+   "errorReductionPts": -0.7112375533428165,
+   "errorReductionRel": -0.03424657534246575,
+   "fixesPer100": 2.987197724039829,
+   "breaksPer100": 3.6984352773826457,
+   "netPer100": -0.7112375533428165,
+   "costPerAnswer": 0.0018659058036984359,
+   "costPerNetError": null,
+   "reviewPer100": 12.517780938833571,
+   "secsPerAnswer": 6.161308677098147,
+   "recall": 0.541095890410959,
+   "falseAlarm": 0.19389587073608616,
+   "netPer100CI": [
+    -4.2492917847025495,
+    2.6049204052098407
+   ],
+   "breaksPer100CI": [
+    1.4144271570014144,
+    6.552706552706553
+   ],
+   "costPerNetErrorCI": [
+    0.06971870777777778,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -4.2492917847025495,
+    2.6049204052098407
+   ]
+  },
+  "(exploratory) Escalation gpt-oss-20b@groq -> gemma-4-31b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7837837837837838,
+   "errorReductionPts": -0.8534850640113798,
+   "errorReductionRel": -0.0410958904109589,
+   "fixesPer100": 2.418207681365576,
+   "breaksPer100": 3.271692745376956,
+   "netPer100": -0.8534850640113798,
+   "costPerAnswer": 0.0013412910099573254,
+   "costPerNetError": null,
+   "reviewPer100": 10.241820768136558,
+   "secsPerAnswer": 12.666856330014221,
+   "recall": 0.541095890410959,
+   "falseAlarm": 0.19389587073608616,
+   "netPer100CI": [
+    -3.9829302987197726,
+    2.275960170697013
+   ],
+   "breaksPer100CI": [
+    1.0115606936416186,
+    5.865921787709497
+   ],
+   "costPerNetErrorCI": [
+    0.0603720811764706,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.9829302987197726,
+    2.275960170697013
+   ]
+  },
+  "(exploratory) Escalation gpt-oss-20b@groq -> mistral-small-2603@mistral": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.77524893314367,
+   "errorReductionPts": -1.7069701280227596,
+   "errorReductionRel": -0.0821917808219178,
+   "fixesPer100": 1.422475106685633,
+   "breaksPer100": 3.1294452347083928,
+   "netPer100": -1.7069701280227596,
+   "costPerAnswer": 0.0014484115220483637,
+   "costPerNetError": null,
+   "reviewPer100": 18.49217638691323,
+   "secsPerAnswer": 6.279374110953056,
+   "recall": 0.541095890410959,
+   "falseAlarm": 0.19389587073608616,
+   "netPer100CI": [
+    -4.735376044568246,
+    1.0189228529839884
+   ],
+   "breaksPer100CI": [
+    0.8759124087591241,
+    5.882352941176471
+   ],
+   "costPerNetErrorCI": [
+    0.13678353374999996,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -4.735376044568246,
+    1.0189228529839884
+   ]
+  },
+  "(exploratory) Escalation gpt-oss-20b@groq -> qwen3-32b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7951635846372689,
+   "errorReductionPts": 0.2844950213371266,
+   "errorReductionRel": 0.0136986301369863,
+   "fixesPer100": 1.9914651493598863,
+   "breaksPer100": 1.7069701280227596,
+   "netPer100": 0.2844950213371266,
+   "costPerAnswer": 0.0013542479943101,
+   "costPerNetError": 0.47601817000000013,
+   "reviewPer100": 16.642958748221908,
+   "secsPerAnswer": 28.342247510668578,
+   "recall": 0.541095890410959,
+   "falseAlarm": 0.19389587073608616,
+   "netPer100CI": [
+    -2.005730659025788,
+    2.524544179523142
+   ],
+   "breaksPer100CI": [
+    0.28694404591104733,
+    3.4285714285714284
+   ],
+   "costPerNetErrorCI": [
+    0.05309159600000002,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -2.005730659025788,
+    2.524544179523142
+   ]
+  },
+  "(exploratory) Escalation mistral-small-2603@mistral -> deepseek-v4-pro@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7268847795163584,
+   "errorReductionPts": -6.543385490753912,
+   "errorReductionRel": -0.3150684931506849,
+   "fixesPer100": 1.1379800853485065,
+   "breaksPer100": 7.681365576102418,
+   "netPer100": -6.543385490753912,
+   "costPerAnswer": 0.0034502329871977243,
+   "costPerNetError": null,
+   "reviewPer100": 38.12233285917497,
+   "secsPerAnswer": 22.461735419630156,
+   "recall": 0.8767123287671232,
+   "falseAlarm": 0.5942549371633752,
+   "netPer100CI": [
+    -10.821917808219178,
+    -2.706766917293233
+   ],
+   "breaksPer100CI": [
+    4.063860667634253,
+    11.715481171548117
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -10.821917808219178,
+    -2.706766917293233
+   ]
+  },
+  "(exploratory) Escalation mistral-small-2603@mistral -> gemma-4-31b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7724039829302987,
+   "errorReductionPts": -1.9914651493598863,
+   "errorReductionRel": -0.0958904109589041,
+   "fixesPer100": 2.1337126600284493,
+   "breaksPer100": 4.125177809388336,
+   "netPer100": -1.9914651493598863,
+   "costPerAnswer": 0.0021113501991465145,
+   "costPerNetError": null,
+   "reviewPer100": 24.182076813655762,
+   "secsPerAnswer": 41.19103840682787,
+   "recall": 0.8767123287671232,
+   "falseAlarm": 0.5942549371633752,
+   "netPer100CI": [
+    -5.063291139240507,
+    1.1019283746556474
+   ],
+   "breaksPer100CI": [
+    1.7341040462427746,
+    6.966618287373004
+   ],
+   "costPerNetErrorCI": [
+    0.20128657714285714,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -5.063291139240507,
+    1.1019283746556474
+   ]
+  },
+  "(exploratory) Escalation mistral-small-2603@mistral -> gpt-oss-120b@groq": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.77524893314367,
+   "errorReductionPts": -1.7069701280227596,
+   "errorReductionRel": -0.0821917808219178,
+   "fixesPer100": 1.1379800853485065,
+   "breaksPer100": 2.844950213371266,
+   "netPer100": -1.7069701280227596,
+   "costPerAnswer": 0.0034098872403982928,
+   "costPerNetError": null,
+   "reviewPer100": 34.85064011379801,
+   "secsPerAnswer": 20.205974395448074,
+   "recall": 0.8767123287671232,
+   "falseAlarm": 0.5942549371633752,
+   "netPer100CI": [
+    -4.539007092198582,
+    0.7142857142857143
+   ],
+   "breaksPer100CI": [
+    0.8450704225352113,
+    5.547850208044383
+   ],
+   "costPerNetErrorCI": [
+    0.47808569,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -4.539007092198582,
+    0.7142857142857143
+   ]
+  },
+  "(exploratory) Escalation mistral-small-2603@mistral -> gpt-oss-20b@groq": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.77524893314367,
+   "errorReductionPts": -1.7069701280227596,
+   "errorReductionRel": -0.0821917808219178,
+   "fixesPer100": 1.422475106685633,
+   "breaksPer100": 3.1294452347083928,
+   "netPer100": -1.7069701280227596,
+   "costPerAnswer": 0.0022438357041251783,
+   "costPerNetError": null,
+   "reviewPer100": 39.82930298719772,
+   "secsPerAnswer": 16.801564722617357,
+   "recall": 0.8767123287671232,
+   "falseAlarm": 0.5942549371633752,
+   "netPer100CI": [
+    -4.735376044568246,
+    1.0189228529839884
+   ],
+   "breaksPer100CI": [
+    0.8759124087591241,
+    5.882352941176471
+   ],
+   "costPerNetErrorCI": [
+    0.21178521428571434,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -4.735376044568246,
+    1.0189228529839884
+   ]
+  },
+  "(exploratory) Escalation mistral-small-2603@mistral -> qwen3-32b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7823613086770982,
+   "errorReductionPts": -0.9957325746799431,
+   "errorReductionRel": -0.04794520547945205,
+   "fixesPer100": 0.7112375533428165,
+   "breaksPer100": 1.7069701280227596,
+   "netPer100": -0.9957325746799431,
+   "costPerAnswer": 0.0019564094310099587,
+   "costPerNetError": null,
+   "reviewPer100": 50.213371266002845,
+   "secsPerAnswer": 65.37667140825037,
+   "recall": 0.8767123287671232,
+   "falseAlarm": 0.5942549371633752,
+   "netPer100CI": [
+    -3.012912482065997,
+    0.5805515239477503
+   ],
+   "breaksPer100CI": [
+    0.2894356005788712,
+    3.601108033240997
+   ],
+   "costPerNetErrorCI": [
+    0.33087953249999996,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.012912482065997,
+    0.5805515239477503
+   ]
+  },
+  "(exploratory) Escalation qwen3-32b@deepinfra -> deepseek-v4-pro@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7894736842105263,
+   "errorReductionPts": -0.2844950213371266,
+   "errorReductionRel": -0.0136986301369863,
+   "fixesPer100": 2.1337126600284493,
+   "breaksPer100": 2.418207681365576,
+   "netPer100": -0.2844950213371266,
+   "costPerAnswer": 0.0014467071977240396,
+   "costPerNetError": null,
+   "reviewPer100": 11.522048364153628,
+   "secsPerAnswer": 93.0543385490754,
+   "recall": 0.5,
+   "falseAlarm": 0.18312387791741472,
+   "netPer100CI": [
+    -2.9282576866764276,
+    2.275960170697013
+   ],
+   "breaksPer100CI": [
+    0.5722460658082976,
+    4.714285714285714
+   ],
+   "costPerNetErrorCI": [
+    0.06405916736842107,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -2.9282576866764276,
+    2.275960170697013
+   ]
+  },
+  "(exploratory) Escalation qwen3-32b@deepinfra -> gemma-4-31b@deepinfra": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.8008534850640114,
+   "errorReductionPts": 0.8534850640113798,
+   "errorReductionRel": 0.0410958904109589,
+   "fixesPer100": 1.7069701280227596,
+   "breaksPer100": 0.8534850640113798,
+   "netPer100": 0.8534850640113798,
+   "costPerAnswer": 0.0009884554196301566,
+   "costPerNetError": 0.11581402666666668,
+   "reviewPer100": 9.95732574679943,
+   "secsPerAnswer": 97.14551920341394,
+   "recall": 0.5,
+   "falseAlarm": 0.18312387791741472,
+   "netPer100CI": [
+    -1.0263929618768328,
+    2.7576197387518144
+   ],
+   "breaksPer100CI": [
+    0,
+    2.328966521106259
+   ],
+   "costPerNetErrorCI": [
+    0.035754087272727275,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -1.0263929618768328,
+    2.7576197387518144
+   ]
+  },
+  "(exploratory) Escalation qwen3-32b@deepinfra -> gpt-oss-120b@groq": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.79800853485064,
+   "errorReductionPts": 0.5689900426742532,
+   "errorReductionRel": 0.0273972602739726,
+   "fixesPer100": 2.275960170697013,
+   "breaksPer100": 1.7069701280227596,
+   "netPer100": 0.5689900426742532,
+   "costPerAnswer": 0.001427950711237553,
+   "costPerNetError": 0.25096233749999997,
+   "reviewPer100": 8.961593172119487,
+   "secsPerAnswer": 92.31906116642959,
+   "recall": 0.5,
+   "falseAlarm": 0.18312387791741472,
+   "netPer100CI": [
+    -1.9914651493598863,
+    2.987197724039829
+   ],
+   "breaksPer100CI": [
+    0.28169014084507044,
+    3.751803751803752
+   ],
+   "costPerNetErrorCI": [
+    0.04766138238095239,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -1.9914651493598863,
+    2.987197724039829
+   ]
+  },
+  "(exploratory) Escalation qwen3-32b@deepinfra -> gpt-oss-20b@groq": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7951635846372689,
+   "errorReductionPts": 0.2844950213371266,
+   "errorReductionRel": 0.0136986301369863,
+   "fixesPer100": 1.9914651493598863,
+   "breaksPer100": 1.7069701280227596,
+   "netPer100": 0.2844950213371266,
+   "costPerAnswer": 0.001111724679943101,
+   "costPerNetError": 0.39077122500000006,
+   "reviewPer100": 12.517780938833571,
+   "secsPerAnswer": 91.50440967283076,
+   "recall": 0.5,
+   "falseAlarm": 0.18312387791741472,
+   "netPer100CI": [
+    -2.005730659025788,
+    2.524544179523142
+   ],
+   "breaksPer100CI": [
+    0.28694404591104733,
+    3.4285714285714284
+   ],
+   "costPerNetErrorCI": [
+    0.04355283125000001,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -2.005730659025788,
+    2.524544179523142
+   ]
+  },
+  "(exploratory) Escalation qwen3-32b@deepinfra -> mistral-small-2603@mistral": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7823613086770982,
+   "errorReductionPts": -0.9957325746799431,
+   "errorReductionRel": -0.04794520547945205,
+   "fixesPer100": 0.7112375533428165,
+   "breaksPer100": 1.7069701280227596,
+   "netPer100": -0.9957325746799431,
+   "costPerAnswer": 0.0010022451920341396,
+   "costPerNetError": null,
+   "reviewPer100": 17.069701280227594,
+   "secsPerAnswer": 92.06301564722615,
+   "recall": 0.5,
+   "falseAlarm": 0.18312387791741472,
+   "netPer100CI": [
+    -3.012912482065997,
+    0.5805515239477503
+   ],
+   "breaksPer100CI": [
+    0.2894356005788712,
+    3.601108033240997
+   ],
+   "costPerNetErrorCI": [
+    0.16504519,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.012912482065997,
+    0.5805515239477503
+   ]
+  },
+  "B1a Program checker, flag only": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7923186344238976,
+   "errorReductionPts": 0,
+   "errorReductionRel": 0,
+   "fixesPer100": 0,
+   "breaksPer100": 0,
+   "netPer100": 0,
+   "costPerAnswer": 0.002561031578947367,
+   "costPerNetError": null,
+   "reviewPer100": 27.027027027027028,
+   "secsPerAnswer": 7.984068278805121,
+   "recall": 0.5342465753424658,
+   "falseAlarm": 0.20107719928186715,
+   "netPer100CI": [
+    0,
+    0
+   ],
+   "breaksPer100CI": [
+    0,
+    0
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ],
+   "errorReductionPtsCI": [
+    0,
+    0
+   ]
+  },
+  "B1b Program checker, replace on disagreement": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.6785206258890469,
+   "errorReductionPts": -11.379800853485063,
+   "errorReductionRel": -0.547945205479452,
+   "fixesPer100": 4.551920341394026,
+   "breaksPer100": 15.93172119487909,
+   "netPer100": -11.379800853485063,
+   "costPerAnswer": 0.002561031578947367,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "secsPerAnswer": 7.984068278805121,
+   "recall": 0.5342465753424658,
+   "falseAlarm": 0.20107719928186715,
+   "netPer100CI": [
+    -17.183098591549296,
+    -5.774647887323944
+   ],
+   "breaksPer100CI": [
+    11.126760563380282,
+    21.12676056338028
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -17.183098591549296,
+    -5.774647887323944
+   ]
+  },
+  "B1c Program checker, replace only if gpt-oss-120b gives the same alternative": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7880512091038407,
+   "errorReductionPts": -0.4267425320056899,
+   "errorReductionRel": -0.02054794520547945,
+   "fixesPer100": 3.5561877667140824,
+   "breaksPer100": 3.9829302987197726,
+   "netPer100": -0.4267425320056899,
+   "costPerAnswer": 0.00536850943100996,
+   "costPerNetError": null,
+   "reviewPer100": 16.78520625889047,
+   "secsPerAnswer": 10.436984352773822,
+   "recall": 0.5342465753424658,
+   "falseAlarm": 0.20107719928186715,
+   "netPer100CI": [
+    -3.8243626062322944,
+    2.7777777777777777
+   ],
+   "breaksPer100CI": [
+    1.7118402282453637,
+    6.601123595505618
+   ],
+   "costPerNetErrorCI": [
+    0.19719923052631577,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -3.8243626062322944,
+    2.7777777777777777
+   ]
+  },
+  "B2 Full panel, majority": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7624466571834994,
+   "errorReductionPts": -2.987197724039829,
+   "errorReductionRel": -0.14383561643835616,
+   "fixesPer100": 5.832147937411095,
+   "breaksPer100": 8.819345661450924,
+   "netPer100": -2.987197724039829,
+   "costPerAnswer": 0.010126688563300148,
+   "costPerNetError": null,
+   "reviewPer100": 63.44238975817923,
+   "secsPerAnswer": 116.66401137980088,
+   "recall": 0.9863013698630136,
+   "falseAlarm": 0.770197486535009,
+   "netPer100CI": [
+    -8.02919708029197,
+    1.7391304347826086
+   ],
+   "breaksPer100CI": [
+    5.128205128205129,
+    12.79887482419128
+   ],
+   "costPerNetErrorCI": [
+    0.5805385716666671,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -8.02919708029197,
+    1.7391304347826086
+   ]
+  },
+  "B3 Self-check, gemma breaks ties": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.8108108108108107,
+   "errorReductionPts": 1.8492176386913228,
+   "errorReductionRel": 0.08904109589041095,
+   "fixesPer100": 2.275960170697013,
+   "breaksPer100": 0.4267425320056899,
+   "netPer100": 1.8492176386913228,
+   "costPerAnswer": 0.00951801251778093,
+   "costPerNetError": 0.5147048307692303,
+   "reviewPer100": 7.112375533428165,
+   "secsPerAnswer": 18.990327169274536,
+   "recall": 0.4520547945205479,
+   "falseAlarm": 0.05026929982046679,
+   "netPer100CI": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "breaksPer100CI": [
+    0,
+    1.2465373961218837
+   ],
+   "costPerNetErrorCI": [
+    0.30215421000000003,
+    1.598896949999999
+   ],
+   "errorReductionPtsCI": [
+    0.5633802816901409,
+    3.160919540229885
+   ]
+  },
+  "B4a gpt-oss-120b, flag only": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7923186344238976,
+   "errorReductionPts": 0,
+   "errorReductionRel": 0,
+   "fixesPer100": 0,
+   "breaksPer100": 0,
+   "netPer100": 0,
+   "costPerAnswer": 0.002807477852062588,
+   "costPerNetError": null,
+   "reviewPer100": 33.001422475106686,
+   "secsPerAnswer": 8.26856330014225,
+   "recall": 0.7191780821917808,
+   "falseAlarm": 0.22800718132854578,
+   "netPer100CI": [
+    0,
+    0
+   ],
+   "breaksPer100CI": [
+    0,
+    0
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ],
+   "errorReductionPtsCI": [
+    0,
+    0
+   ]
+  },
+  "B4b gpt-oss-120b, replace on disagreement": {
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.6728307254623045,
+   "errorReductionPts": -11.948790896159316,
+   "errorReductionRel": -0.5753424657534246,
+   "fixesPer100": 6.116642958748222,
+   "breaksPer100": 18.06543385490754,
+   "netPer100": -11.948790896159316,
+   "costPerAnswer": 0.002807477852062588,
+   "costPerNetError": null,
+   "reviewPer100": 0,
+   "secsPerAnswer": 8.26856330014225,
+   "recall": 0.7191780821917808,
+   "falseAlarm": 0.22800718132854578,
+   "netPer100CI": [
+    -17.908309455587393,
+    -5.957446808510638
+   ],
+   "breaksPer100CI": [
+    12.944523470839261,
+    23.162274618585297
+   ],
+   "costPerNetErrorCI": [
+    null,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -17.908309455587393,
+    -5.957446808510638
+   ]
+  }
+ },
+ "budgetMatched": {
+  "C-E": {
+   "budgetPerAnswer": 0.0032690190753911783,
+   "strategies": {
+    "B1b Program checker, replace on disagreement": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.6785206258890469,
+     "errorReductionPts": -11.379800853485063,
+     "errorReductionRel": -0.547945205479452,
+     "fixesPer100": 4.551920341394026,
+     "breaksPer100": 15.93172119487909,
+     "netPer100": -11.379800853485063,
+     "costPerAnswer": 0.002561031578947367,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 7.984068278805121,
+     "recall": 0.5342465753424658,
+     "falseAlarm": 0.20107719928186715,
+     "netPer100CI": [
+      -17.183098591549296,
+      -5.774647887323944
+     ],
+     "breaksPer100CI": [
+      11.126760563380282,
+      21.12676056338028
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "errorReductionPtsCI": [
+      -17.183098591549296,
+      -5.774647887323944
+     ],
+     "netDiffCandidateMinusThis": [
+      5.617977528089888,
+      16.97054698457223
+     ]
+    },
+    "B2 Full panel, majority": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.7908961593172119,
+     "errorReductionPts": -0.1422475106685633,
+     "errorReductionRel": -0.00684931506849315,
+     "fixesPer100": 3.9829302987197726,
+     "breaksPer100": 4.125177809388336,
+     "netPer100": -0.1422475106685633,
+     "costPerAnswer": 0.0032599536557610244,
+     "costPerNetError": null,
+     "reviewPer100": 23.044096728307256,
+     "secsPerAnswer": 37.96842105263157,
+     "recall": 0.7123287671232876,
+     "falseAlarm": 0.24057450628366248,
+     "netPer100CI": [
+      -3.389830508474576,
+      3.170028818443804
+     ],
+     "breaksPer100CI": [
+      1.841359773371105,
+      6.722689075630252
+     ],
+     "costPerNetErrorCI": [
+      0.1046651965217392,
+      null
+     ],
+     "errorReductionPtsCI": [
+      -3.389830508474576,
+      3.170028818443804
+     ],
+     "netDiffCandidateMinusThis": [
+      -3.0656934306569346,
+      3.361344537815126
+     ]
+    },
+    "B3 Self-check, gemma breaks ties": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.8093883357041252,
+     "errorReductionPts": 1.7069701280227596,
+     "errorReductionRel": 0.0821917808219178,
+     "fixesPer100": 1.9914651493598863,
+     "breaksPer100": 0.2844950213371266,
+     "netPer100": 1.7069701280227596,
+     "costPerAnswer": 0.0032441059743954464,
+     "costPerNetError": 0.19005054166666657,
+     "reviewPer100": 5.120910384068279,
+     "secsPerAnswer": 10.04466571834993,
+     "recall": 0.3698630136986301,
+     "falseAlarm": 0.03052064631956912,
+     "netPer100CI": [
+      0.5610098176718092,
+      2.881844380403458
+     ],
+     "breaksPer100CI": [
+      0,
+      1.10803324099723
+     ],
+     "costPerNetErrorCI": [
+      0.1075574733333333,
+      0.5887837750000001
+     ],
+     "errorReductionPtsCI": [
+      0.5610098176718092,
+      2.881844380403458
+     ],
+     "netDiffCandidateMinusThis": [
+      -5.028735632183908,
+      1.3888888888888888
+     ]
+    },
+    "B4b gpt-oss-120b, replace on disagreement": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.6728307254623045,
+     "errorReductionPts": -11.948790896159316,
+     "errorReductionRel": -0.5753424657534246,
+     "fixesPer100": 6.116642958748222,
+     "breaksPer100": 18.06543385490754,
+     "netPer100": -11.948790896159316,
+     "costPerAnswer": 0.002807477852062588,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 8.26856330014225,
+     "recall": 0.7191780821917808,
+     "falseAlarm": 0.22800718132854578,
+     "netPer100CI": [
+      -17.908309455587393,
+      -5.957446808510638
+     ],
+     "breaksPer100CI": [
+      12.944523470839261,
+      23.162274618585297
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "errorReductionPtsCI": [
+      -17.908309455587393,
+      -5.957446808510638
+     ],
+     "netDiffCandidateMinusThis": [
+      6.92090395480226,
+      16.909620991253647
+     ]
+    }
+   }
+  },
+  "C-S": {
+   "budgetPerAnswer": 0.0018499041109530585,
+   "strategies": {
+    "B1b Program checker, replace on disagreement": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.7041251778093883,
+     "errorReductionPts": -8.819345661450924,
+     "errorReductionRel": -0.4246575342465753,
+     "fixesPer100": 4.551920341394026,
+     "breaksPer100": 13.37126600284495,
+     "netPer100": -8.819345661450924,
+     "costPerAnswer": 0.0018491681934566153,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 5.82375533428165,
+     "recall": 0.5273972602739726,
+     "falseAlarm": 0.1687612208258528,
+     "netPer100CI": [
+      -14.022662889518413,
+      -3.857142857142857
+     ],
+     "breaksPer100CI": [
+      9.154929577464788,
+      17.841726618705035
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "errorReductionPtsCI": [
+      -14.022662889518413,
+      -3.857142857142857
+     ],
+     "netDiffCandidateMinusThis": [
+      3.0942334739803092,
+      13.154172560113155
+     ]
+    },
+    "B2 Full panel, majority": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.7880512091038407,
+     "errorReductionPts": -0.4267425320056899,
+     "errorReductionRel": -0.02054794520547945,
+     "fixesPer100": 2.5604551920341394,
+     "breaksPer100": 2.987197724039829,
+     "netPer100": -0.4267425320056899,
+     "costPerAnswer": 0.0018384982076813659,
+     "costPerNetError": null,
+     "reviewPer100": 13.655761024182077,
+     "secsPerAnswer": 22.83826458036984,
+     "recall": 0.5,
+     "falseAlarm": 0.14183123877917414,
+     "netPer100CI": [
+      -3.004291845493562,
+      2.0437956204379564
+     ],
+     "breaksPer100CI": [
+      1.25,
+      5.120910384068279
+     ],
+     "costPerNetErrorCI": [
+      0.09023738285714288,
+      null
+     ],
+     "errorReductionPtsCI": [
+      -3.004291845493562,
+      2.0437956204379564
+     ],
+     "netDiffCandidateMinusThis": [
+      -4.093567251461988,
+      3.7735849056603774
+     ]
+    },
+    "B3 Self-check, gemma breaks ties": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.8008534850640114,
+     "errorReductionPts": 0.8534850640113798,
+     "errorReductionRel": 0.0410958904109589,
+     "fixesPer100": 1.1379800853485065,
+     "breaksPer100": 0.2844950213371266,
+     "netPer100": 0.8534850640113798,
+     "costPerAnswer": 0.001848306543385491,
+     "costPerNetError": 0.2165599166666667,
+     "reviewPer100": 3.840682788051209,
+     "secsPerAnswer": 6.358036984352775,
+     "recall": 0.273972602739726,
+     "falseAlarm": 0.01615798922800718,
+     "netPer100CI": [
+      -0.141643059490085,
+      1.8361581920903955
+     ],
+     "breaksPer100CI": [
+      0,
+      1.10803324099723
+     ],
+     "costPerNetErrorCI": [
+      0.09136642142857145,
+      null
+     ],
+     "errorReductionPtsCI": [
+      -0.141643059490085,
+      1.8361581920903955
+     ],
+     "netDiffCandidateMinusThis": [
+      -5.285118219749652,
+      2.170767004341534
+     ]
+    },
+    "B4b gpt-oss-120b, replace on disagreement": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.7197724039829303,
+     "errorReductionPts": -7.2546230440967285,
+     "errorReductionRel": -0.3493150684931507,
+     "fixesPer100": 5.547652916073969,
+     "breaksPer100": 12.802275960170697,
+     "netPer100": -7.2546230440967285,
+     "costPerAnswer": 0.0018489011379800848,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 5.530156472261738,
+     "recall": 0.684931506849315,
+     "falseAlarm": 0.1615798922800718,
+     "netPer100CI": [
+      -12.027972027972028,
+      -2.460202604920405
+     ],
+     "breaksPer100CI": [
+      8.908045977011493,
+      16.951566951566953
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "errorReductionPtsCI": [
+      -12.027972027972028,
+      -2.460202604920405
+     ],
+     "netDiffCandidateMinusThis": [
+      2.710413694721826,
+      10.998552821997105
+     ]
+    }
+   }
+  }
+ },
+ "tests": [
+  {
+   "id": "T1(C-E)",
+   "claim": "net errors prevented > 0",
+   "estimate": 0,
+   "ci": [
+    -3.2167832167832167,
+    2.805049088359046
+   ],
+   "p": 0.52,
+   "holm": "not shown",
+   "holmThreshold": 0.005
+  },
+  {
+   "id": "T2(C-E)",
+   "claim": "correction-induced errors < 1 per 100",
+   "estimate": 3.1294452347083928,
+   "ci": [
+    1.1412268188302426,
+    5.6417489421720735
+   ],
+   "p": 0.984,
+   "holm": "not shown",
+   "holmThreshold": 0.0125
+  },
+  {
+   "id": "T3(C-E)",
+   "claim": "more net errors prevented than the full panel cut to its budget",
+   "estimate": 0.1422475106685633,
+   "ci": [
+    -3.0656934306569346,
+    3.361344537815126
+   ],
+   "p": 0.5015,
+   "holm": "not shown",
+   "holmThreshold": 0.004166666666666667
+  },
+  {
+   "id": "T1(C-S)",
+   "claim": "net errors prevented > 0",
+   "estimate": -0.5689900426742532,
+   "ci": [
+    -4.360056258790436,
+    2.937062937062937
+   ],
+   "p": 0.624,
+   "holm": "not shown",
+   "holmThreshold": 0.008333333333333333
+  },
+  {
+   "id": "T2(C-S)",
+   "claim": "correction-induced errors < 1 per 100",
+   "estimate": 4.551920341394026,
+   "ci": [
+    1.8813314037626627,
+    7.5524475524475525
+   ],
+   "p": 0.998,
+   "holm": "not shown",
+   "holmThreshold": 0.025
+  },
+  {
+   "id": "T3(C-S)",
+   "claim": "more net errors prevented than the full panel cut to its budget",
+   "estimate": -0.14224751066856334,
+   "ci": [
+    -4.093567251461988,
+    3.7735849056603774
+   ],
+   "p": 0.5345,
+   "holm": "not shown",
+   "holmThreshold": 0.00625
+  }
+ ],
+ "T4": {
+  "netDiffCSminusCE30": -0.9957325746799431,
+  "netDiffCI": [
+   -4.119318181818182,
+   1.9178082191780823
+  ],
+  "breaksDiff": 3.413940256045519,
+  "breaksDiffCI": [
+   0.9790209790209787,
+   6.160458452722064
+  ],
+  "costCS": 0.0018499041109530585,
+  "costCE30": 0.000534197041251778
+ },
+ "T5": {
+  "C-E Frozen engine β=0": {
+   "pass1": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7923186344238976,
+    "errorReductionPts": 0,
+    "errorReductionRel": 0,
+    "fixesPer100": 3.1294452347083928,
+    "breaksPer100": 3.1294452347083928,
+    "netPer100": 0,
+    "costPerAnswer": 0.0032690190753911783,
+    "costPerNetError": null,
+    "reviewPer100": 30.867709815078236,
+    "secsPerAnswer": 85.11621621621623,
+    "recall": 0.726027397260274,
+    "falseAlarm": 0.2980251346499102,
+    "netPer100CI": [
+     -3.2167832167832167,
+     2.805049088359046
+    ],
+    "breaksPer100CI": [
+     1.1412268188302426,
+     5.6417489421720735
+    ],
+    "costPerNetErrorCI": [
+     0.11399377449999996,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -3.2167832167832167,
+     2.805049088359046
+    ]
+   },
+   "pass2": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7780938833570412,
+    "errorReductionPts": -1.422475106685633,
+    "errorReductionRel": -0.0684931506849315,
+    "fixesPer100": 2.987197724039829,
+    "breaksPer100": 4.409672830725462,
+    "netPer100": -1.422475106685633,
+    "costPerAnswer": 0.003379502859174963,
+    "costPerNetError": null,
+    "reviewPer100": 29.445234708392604,
+    "secsPerAnswer": 81.00867709815076,
+    "recall": 0.6438356164383562,
+    "falseAlarm": 0.31956912028725315,
+    "netPer100CI": [
+     -4.81586402266289,
+     1.8731988472622478
+    ],
+    "breaksPer100CI": [
+     1.875901875901876,
+     7.275320970042796
+    ],
+    "costPerNetErrorCI": [
+     0.17916897153846156,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -4.81586402266289,
+     1.8731988472622478
+    ]
+   },
+   "pass1MinusPass2NetCI": [
+    -1.849217638691323,
+    4.53257790368272
+   ],
+   "decisionAgreement": 0.6856330014224751,
+   "replacementAgreement": 0.25,
+   "runA": {
+    "n": 350,
+    "accuracyBefore": 0.7971428571428572,
+    "accuracyAfter": 0.8,
+    "errorReductionPts": 0.2857142857142857,
+    "errorReductionRel": 0.014084507042253521,
+    "fixesPer100": 3.142857142857143,
+    "breaksPer100": 2.857142857142857,
+    "netPer100": 0.2857142857142857,
+    "costPerAnswer": 0.0032605985428571425,
+    "costPerNetError": 1.1412094899999998,
+    "reviewPer100": 30.857142857142858,
+    "secsPerAnswer": 85.30571428571427,
+    "recall": 0.7323943661971831,
+    "falseAlarm": 0.2974910394265233,
+    "netPer100CI": [
+     -2.9069767441860463,
+     3.1884057971014492
+    ],
+    "breaksPer100CI": [
+     0.8645533141210374,
+     5.413105413105413
+    ],
+    "costPerNetErrorCI": [
+     0.10006374454545454,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -2.9069767441860463,
+     3.1884057971014492
+    ]
+   },
+   "runB": {
+    "n": 353,
+    "accuracyBefore": 0.7875354107648725,
+    "accuracyAfter": 0.7847025495750708,
+    "errorReductionPts": -0.28328611898017,
+    "errorReductionRel": -0.013333333333333334,
+    "fixesPer100": 3.1161473087818696,
+    "breaksPer100": 3.3994334277620397,
+    "netPer100": -0.28328611898017,
+    "costPerAnswer": 0.003277368045325778,
+    "costPerNetError": null,
+    "reviewPer100": 30.878186968838527,
+    "secsPerAnswer": 84.92832861189802,
+    "recall": 0.72,
+    "falseAlarm": 0.29856115107913667,
+    "netPer100CI": [
+     -3.611111111111111,
+     2.5641025641025643
+    ],
+    "breaksPer100CI": [
+     1.3966480446927374,
+     5.965909090909091
+    ],
+    "costPerNetErrorCI": [
+     0.12607423,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -3.611111111111111,
+     2.5641025641025643
+    ]
+   },
+   "verdict": "as on pass 1"
+  },
+  "C-S Escalation gemma -> gpt-oss-120b": {
+   "pass1": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.786628733997155,
+    "errorReductionPts": -0.5689900426742532,
+    "errorReductionRel": -0.0273972602739726,
+    "fixesPer100": 3.9829302987197726,
+    "breaksPer100": 4.551920341394026,
+    "netPer100": -0.5689900426742532,
+    "costPerAnswer": 0.0018499041109530585,
+    "costPerNetError": null,
+    "reviewPer100": 19.630156472261735,
+    "secsPerAnswer": 43.5408250355619,
+    "recall": 0.7808219178082192,
+    "falseAlarm": 0.2244165170556553,
+    "netPer100CI": [
+     -4.360056258790436,
+     2.937062937062937
+    ],
+    "breaksPer100CI": [
+     1.8813314037626627,
+     7.5524475524475525
+    ],
+    "costPerNetErrorCI": [
+     0.06182427947368423,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -4.360056258790436,
+     2.937062937062937
+    ]
+   },
+   "pass2": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7894736842105263,
+    "errorReductionPts": -0.2844950213371266,
+    "errorReductionRel": -0.0136986301369863,
+    "fixesPer100": 3.840682788051209,
+    "breaksPer100": 4.125177809388336,
+    "netPer100": -0.2844950213371266,
+    "costPerAnswer": 0.0020301764153627328,
+    "costPerNetError": null,
+    "reviewPer100": 14.65149359886202,
+    "secsPerAnswer": 45.704267425320054,
+    "recall": 0.7191780821917808,
+    "falseAlarm": 0.25314183123877915,
+    "netPer100CI": [
+     -3.8626609442060085,
+     3.0478955007256894
+    ],
+    "breaksPer100CI": [
+     1.5714285714285714,
+     7.1022727272727275
+    ],
+    "costPerNetErrorCI": [
+     0.06210417227272722,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -3.8626609442060085,
+     3.0478955007256894
+    ]
+   },
+   "pass1MinusPass2NetCI": [
+    -3.3527696793002915,
+    2.6685393258426964
+   ],
+   "decisionAgreement": 0.7980085348506402,
+   "replacementAgreement": 0.42857142857142855,
+   "runA": {
+    "n": 350,
+    "accuracyBefore": 0.7971428571428572,
+    "accuracyAfter": 0.7914285714285714,
+    "errorReductionPts": -0.5714285714285714,
+    "errorReductionRel": -0.028169014084507043,
+    "fixesPer100": 4,
+    "breaksPer100": 4.571428571428571,
+    "netPer100": -0.5714285714285714,
+    "costPerAnswer": 0.0018749567428571435,
+    "costPerNetError": null,
+    "reviewPer100": 19.714285714285715,
+    "secsPerAnswer": 43.4894285714286,
+    "recall": 0.7887323943661971,
+    "falseAlarm": 0.23297491039426524,
+    "netPer100CI": [
+     -4.507042253521127,
+     3.314917127071823
+    ],
+    "breaksPer100CI": [
+     1.7647058823529411,
+     7.605633802816901
+    ],
+    "costPerNetErrorCI": [
+     0.05669967666666668,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -4.507042253521127,
+     3.314917127071823
+    ]
+   },
+   "runB": {
+    "n": 353,
+    "accuracyBefore": 0.7875354107648725,
+    "accuracyAfter": 0.7818696883852692,
+    "errorReductionPts": -0.56657223796034,
+    "errorReductionRel": -0.02666666666666667,
+    "fixesPer100": 3.9660056657223794,
+    "breaksPer100": 4.53257790368272,
+    "netPer100": -0.56657223796034,
+    "costPerAnswer": 0.0018250643909348443,
+    "costPerNetError": null,
+    "reviewPer100": 19.546742209631727,
+    "secsPerAnswer": 43.5917847025496,
+    "recall": 0.7733333333333333,
+    "falseAlarm": 0.2158273381294964,
+    "netPer100CI": [
+     -4.3478260869565215,
+     2.881844380403458
+    ],
+    "breaksPer100CI": [
+     1.7595307917888563,
+     7.584269662921348
+    ],
+    "costPerNetErrorCI": [
+     0.06016213899999999,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -4.3478260869565215,
+     2.881844380403458
+    ]
+   },
+   "verdict": "as on pass 1"
+  },
+  "C-E Frozen engine β=30 (equal budget)": {
+   "pass1": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7965860597439545,
+    "errorReductionPts": 0.4267425320056899,
+    "errorReductionRel": 0.02054794520547945,
+    "fixesPer100": 1.5647226173541964,
+    "breaksPer100": 1.1379800853485065,
+    "netPer100": 0.4267425320056899,
+    "costPerAnswer": 0.000534197041251778,
+    "costPerNetError": 0.1251801733333333,
+    "reviewPer100": 13.229018492176387,
+    "secsPerAnswer": 17.811095305832158,
+    "recall": 0.4863013698630137,
+    "falseAlarm": 0.07540394973070018,
+    "netPer100CI": [
+     -1.2784090909090908,
+     2.1802325581395348
+    ],
+    "breaksPer100CI": [
+     0.2785515320334262,
+     2.3391812865497075
+    ],
+    "costPerNetErrorCI": [
+     0.024845258749999995,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.2784090909090908,
+     2.1802325581395348
+    ]
+   },
+   "pass2": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7965860597439545,
+    "errorReductionPts": 0.4267425320056899,
+    "errorReductionRel": 0.02054794520547945,
+    "fixesPer100": 1.7069701280227596,
+    "breaksPer100": 1.2802275960170697,
+    "netPer100": 0.4267425320056899,
+    "costPerAnswer": 0.00058062320056899,
+    "costPerNetError": 0.13605936999999999,
+    "reviewPer100": 13.79800853485064,
+    "secsPerAnswer": 19.135846372688473,
+    "recall": 0.4520547945205479,
+    "falseAlarm": 0.09874326750448834,
+    "netPer100CI": [
+     -1.271186440677966,
+     2.1961932650073206
+    ],
+    "breaksPer100CI": [
+     0.28169014084507044,
+     2.5604551920341394
+    ],
+    "costPerNetErrorCI": [
+     0.02581885800000001,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.271186440677966,
+     2.1961932650073206
+    ]
+   },
+   "pass1MinusPass2NetCI": [
+    -0.8759124087591244,
+    0.8583690987124464
+   ],
+   "decisionAgreement": 0.9103840682788051,
+   "replacementAgreement": 0.6296296296296297,
+   "runA": {
+    "n": 350,
+    "accuracyBefore": 0.7971428571428572,
+    "accuracyAfter": 0.8,
+    "errorReductionPts": 0.2857142857142857,
+    "errorReductionRel": 0.014084507042253521,
+    "fixesPer100": 1.4285714285714286,
+    "breaksPer100": 1.1428571428571428,
+    "netPer100": 0.2857142857142857,
+    "costPerAnswer": 0.0005404527142857141,
+    "costPerNetError": 0.18915844999999992,
+    "reviewPer100": 13.714285714285714,
+    "secsPerAnswer": 17.865428571428584,
+    "recall": 0.5211267605633803,
+    "falseAlarm": 0.07526881720430108,
+    "netPer100CI": [
+     -1.4326647564469914,
+     2.0348837209302326
+    ],
+    "breaksPer100CI": [
+     0.27932960893854747,
+     2.359882005899705
+    ],
+    "costPerNetErrorCI": [
+     0.026087447500000013,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.4326647564469914,
+     2.0348837209302326
+    ]
+   },
+   "runB": {
+    "n": 353,
+    "accuracyBefore": 0.7875354107648725,
+    "accuracyAfter": 0.7932011331444759,
+    "errorReductionPts": 0.56657223796034,
+    "errorReductionRel": 0.02666666666666667,
+    "fixesPer100": 1.6997167138810199,
+    "breaksPer100": 1.13314447592068,
+    "netPer100": 0.56657223796034,
+    "costPerAnswer": 0.0005279945325779033,
+    "costPerNetError": 0.09319103499999992,
+    "reviewPer100": 12.747875354107649,
+    "secsPerAnswer": 17.75722379603401,
+    "recall": 0.4533333333333333,
+    "falseAlarm": 0.07553956834532374,
+    "netPer100CI": [
+     -1.1428571428571428,
+     2.318840579710145
+    ],
+    "breaksPer100CI": [
+     0.2777777777777778,
+     2.318840579710145
+    ],
+    "costPerNetErrorCI": [
+     0.02231559499999999,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.1428571428571428,
+     2.318840579710145
+    ]
+   }
+  },
+  "B1b Program checker, replace on disagreement": {
+   "pass1": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.6785206258890469,
+    "errorReductionPts": -11.379800853485063,
+    "errorReductionRel": -0.547945205479452,
+    "fixesPer100": 4.551920341394026,
+    "breaksPer100": 15.93172119487909,
+    "netPer100": -11.379800853485063,
+    "costPerAnswer": 0.002561031578947367,
+    "costPerNetError": null,
+    "reviewPer100": 0,
+    "secsPerAnswer": 7.984068278805121,
+    "recall": 0.5342465753424658,
+    "falseAlarm": 0.20107719928186715,
+    "netPer100CI": [
+     -17.183098591549296,
+     -5.774647887323944
+    ],
+    "breaksPer100CI": [
+     11.126760563380282,
+     21.12676056338028
+    ],
+    "costPerNetErrorCI": [
+     null,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -17.183098591549296,
+     -5.774647887323944
+    ]
+   },
+   "pass2": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7126600284495022,
+    "errorReductionPts": -7.965860597439545,
+    "errorReductionRel": -0.3835616438356164,
+    "fixesPer100": 5.120910384068279,
+    "breaksPer100": 13.086770981507824,
+    "netPer100": -7.965860597439545,
+    "costPerAnswer": 0.0027113203413940265,
+    "costPerNetError": null,
+    "reviewPer100": 0,
+    "secsPerAnswer": 8.022901849217638,
+    "recall": 0.5547945205479452,
+    "falseAlarm": 0.1651705565529623,
+    "netPer100CI": [
+     -13.210227272727273,
+     -2.7576197387518144
+    ],
+    "breaksPer100CI": [
+     8.920863309352518,
+     17.715959004392385
+    ],
+    "costPerNetErrorCI": [
+     null,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -13.210227272727273,
+     -2.7576197387518144
+    ]
+   },
+   "pass1MinusPass2NetCI": [
+    -9.09090909090909,
+    2.279202279202279
+   ],
+   "decisionAgreement": 0.7411095305832148,
+   "replacementAgreement": 0.23890784982935154,
+   "runA": {
+    "n": 350,
+    "accuracyBefore": 0.7971428571428572,
+    "accuracyAfter": 0.6771428571428572,
+    "errorReductionPts": -12,
+    "errorReductionRel": -0.5915492957746479,
+    "fixesPer100": 4.571428571428571,
+    "breaksPer100": 16.571428571428573,
+    "netPer100": -12,
+    "costPerAnswer": 0.0025566596285714277,
+    "costPerNetError": null,
+    "reviewPer100": 0,
+    "secsPerAnswer": 7.980285714285715,
+    "recall": 0.5352112676056338,
+    "falseAlarm": 0.2078853046594982,
+    "netPer100CI": [
+     -18.075801749271136,
+     -5.898876404494382
+    ],
+    "breaksPer100CI": [
+     11.538461538461538,
+     21.802325581395348
+    ],
+    "costPerNetErrorCI": [
+     null,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -18.075801749271136,
+     -5.898876404494382
+    ]
+   },
+   "runB": {
+    "n": 353,
+    "accuracyBefore": 0.7875354107648725,
+    "accuracyAfter": 0.6798866855524079,
+    "errorReductionPts": -10.76487252124646,
+    "errorReductionRel": -0.5066666666666667,
+    "fixesPer100": 4.53257790368272,
+    "breaksPer100": 15.297450424929178,
+    "netPer100": -10.76487252124646,
+    "costPerAnswer": 0.002565366373937676,
+    "costPerNetError": null,
+    "reviewPer100": 0,
+    "secsPerAnswer": 7.987818696883854,
+    "recall": 0.5333333333333333,
+    "falseAlarm": 0.19424460431654678,
+    "netPer100CI": [
+     -16.516516516516518,
+     -5.113636363636363
+    ],
+    "breaksPer100CI": [
+     10.601719197707736,
+     20.28985507246377
+    ],
+    "costPerNetErrorCI": [
+     null,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -16.516516516516518,
+     -5.113636363636363
+    ]
+   }
+  },
+  "B1c Program checker, replace only if gpt-oss-120b gives the same alternative": {
+   "pass1": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7880512091038407,
+    "errorReductionPts": -0.4267425320056899,
+    "errorReductionRel": -0.02054794520547945,
+    "fixesPer100": 3.5561877667140824,
+    "breaksPer100": 3.9829302987197726,
+    "netPer100": -0.4267425320056899,
+    "costPerAnswer": 0.00536850943100996,
+    "costPerNetError": null,
+    "reviewPer100": 16.78520625889047,
+    "secsPerAnswer": 10.436984352773822,
+    "recall": 0.5342465753424658,
+    "falseAlarm": 0.20107719928186715,
+    "netPer100CI": [
+     -3.8243626062322944,
+     2.7777777777777777
+    ],
+    "breaksPer100CI": [
+     1.7118402282453637,
+     6.601123595505618
+    ],
+    "costPerNetErrorCI": [
+     0.19719923052631577,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -3.8243626062322944,
+     2.7777777777777777
+    ]
+   },
+   "pass2": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7709815078236131,
+    "errorReductionPts": -2.1337126600284493,
+    "errorReductionRel": -0.10273972602739725,
+    "fixesPer100": 2.7027027027027026,
+    "breaksPer100": 4.836415362731152,
+    "netPer100": -2.1337126600284493,
+    "costPerAnswer": 0.005642404751066858,
+    "costPerNetError": null,
+    "reviewPer100": 14.082503556187767,
+    "secsPerAnswer": 10.680227596017064,
+    "recall": 0.5547945205479452,
+    "falseAlarm": 0.1651705565529623,
+    "netPer100CI": [
+     -5.516265912305516,
+     1.1220196353436185
+    ],
+    "breaksPer100CI": [
+     2.302158273381295,
+     7.614942528735632
+    ],
+    "costPerNetErrorCI": [
+     0.5294745885714286,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -5.516265912305516,
+     1.1220196353436185
+    ]
+   },
+   "pass1MinusPass2NetCI": [
+    -1.1142061281337048,
+    4.526166902404526
+   ],
+   "decisionAgreement": 0.7510668563300142,
+   "replacementAgreement": 0.3394495412844037,
+   "runA": {
+    "n": 350,
+    "accuracyBefore": 0.7971428571428572,
+    "accuracyAfter": 0.7942857142857143,
+    "errorReductionPts": -0.2857142857142857,
+    "errorReductionRel": -0.014084507042253521,
+    "fixesPer100": 3.7142857142857144,
+    "breaksPer100": 4,
+    "netPer100": -0.2857142857142857,
+    "costPerAnswer": 0.005368764200000002,
+    "costPerNetError": null,
+    "reviewPer100": 17.142857142857142,
+    "secsPerAnswer": 10.425714285714282,
+    "recall": 0.5352112676056338,
+    "falseAlarm": 0.2078853046594982,
+    "netPer100CI": [
+     -3.7463976945244957,
+     3.2448377581120944
+    ],
+    "breaksPer100CI": [
+     1.6901408450704225,
+     6.629834254143646
+    ],
+    "costPerNetErrorCI": [
+     0.16921526909090912,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -3.7463976945244957,
+     3.2448377581120944
+    ]
+   },
+   "runB": {
+    "n": 353,
+    "accuracyBefore": 0.7875354107648725,
+    "accuracyAfter": 0.7818696883852692,
+    "errorReductionPts": -0.56657223796034,
+    "errorReductionRel": -0.02666666666666667,
+    "fixesPer100": 3.3994334277620397,
+    "breaksPer100": 3.9660056657223794,
+    "netPer100": -0.56657223796034,
+    "costPerAnswer": 0.005368256827195471,
+    "costPerNetError": null,
+    "reviewPer100": 16.430594900849858,
+    "secsPerAnswer": 10.448158640226627,
+    "recall": 0.5333333333333333,
+    "falseAlarm": 0.19424460431654678,
+    "netPer100CI": [
+     -4.143646408839779,
+     2.5568181818181817
+    ],
+    "breaksPer100CI": [
+     1.6997167138810199,
+     6.70391061452514
+    ],
+    "costPerNetErrorCI": [
+     0.20763740888888893,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -4.143646408839779,
+     2.5568181818181817
+    ]
+   }
+  },
+  "B2 Full panel, majority": {
+   "pass1": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7624466571834994,
+    "errorReductionPts": -2.987197724039829,
+    "errorReductionRel": -0.14383561643835616,
+    "fixesPer100": 5.832147937411095,
+    "breaksPer100": 8.819345661450924,
+    "netPer100": -2.987197724039829,
+    "costPerAnswer": 0.010126688563300148,
+    "costPerNetError": null,
+    "reviewPer100": 63.44238975817923,
+    "secsPerAnswer": 116.66401137980088,
+    "recall": 0.9863013698630136,
+    "falseAlarm": 0.770197486535009,
+    "netPer100CI": [
+     -8.02919708029197,
+     1.7391304347826086
+    ],
+    "breaksPer100CI": [
+     5.128205128205129,
+     12.79887482419128
+    ],
+    "costPerNetErrorCI": [
+     0.5805385716666671,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -8.02919708029197,
+     1.7391304347826086
+    ]
+   },
+   "pass2": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.7354196301564723,
+    "errorReductionPts": -5.689900426742532,
+    "errorReductionRel": -0.273972602739726,
+    "fixesPer100": 4.267425320056899,
+    "breaksPer100": 9.95732574679943,
+    "netPer100": -5.689900426742532,
+    "costPerAnswer": 0.010805493371266005,
+    "costPerNetError": null,
+    "reviewPer100": 62.87339971550498,
+    "secsPerAnswer": 111.89004267425324,
+    "recall": 0.9657534246575342,
+    "falseAlarm": 0.7719928186714542,
+    "netPer100CI": [
+     -10.54131054131054,
+     -1.146131805157593
+    ],
+    "breaksPer100CI": [
+     6.2409288824383164,
+     14.142857142857142
+    ],
+    "costPerNetErrorCI": [
+     null,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -10.54131054131054,
+     -1.146131805157593
+    ]
+   },
+   "pass1MinusPass2NetCI": [
+    -1.5759312320916905,
+    7.163742690058479
+   ],
+   "decisionAgreement": 0.7027027027027027,
+   "replacementAgreement": 0.26732673267326734,
+   "runA": {
+    "n": 350,
+    "accuracyBefore": 0.7971428571428572,
+    "accuracyAfter": 0.7685714285714286,
+    "errorReductionPts": -2.857142857142857,
+    "errorReductionRel": -0.14084507042253522,
+    "fixesPer100": 6,
+    "breaksPer100": 8.857142857142858,
+    "netPer100": -2.857142857142857,
+    "costPerAnswer": 0.010139878028571435,
+    "costPerNetError": null,
+    "reviewPer100": 63.42857142857143,
+    "secsPerAnswer": 117.0231428571429,
+    "recall": 0.9859154929577465,
+    "falseAlarm": 0.7741935483870968,
+    "netPer100CI": [
+     -7.977207977207978,
+     2.2535211267605635
+    ],
+    "breaksPer100CI": [
+     5.056179775280899,
+     12.947658402203857
+    ],
+    "costPerNetErrorCI": [
+     0.4627841375000003,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -7.977207977207978,
+     2.2535211267605635
+    ]
+   },
+   "runB": {
+    "n": 353,
+    "accuracyBefore": 0.7875354107648725,
+    "accuracyAfter": 0.7563739376770539,
+    "errorReductionPts": -3.1161473087818696,
+    "errorReductionRel": -0.14666666666666667,
+    "fixesPer100": 5.665722379603399,
+    "breaksPer100": 8.78186968838527,
+    "netPer100": -3.1161473087818696,
+    "costPerAnswer": 0.010113611189801705,
+    "costPerNetError": null,
+    "reviewPer100": 63.45609065155807,
+    "secsPerAnswer": 116.3079320113315,
+    "recall": 0.9866666666666667,
+    "falseAlarm": 0.7661870503597122,
+    "netPer100CI": [
+     -8.215297450424929,
+     1.7241379310344827
+    ],
+    "breaksPer100CI": [
+     5.113636363636363,
+     12.707182320441989
+    ],
+    "costPerNetErrorCI": [
+     0.592352581666667,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -8.215297450424929,
+     1.7241379310344827
+    ]
+   }
+  },
+  "B3 Self-check, gemma breaks ties": {
+   "pass1": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.8108108108108107,
+    "errorReductionPts": 1.8492176386913228,
+    "errorReductionRel": 0.08904109589041095,
+    "fixesPer100": 2.275960170697013,
+    "breaksPer100": 0.4267425320056899,
+    "netPer100": 1.8492176386913228,
+    "costPerAnswer": 0.00951801251778093,
+    "costPerNetError": 0.5147048307692303,
+    "reviewPer100": 7.112375533428165,
+    "secsPerAnswer": 18.990327169274536,
+    "recall": 0.4520547945205479,
+    "falseAlarm": 0.05026929982046679,
+    "netPer100CI": [
+     0.5633802816901409,
+     3.160919540229885
+    ],
+    "breaksPer100CI": [
+     0,
+     1.2465373961218837
+    ],
+    "costPerNetErrorCI": [
+     0.30215421000000003,
+     1.598896949999999
+    ],
+    "errorReductionPtsCI": [
+     0.5633802816901409,
+     3.160919540229885
+    ]
+   },
+   "pass2": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.817923186344239,
+    "errorReductionPts": 2.5604551920341394,
+    "errorReductionRel": 0.1232876712328767,
+    "fixesPer100": 2.5604551920341394,
+    "breaksPer100": 0,
+    "netPer100": 2.5604551920341394,
+    "costPerAnswer": 0.009522053485064009,
+    "costPerNetError": 0.37188908888888883,
+    "reviewPer100": 7.112375533428165,
+    "secsPerAnswer": 19.637837837837832,
+    "recall": 0.4520547945205479,
+    "falseAlarm": 0.05026929982046679,
+    "netPer100CI": [
+     1.4450867052023122,
+     3.8793103448275863
+    ],
+    "breaksPer100CI": [
+     0,
+     0
+    ],
+    "costPerNetErrorCI": [
+     0.24512342592592595,
+     0.6425037545454543
+    ],
+    "errorReductionPtsCI": [
+     1.4450867052023122,
+     3.8793103448275863
+    ]
+   },
+   "pass1MinusPass2NetCI": [
+    -2.4147727272727275,
+    0.563380281690141
+   ],
+   "decisionAgreement": 0.957325746799431,
+   "replacementAgreement": 0.41935483870967744,
+   "runA": {
+    "n": 350,
+    "accuracyBefore": 0.7971428571428572,
+    "accuracyAfter": 0.8200000000000001,
+    "errorReductionPts": 2.2857142857142856,
+    "errorReductionRel": 0.11267605633802817,
+    "fixesPer100": 2.857142857142857,
+    "breaksPer100": 0.5714285714285714,
+    "netPer100": 2.2857142857142856,
+    "costPerAnswer": 0.009525953714285718,
+    "costPerNetError": 0.41676047500000013,
+    "reviewPer100": 7.142857142857143,
+    "secsPerAnswer": 20.166285714285717,
+    "recall": 0.4507042253521127,
+    "falseAlarm": 0.053763440860215055,
+    "netPer100CI": [
+     0.554016620498615,
+     4.444444444444445
+    ],
+    "breaksPer100CI": [
+     0,
+     1.4577259475218658
+    ],
+    "costPerNetErrorCI": [
+     0.2181595785714286,
+     1.8940186000000026
+    ],
+    "errorReductionPtsCI": [
+     0.554016620498615,
+     4.444444444444445
+    ]
+   },
+   "runB": {
+    "n": 353,
+    "accuracyBefore": 0.7875354107648725,
+    "accuracyAfter": 0.8016997167138811,
+    "errorReductionPts": 1.4164305949008498,
+    "errorReductionRel": 0.06666666666666667,
+    "fixesPer100": 1.6997167138810199,
+    "breaksPer100": 0.28328611898017,
+    "netPer100": 1.4164305949008498,
+    "costPerAnswer": 0.009510138810198295,
+    "costPerNetError": 0.6714157999999997,
+    "reviewPer100": 7.0821529745042495,
+    "secsPerAnswer": 17.824362606232295,
+    "recall": 0.4533333333333333,
+    "falseAlarm": 0.046762589928057555,
+    "netPer100CI": [
+     0,
+     2.865329512893983
+    ],
+    "breaksPer100CI": [
+     0,
+     1.1019283746556474
+    ],
+    "costPerNetErrorCI": [
+     0.3327919777777779,
+     null
+    ],
+    "errorReductionPtsCI": [
+     0,
+     2.865329512893983
+    ]
+   }
+  },
+  "B4b gpt-oss-120b, replace on disagreement": {
+   "pass1": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.6728307254623045,
+    "errorReductionPts": -11.948790896159316,
+    "errorReductionRel": -0.5753424657534246,
+    "fixesPer100": 6.116642958748222,
+    "breaksPer100": 18.06543385490754,
+    "netPer100": -11.948790896159316,
+    "costPerAnswer": 0.002807477852062588,
+    "costPerNetError": null,
+    "reviewPer100": 0,
+    "secsPerAnswer": 8.26856330014225,
+    "recall": 0.7191780821917808,
+    "falseAlarm": 0.22800718132854578,
+    "netPer100CI": [
+     -17.908309455587393,
+     -5.957446808510638
+    ],
+    "breaksPer100CI": [
+     12.944523470839261,
+     23.162274618585297
+    ],
+    "costPerNetErrorCI": [
+     null,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -17.908309455587393,
+     -5.957446808510638
+    ]
+   },
+   "pass2": {
+    "n": 703,
+    "accuracyBefore": 0.7923186344238976,
+    "accuracyAfter": 0.6258890469416785,
+    "errorReductionPts": -16.642958748221908,
+    "errorReductionRel": -0.8013698630136986,
+    "fixesPer100": 4.409672830725462,
+    "breaksPer100": 21.05263157894737,
+    "netPer100": -16.642958748221908,
+    "costPerAnswer": 0.002931084409672831,
+    "costPerNetError": null,
+    "reviewPer100": 0,
+    "secsPerAnswer": 8.655761024182075,
+    "recall": 0.6164383561643836,
+    "falseAlarm": 0.26570915619389585,
+    "netPer100CI": [
+     -22.869318181818183,
+     -10.570236439499304
+    ],
+    "breaksPer100CI": [
+     16.07898448519041,
+     26.609442060085836
+    ],
+    "costPerNetErrorCI": [
+     null,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -22.869318181818183,
+     -10.570236439499304
+    ]
+   },
+   "pass1MinusPass2NetCI": [
+    -2.115655853314527,
+    11.456859971711456
+   ],
+   "decisionAgreement": 0.647226173541963,
+   "replacementAgreement": 0.1662531017369727,
+   "runA": {
+    "n": 350,
+    "accuracyBefore": 0.7971428571428572,
+    "accuracyAfter": 0.6742857142857143,
+    "errorReductionPts": -12.285714285714286,
+    "errorReductionRel": -0.6056338028169014,
+    "fixesPer100": 6.285714285714286,
+    "breaksPer100": 18.571428571428573,
+    "netPer100": -12.285714285714286,
+    "costPerAnswer": 0.0028121045714285713,
+    "costPerNetError": null,
+    "reviewPer100": 0,
+    "secsPerAnswer": 8.284285714285714,
+    "recall": 0.704225352112676,
+    "falseAlarm": 0.23297491039426524,
+    "netPer100CI": [
+     -18.46590909090909,
+     -6.017191977077364
+    ],
+    "breaksPer100CI": [
+     13.294797687861271,
+     23.88888888888889
+    ],
+    "costPerNetErrorCI": [
+     null,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -18.46590909090909,
+     -6.017191977077364
+    ]
+   },
+   "runB": {
+    "n": 353,
+    "accuracyBefore": 0.7875354107648725,
+    "accuracyAfter": 0.6713881019830028,
+    "errorReductionPts": -11.614730878186968,
+    "errorReductionRel": -0.5466666666666666,
+    "fixesPer100": 5.949008498583569,
+    "breaksPer100": 17.56373937677054,
+    "netPer100": -11.614730878186968,
+    "costPerAnswer": 0.00280289045325779,
+    "costPerNetError": null,
+    "reviewPer100": 0,
+    "secsPerAnswer": 8.252974504249291,
+    "recall": 0.7333333333333333,
+    "falseAlarm": 0.22302158273381295,
+    "netPer100CI": [
+     -17.75147928994083,
+     -5.617977528089888
+    ],
+    "breaksPer100CI": [
+     12.430939226519337,
+     22.832369942196532
+    ],
+    "costPerNetErrorCI": [
+     null,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -17.75147928994083,
+     -5.617977528089888
+    ]
+   }
+  }
+ },
+ "T6": {
+  "C-E vs B1b Program checker, replace on disagreement": {
+   "all": {
+    "netDiff": 11.379800853485063,
+    "netDiffCI": [
+     5.617977528089888,
+     16.97054698457223
+    ],
+    "breaksDiffCI": [
+     -18.09256661991585,
+     -7.412790697674419
+    ]
+   },
+   "programAnswered": {
+    "items": 538,
+    "netDiff": 14.312267657992566,
+    "netDiffCI": [
+     6.770833333333333,
+     21.67577413479053
+    ]
+   }
+  },
+  "C-E vs B1c Program checker, replace only if gpt-oss-120b gives the same alternative": {
+   "all": {
+    "netDiff": 0.4267425320056899,
+    "netDiffCI": [
+     -2.844950213371266,
+     3.7037037037037037
+    ],
+    "breaksDiffCI": [
+     -3.63901018922853,
+     2.0891364902506964
+    ]
+   },
+   "programAnswered": {
+    "items": 538,
+    "netDiff": 0,
+    "netDiffCI": [
+     -4.127579737335835,
+     4.158790170132325
+    ]
+   }
+  },
+  "C-S vs B1b Program checker, replace on disagreement": {
+   "all": {
+    "netDiff": 10.81081081081081,
+    "netDiffCI": [
+     5.084745762711864,
+     16.381766381766383
+    ],
+    "breaksDiffCI": [
+     -16.547788873038513,
+     -6.338028169014085
+    ]
+   },
+   "programAnswered": {
+    "items": 538,
+    "netDiff": 12.453531598513012,
+    "netDiffCI": [
+     5.1660516605166045,
+     19.65648854961832
+    ]
+   }
+  },
+  "C-S vs B1c Program checker, replace only if gpt-oss-120b gives the same alternative": {
+   "all": {
+    "netDiff": -0.14224751066856334,
+    "netDiffCI": [
+     -3.380281690140845,
+     2.7739251040221915
+    ],
+    "breaksDiffCI": [
+     -1.6973125884016973,
+     3.1339031339031336
+    ]
+   },
+   "programAnswered": {
+    "items": 538,
+    "netDiff": -1.858736059479554,
+    "netDiffCI": [
+     -5.6672760511883,
+     1.7374517374517375
+    ]
+   }
+  }
+ },
+ "bySource": {
+  "bbeh": {
+   "items": 334,
+   "mistakes": 94,
+   "strategies": {
+    "B0 No check": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.718562874251497,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 0,
+     "recall": 0,
+     "falseAlarm": 0
+    },
+    "C-E Frozen engine β=0": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.7335329341317365,
+     "errorReductionPts": 1.4970059880239521,
+     "errorReductionRel": 0.05319148936170213,
+     "fixesPer100": 4.491017964071856,
+     "breaksPer100": 2.9940119760479043,
+     "netPer100": 1.4970059880239521,
+     "costPerAnswer": 0.0028794639221556883,
+     "costPerNetError": 0.19234818999999997,
+     "reviewPer100": 37.724550898203596,
+     "secsPerAnswer": 84.10029940119759,
+     "recall": 0.776595744680851,
+     "falseAlarm": 0.35833333333333334
+    },
+    "C-E Frozen engine β=30 (equal budget)": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.7335329341317365,
+     "errorReductionPts": 1.4970059880239521,
+     "errorReductionRel": 0.05319148936170213,
+     "fixesPer100": 2.694610778443114,
+     "breaksPer100": 1.1976047904191616,
+     "netPer100": 1.4970059880239521,
+     "costPerAnswer": 0.0005326263173652693,
+     "costPerNetError": 0.03557943799999999,
+     "reviewPer100": 16.766467065868262,
+     "secsPerAnswer": 13.29071856287425,
+     "recall": 0.5106382978723404,
+     "falseAlarm": 0.0875
+    },
+    "C-S Escalation gemma -> gpt-oss-120b": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.7514970059880239,
+     "errorReductionPts": 3.2934131736526946,
+     "errorReductionRel": 0.11702127659574468,
+     "fixesPer100": 5.9880239520958085,
+     "breaksPer100": 2.694610778443114,
+     "netPer100": 3.2934131736526946,
+     "costPerAnswer": 0.0017806323353293408,
+     "costPerNetError": 0.05406647272727271,
+     "reviewPer100": 23.652694610778443,
+     "secsPerAnswer": 34.411676646706596,
+     "recall": 0.851063829787234,
+     "falseAlarm": 0.23333333333333334
+    },
+    "B1a Program checker, flag only": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.718562874251497,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.0026976934431137732,
+     "costPerNetError": null,
+     "reviewPer100": 31.437125748502993,
+     "secsPerAnswer": 7.2176646706586824,
+     "recall": 0.574468085106383,
+     "falseAlarm": 0.2125
+    },
+    "B1b Program checker, replace on disagreement": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.6287425149700598,
+     "errorReductionPts": -8.982035928143713,
+     "errorReductionRel": -0.3191489361702128,
+     "fixesPer100": 6.287425149700598,
+     "breaksPer100": 15.269461077844312,
+     "netPer100": -8.982035928143713,
+     "costPerAnswer": 0.0026976934431137732,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 7.2176646706586824,
+     "recall": 0.574468085106383,
+     "falseAlarm": 0.2125
+    },
+    "B1c Program checker, replace only if gpt-oss-120b gives the same alternative": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.7455089820359282,
+     "errorReductionPts": 2.694610778443114,
+     "errorReductionRel": 0.09574468085106383,
+     "fixesPer100": 5.389221556886228,
+     "breaksPer100": 2.694610778443114,
+     "netPer100": 2.694610778443114,
+     "costPerAnswer": 0.0051386452694610766,
+     "costPerNetError": 0.1907008355555555,
+     "reviewPer100": 19.760479041916167,
+     "secsPerAnswer": 8.776347305389223,
+     "recall": 0.574468085106383,
+     "falseAlarm": 0.2125
+    },
+    "B2 Full panel, majority": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.7245508982035929,
+     "errorReductionPts": 0.5988023952095808,
+     "errorReductionRel": 0.02127659574468085,
+     "fixesPer100": 8.682634730538922,
+     "breaksPer100": 8.083832335329342,
+     "netPer100": 0.5988023952095808,
+     "costPerAnswer": 0.00945773377245509,
+     "costPerNetError": 1.5794415400000001,
+     "reviewPer100": 70.95808383233533,
+     "secsPerAnswer": 107.79401197604787,
+     "recall": 1,
+     "falseAlarm": 0.8833333333333333
+    },
+    "B3 Self-check, gemma breaks ties": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.7455089820359282,
+     "errorReductionPts": 2.694610778443114,
+     "errorReductionRel": 0.09574468085106383,
+     "fixesPer100": 2.9940119760479043,
+     "breaksPer100": 0.2994011976047904,
+     "netPer100": 2.694610778443114,
+     "costPerAnswer": 0.012045975149700596,
+     "costPerNetError": 0.4470395222222221,
+     "reviewPer100": 10.179640718562874,
+     "secsPerAnswer": 19.51107784431139,
+     "recall": 0.44680851063829785,
+     "falseAlarm": 0.075
+    },
+    "B4a gpt-oss-120b, flag only": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.718562874251497,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.002440951826347305,
+     "costPerNetError": null,
+     "reviewPer100": 38.02395209580838,
+     "secsPerAnswer": 6.6485029940119755,
+     "recall": 0.7872340425531915,
+     "falseAlarm": 0.22083333333333333
+    },
+    "B4b gpt-oss-120b, replace on disagreement": {
+     "n": 334,
+     "accuracyBefore": 0.718562874251497,
+     "accuracyAfter": 0.6467065868263473,
+     "errorReductionPts": -7.18562874251497,
+     "errorReductionRel": -0.2553191489361702,
+     "fixesPer100": 8.682634730538922,
+     "breaksPer100": 15.868263473053892,
+     "netPer100": -7.18562874251497,
+     "costPerAnswer": 0.002440951826347305,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 6.6485029940119755,
+     "recall": 0.7872340425531915,
+     "falseAlarm": 0.22083333333333333
+    }
+   }
+  },
+  "omni": {
+   "items": 369,
+   "mistakes": 52,
+   "strategies": {
+    "B0 No check": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.8590785907859079,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 0,
+     "recall": 0,
+     "falseAlarm": 0
+    },
+    "C-E Frozen engine β=0": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.8455284552845528,
+     "errorReductionPts": -1.3550135501355014,
+     "errorReductionRel": -0.09615384615384616,
+     "fixesPer100": 1.897018970189702,
+     "breaksPer100": 3.252032520325203,
+     "netPer100": -1.3550135501355014,
+     "costPerAnswer": 0.003621624552845529,
+     "costPerNetError": null,
+     "reviewPer100": 24.661246612466126,
+     "secsPerAnswer": 86.03577235772357,
+     "recall": 0.6346153846153846,
+     "falseAlarm": 0.25236593059936907
+    },
+    "C-E Frozen engine β=30 (equal budget)": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.8536585365853658,
+     "errorReductionPts": -0.5420054200542005,
+     "errorReductionRel": -0.038461538461538464,
+     "fixesPer100": 0.5420054200542005,
+     "breaksPer100": 1.084010840108401,
+     "netPer100": -0.5420054200542005,
+     "costPerAnswer": 0.000535618780487805,
+     "costPerNetError": null,
+     "reviewPer100": 10.02710027100271,
+     "secsPerAnswer": 21.902710027100266,
+     "recall": 0.4423076923076923,
+     "falseAlarm": 0.06624605678233439
+    },
+    "C-S Escalation gemma -> gpt-oss-120b": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.8184281842818428,
+     "errorReductionPts": -4.065040650406504,
+     "errorReductionRel": -0.28846153846153844,
+     "fixesPer100": 2.168021680216802,
+     "breaksPer100": 6.233062330623306,
+     "netPer100": -4.065040650406504,
+     "costPerAnswer": 0.001912605392953929,
+     "costPerNetError": null,
+     "reviewPer100": 15.989159891598916,
+     "secsPerAnswer": 51.80406504065042,
+     "recall": 0.6538461538461539,
+     "falseAlarm": 0.21766561514195584
+    },
+    "B1a Program checker, flag only": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.8590785907859079,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.0024373322222222228,
+     "costPerNetError": null,
+     "reviewPer100": 23.035230352303522,
+     "secsPerAnswer": 8.677777777777782,
+     "recall": 0.46153846153846156,
+     "falseAlarm": 0.19242902208201892
+    },
+    "B1b Program checker, replace on disagreement": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.7235772357723578,
+     "errorReductionPts": -13.550135501355014,
+     "errorReductionRel": -0.9615384615384616,
+     "fixesPer100": 2.9810298102981028,
+     "breaksPer100": 16.531165311653115,
+     "netPer100": -13.550135501355014,
+     "costPerAnswer": 0.0024373322222222228,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 8.677777777777782,
+     "recall": 0.46153846153846156,
+     "falseAlarm": 0.19242902208201892
+    },
+    "B1c Program checker, replace only if gpt-oss-120b gives the same alternative": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.8265582655826558,
+     "errorReductionPts": -3.252032520325203,
+     "errorReductionRel": -0.23076923076923078,
+     "fixesPer100": 1.897018970189702,
+     "breaksPer100": 5.149051490514905,
+     "netPer100": -3.252032520325203,
+     "costPerAnswer": 0.0055765707588075865,
+     "costPerNetError": null,
+     "reviewPer100": 14.092140921409214,
+     "secsPerAnswer": 11.940108401084009,
+     "recall": 0.46153846153846156,
+     "falseAlarm": 0.19242902208201892
+    },
+    "B2 Full panel, majority": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.7967479674796748,
+     "errorReductionPts": -6.233062330623306,
+     "errorReductionRel": -0.4423076923076923,
+     "fixesPer100": 3.252032520325203,
+     "breaksPer100": 9.48509485094851,
+     "netPer100": -6.233062330623306,
+     "costPerAnswer": 0.010732192357723576,
+     "costPerNetError": null,
+     "reviewPer100": 56.639566395663955,
+     "secsPerAnswer": 124.69268292682928,
+     "recall": 0.9615384615384616,
+     "falseAlarm": 0.6845425867507886
+    },
+    "B3 Self-check, gemma breaks ties": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.8699186991869918,
+     "errorReductionPts": 1.084010840108401,
+     "errorReductionRel": 0.07692307692307693,
+     "fixesPer100": 1.6260162601626016,
+     "breaksPer100": 0.5420054200542005,
+     "netPer100": 1.084010840108401,
+     "costPerAnswer": 0.00722982953929539,
+     "costPerNetError": 0.6669517749999997,
+     "reviewPer100": 4.336043360433604,
+     "secsPerAnswer": 18.51897018970189,
+     "recall": 0.46153846153846156,
+     "falseAlarm": 0.031545741324921134
+    },
+    "B4a gpt-oss-120b, flag only": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.8590785907859079,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.0031392385365853668,
+     "costPerNetError": null,
+     "reviewPer100": 28.45528455284553,
+     "secsPerAnswer": 9.734959349593497,
+     "recall": 0.5961538461538461,
+     "falseAlarm": 0.2334384858044164
+    },
+    "B4b gpt-oss-120b, replace on disagreement": {
+     "n": 369,
+     "accuracyBefore": 0.8590785907859079,
+     "accuracyAfter": 0.6964769647696477,
+     "errorReductionPts": -16.260162601626018,
+     "errorReductionRel": -1.1538461538461537,
+     "fixesPer100": 3.794037940379404,
+     "breaksPer100": 20.05420054200542,
+     "netPer100": -16.260162601626018,
+     "costPerAnswer": 0.0031392385365853668,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 9.734959349593497,
+     "recall": 0.5961538461538461,
+     "falseAlarm": 0.2334384858044164
+    }
+   }
+  }
+ },
+ "byAnswerType": {
+  "word": {
+   "items": 129,
+   "mistakes": 42,
+   "strategies": {
+    "B0 No check": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.6744186046511628,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 0,
+     "recall": 0,
+     "falseAlarm": 0
+    },
+    "C-E Frozen engine β=0": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.6821705426356589,
+     "errorReductionPts": 0.7751937984496124,
+     "errorReductionRel": 0.023809523809523808,
+     "fixesPer100": 8.527131782945736,
+     "breaksPer100": 7.751937984496124,
+     "netPer100": 0.7751937984496124,
+     "costPerAnswer": 0.0032024920930232566,
+     "costPerNetError": 0.4131214800000001,
+     "reviewPer100": 29.45736434108527,
+     "secsPerAnswer": 111.93023255813952,
+     "recall": 0.7619047619047619,
+     "falseAlarm": 0.3103448275862069
+    },
+    "C-E Frozen engine β=30 (equal budget)": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.7209302325581395,
+     "errorReductionPts": 4.651162790697675,
+     "errorReductionRel": 0.14285714285714285,
+     "fixesPer100": 6.2015503875969,
+     "breaksPer100": 1.550387596899225,
+     "netPer100": 4.651162790697675,
+     "costPerAnswer": 0.0006165703875968991,
+     "costPerNetError": 0.01325626333333333,
+     "reviewPer100": 16.27906976744186,
+     "secsPerAnswer": 15.853488372093022,
+     "recall": 0.5476190476190477,
+     "falseAlarm": 0.09195402298850575
+    },
+    "C-S Escalation gemma -> gpt-oss-120b": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.689922480620155,
+     "errorReductionPts": 1.550387596899225,
+     "errorReductionRel": 0.047619047619047616,
+     "fixesPer100": 10.852713178294573,
+     "breaksPer100": 9.30232558139535,
+     "netPer100": 1.550387596899225,
+     "costPerAnswer": 0.0019467113178294573,
+     "costPerNetError": 0.12556288,
+     "reviewPer100": 13.953488372093023,
+     "secsPerAnswer": 34.23565891472869,
+     "recall": 0.7380952380952381,
+     "falseAlarm": 0.22988505747126436
+    },
+    "B1a Program checker, flag only": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.6744186046511628,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.0021575087596899228,
+     "costPerNetError": null,
+     "reviewPer100": 24.8062015503876,
+     "secsPerAnswer": 5.896124031007753,
+     "recall": 0.40476190476190477,
+     "falseAlarm": 0.1724137931034483
+    },
+    "B1b Program checker, replace on disagreement": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.627906976744186,
+     "errorReductionPts": -4.651162790697675,
+     "errorReductionRel": -0.14285714285714285,
+     "fixesPer100": 6.976744186046512,
+     "breaksPer100": 11.627906976744185,
+     "netPer100": -4.651162790697675,
+     "costPerAnswer": 0.0021575087596899228,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 5.896124031007753,
+     "recall": 0.40476190476190477,
+     "falseAlarm": 0.1724137931034483
+    },
+    "B1c Program checker, replace only if gpt-oss-120b gives the same alternative": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.6744186046511628,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 6.2015503875969,
+     "breaksPer100": 6.2015503875969,
+     "netPer100": 0,
+     "costPerAnswer": 0.004816288914728681,
+     "costPerNetError": null,
+     "reviewPer100": 10.852713178294573,
+     "secsPerAnswer": 8.365891472868217,
+     "recall": 0.40476190476190477,
+     "falseAlarm": 0.1724137931034483
+    },
+    "B2 Full panel, majority": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.6589147286821706,
+     "errorReductionPts": -1.550387596899225,
+     "errorReductionRel": -0.047619047619047616,
+     "fixesPer100": 9.30232558139535,
+     "breaksPer100": 10.852713178294573,
+     "netPer100": -1.550387596899225,
+     "costPerAnswer": 0.007960073720930234,
+     "costPerNetError": null,
+     "reviewPer100": 65.89147286821705,
+     "secsPerAnswer": 138.7217054263566,
+     "recall": 0.9523809523809523,
+     "falseAlarm": 0.8390804597701149
+    },
+    "B3 Self-check, gemma breaks ties": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.7131782945736433,
+     "errorReductionPts": 3.875968992248062,
+     "errorReductionRel": 0.11904761904761904,
+     "fixesPer100": 3.875968992248062,
+     "breaksPer100": 0,
+     "netPer100": 3.875968992248062,
+     "costPerAnswer": 0.007809382945736434,
+     "costPerNetError": 0.20148207999999998,
+     "reviewPer100": 4.651162790697675,
+     "secsPerAnswer": 15.274418604651164,
+     "recall": 0.2619047619047619,
+     "falseAlarm": 0.05747126436781609
+    },
+    "B4a gpt-oss-120b, flag only": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.6744186046511628,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.002658780155038759,
+     "costPerNetError": null,
+     "reviewPer100": 39.53488372093023,
+     "secsPerAnswer": 7.627131782945735,
+     "recall": 0.6666666666666666,
+     "falseAlarm": 0.26436781609195403
+    },
+    "B4b gpt-oss-120b, replace on disagreement": {
+     "n": 129,
+     "accuracyBefore": 0.6744186046511628,
+     "accuracyAfter": 0.6046511627906976,
+     "errorReductionPts": -6.976744186046512,
+     "errorReductionRel": -0.21428571428571427,
+     "fixesPer100": 10.852713178294573,
+     "breaksPer100": 17.829457364341085,
+     "netPer100": -6.976744186046512,
+     "costPerAnswer": 0.002658780155038759,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 7.627131782945735,
+     "recall": 0.6666666666666666,
+     "falseAlarm": 0.26436781609195403
+    }
+   }
+  },
+  "numeric": {
+   "items": 460,
+   "mistakes": 62,
+   "strategies": {
+    "B0 No check": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.8652173913043478,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 0,
+     "recall": 0,
+     "falseAlarm": 0
+    },
+    "C-E Frozen engine β=0": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.8673913043478261,
+     "errorReductionPts": 0.21739130434782608,
+     "errorReductionRel": 0.016129032258064516,
+     "fixesPer100": 2.391304347826087,
+     "breaksPer100": 2.1739130434782608,
+     "netPer100": 0.21739130434782608,
+     "costPerAnswer": 0.0034700293478260864,
+     "costPerNetError": 1.5962134999999997,
+     "reviewPer100": 27.608695652173914,
+     "secsPerAnswer": 74.8604347826087,
+     "recall": 0.7258064516129032,
+     "falseAlarm": 0.2663316582914573
+    },
+    "C-E Frozen engine β=30 (equal budget)": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.8608695652173913,
+     "errorReductionPts": -0.43478260869565216,
+     "errorReductionRel": -0.03225806451612903,
+     "fixesPer100": 0.43478260869565216,
+     "breaksPer100": 0.8695652173913043,
+     "netPer100": -0.43478260869565216,
+     "costPerAnswer": 0.0005541002173913043,
+     "costPerNetError": null,
+     "reviewPer100": 10.869565217391305,
+     "secsPerAnswer": 20.16826086956522,
+     "recall": 0.46774193548387094,
+     "falseAlarm": 0.07035175879396985
+    },
+    "C-S Escalation gemma -> gpt-oss-120b": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.8456521739130435,
+     "errorReductionPts": -1.9565217391304348,
+     "errorReductionRel": -0.14516129032258066,
+     "fixesPer100": 2.1739130434782608,
+     "breaksPer100": 4.130434782608695,
+     "netPer100": -1.9565217391304348,
+     "costPerAnswer": 0.0019344021304347821,
+     "costPerNetError": null,
+     "reviewPer100": 18.695652173913043,
+     "secsPerAnswer": 47.949130434782624,
+     "recall": 0.7741935483870968,
+     "falseAlarm": 0.2236180904522613
+    },
+    "B1a Program checker, flag only": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.8652173913043478,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.002819579739130433,
+     "costPerNetError": null,
+     "reviewPer100": 25.217391304347824,
+     "secsPerAnswer": 9.143695652173918,
+     "recall": 0.6612903225806451,
+     "falseAlarm": 0.1884422110552764
+    },
+    "B1b Program checker, replace on disagreement": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.7456521739130435,
+     "errorReductionPts": -11.956521739130435,
+     "errorReductionRel": -0.8870967741935484,
+     "fixesPer100": 4.3478260869565215,
+     "breaksPer100": 16.304347826086957,
+     "netPer100": -11.956521739130435,
+     "costPerAnswer": 0.002819579739130433,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 9.143695652173918,
+     "recall": 0.6612903225806451,
+     "falseAlarm": 0.1884422110552764
+    },
+    "B1c Program checker, replace only if gpt-oss-120b gives the same alternative": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.8652173913043478,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 3.260869565217391,
+     "breaksPer100": 3.260869565217391,
+     "netPer100": 0,
+     "costPerAnswer": 0.005922149934782608,
+     "costPerNetError": null,
+     "reviewPer100": 17.17391304347826,
+     "secsPerAnswer": 11.961956521739127,
+     "recall": 0.6612903225806451,
+     "falseAlarm": 0.1884422110552764
+    },
+    "B2 Full panel, majority": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.8282608695652174,
+     "errorReductionPts": -3.6956521739130435,
+     "errorReductionRel": -0.27419354838709675,
+     "fixesPer100": 4.130434782608695,
+     "breaksPer100": 7.826086956521739,
+     "netPer100": -3.6956521739130435,
+     "costPerAnswer": 0.011375291978260876,
+     "costPerNetError": null,
+     "reviewPer100": 64.34782608695652,
+     "secsPerAnswer": 110.51804347826082,
+     "recall": 1,
+     "falseAlarm": 0.7587939698492462
+    },
+    "B3 Self-check, gemma breaks ties": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.8782608695652174,
+     "errorReductionPts": 1.3043478260869565,
+     "errorReductionRel": 0.0967741935483871,
+     "fixesPer100": 1.7391304347826086,
+     "breaksPer100": 0.43478260869565216,
+     "netPer100": 1.3043478260869565,
+     "costPerAnswer": 0.009363639999999996,
+     "costPerNetError": 0.7178790666666663,
+     "reviewPer100": 6.521739130434782,
+     "secsPerAnswer": 20.07065217391304,
+     "recall": 0.5967741935483871,
+     "falseAlarm": 0.04271356783919598
+    },
+    "B4a gpt-oss-120b, flag only": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.8652173913043478,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.0031025701956521753,
+     "costPerNetError": null,
+     "reviewPer100": 27.82608695652174,
+     "secsPerAnswer": 9.260434782608694,
+     "recall": 0.7096774193548387,
+     "falseAlarm": 0.21105527638190955
+    },
+    "B4b gpt-oss-120b, replace on disagreement": {
+     "n": 460,
+     "accuracyBefore": 0.8652173913043478,
+     "accuracyAfter": 0.7260869565217392,
+     "errorReductionPts": -13.91304347826087,
+     "errorReductionRel": -1.032258064516129,
+     "fixesPer100": 4.3478260869565215,
+     "breaksPer100": 18.26086956521739,
+     "netPer100": -13.91304347826087,
+     "costPerAnswer": 0.0031025701956521753,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 9.260434782608694,
+     "recall": 0.7096774193548387,
+     "falseAlarm": 0.21105527638190955
+    }
+   }
+  },
+  "letter": {
+   "items": 114,
+   "mistakes": 42,
+   "strategies": {
+    "B0 No check": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.631578947368421,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 0,
+     "recall": 0,
+     "falseAlarm": 0
+    },
+    "C-E Frozen engine β=0": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.6140350877192983,
+     "errorReductionPts": -1.7543859649122806,
+     "errorReductionRel": -0.047619047619047616,
+     "fixesPer100": 0,
+     "breaksPer100": 1.7543859649122806,
+     "netPer100": -1.7543859649122806,
+     "costPerAnswer": 0.002533205526315789,
+     "costPerNetError": null,
+     "reviewPer100": 45.6140350877193,
+     "secsPerAnswer": 96.15701754385965,
+     "recall": 0.6904761904761905,
+     "falseAlarm": 0.4583333333333333
+    },
+    "C-E Frozen engine β=30 (equal budget)": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.6228070175438596,
+     "errorReductionPts": -0.8771929824561403,
+     "errorReductionRel": -0.023809523809523808,
+     "fixesPer100": 0.8771929824561403,
+     "breaksPer100": 1.7543859649122806,
+     "netPer100": -0.8771929824561403,
+     "costPerAnswer": 0.0003606740350877193,
+     "costPerNetError": null,
+     "reviewPer100": 19.29824561403509,
+     "secsPerAnswer": 10.514912280701754,
+     "recall": 0.4523809523809524,
+     "falseAlarm": 0.08333333333333333
+    },
+    "C-S Escalation gemma -> gpt-oss-120b": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.6578947368421053,
+     "errorReductionPts": 2.6315789473684212,
+     "errorReductionRel": 0.07142857142857142,
+     "fixesPer100": 3.508771929824561,
+     "breaksPer100": 0.8771929824561403,
+     "netPer100": 2.6315789473684212,
+     "costPerAnswer": 0.0013994021929824559,
+     "costPerNetError": 0.053177283333333325,
+     "reviewPer100": 29.82456140350877,
+     "secsPerAnswer": 36.28245614035087,
+     "recall": 0.8333333333333334,
+     "falseAlarm": 0.2222222222222222
+    },
+    "B1a Program checker, flag only": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.631578947368421,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.001974385,
+     "costPerNetError": null,
+     "reviewPer100": 36.8421052631579,
+     "secsPerAnswer": 5.667543859649124,
+     "recall": 0.47619047619047616,
+     "falseAlarm": 0.3055555555555556
+    },
+    "B1b Program checker, replace on disagreement": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.4649122807017544,
+     "errorReductionPts": -16.666666666666668,
+     "errorReductionRel": -0.4523809523809524,
+     "fixesPer100": 2.6315789473684212,
+     "breaksPer100": 19.29824561403509,
+     "netPer100": -16.666666666666668,
+     "costPerAnswer": 0.001974385,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 5.667543859649124,
+     "recall": 0.47619047619047616,
+     "falseAlarm": 0.3055555555555556
+    },
+    "B1c Program checker, replace only if gpt-oss-120b gives the same alternative": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.6052631578947368,
+     "errorReductionPts": -2.6315789473684212,
+     "errorReductionRel": -0.07142857142857142,
+     "fixesPer100": 1.7543859649122806,
+     "breaksPer100": 4.385964912280702,
+     "netPer100": -2.6315789473684212,
+     "costPerAnswer": 0.0037594025438596507,
+     "costPerNetError": null,
+     "reviewPer100": 21.92982456140351,
+     "secsPerAnswer": 6.627192982456141,
+     "recall": 0.47619047619047616,
+     "falseAlarm": 0.3055555555555556
+    },
+    "B2 Full panel, majority": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.6140350877192983,
+     "errorReductionPts": -1.7543859649122806,
+     "errorReductionRel": -0.047619047619047616,
+     "fixesPer100": 8.771929824561404,
+     "breaksPer100": 10.526315789473685,
+     "netPer100": -1.7543859649122806,
+     "costPerAnswer": 0.00754016,
+     "costPerNetError": null,
+     "reviewPer100": 57.01754385964912,
+     "secsPerAnswer": 116.50350877192986,
+     "recall": 1,
+     "falseAlarm": 0.75
+    },
+    "B3 Self-check, gemma breaks ties": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.6491228070175439,
+     "errorReductionPts": 1.7543859649122806,
+     "errorReductionRel": 0.047619047619047616,
+     "fixesPer100": 2.6315789473684212,
+     "breaksPer100": 0.8771929824561403,
+     "netPer100": 1.7543859649122806,
+     "costPerAnswer": 0.012074368421052634,
+     "costPerNetError": 0.6882390000000002,
+     "reviewPer100": 12.280701754385966,
+     "secsPerAnswer": 18.835964912280694,
+     "recall": 0.42857142857142855,
+     "falseAlarm": 0.08333333333333333
+    },
+    "B4a gpt-oss-120b, flag only": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.631578947368421,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.0017850175438596492,
+     "costPerNetError": null,
+     "reviewPer100": 46.49122807017544,
+     "secsPerAnswer": 4.992105263157895,
+     "recall": 0.7857142857142857,
+     "falseAlarm": 0.2777777777777778
+    },
+    "B4b gpt-oss-120b, replace on disagreement": {
+     "n": 114,
+     "accuracyBefore": 0.631578947368421,
+     "accuracyAfter": 0.5350877192982456,
+     "errorReductionPts": -9.649122807017545,
+     "errorReductionRel": -0.2619047619047619,
+     "fixesPer100": 7.894736842105263,
+     "breaksPer100": 17.54385964912281,
+     "netPer100": -9.649122807017545,
+     "costPerAnswer": 0.0017850175438596492,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 4.992105263157895,
+     "recall": 0.7857142857142857,
+     "falseAlarm": 0.2777777777777778
+    }
+   }
+  }
+ }
+}

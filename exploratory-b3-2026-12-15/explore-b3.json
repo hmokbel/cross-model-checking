@@ -1,0 +1,2410 @@
+{
+ "made_at": "2026-12-15T05:54:27.446Z",
+ "exploratory": true,
+ "frozenAnalysisSha256": "309c69e298b011a0248bc7a3472a2e923e31926acd5017b1fe2e5da4a512fc31",
+ "reproduction": {
+  "pass1": {
+   "net": 1.8492176386913228,
+   "ci": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "matches": true
+  },
+  "pass2": {
+   "net": 2.5604551920341394,
+   "ci": [
+    1.4450867052023122,
+    3.8793103448275863
+   ],
+   "matches": true
+  },
+  "atEngineBudget": {
+   "net": 1.7069701280227596,
+   "ci": [
+    0.5610098176718092,
+    2.881844380403458
+   ],
+   "cost": 0.0032441059743954464,
+   "matches": true
+  }
+ },
+ "decomposition": {
+  "rules": {
+   "Keep the first answer (no check)": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.7923186344238976,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 0,
+     "recall": 0,
+     "falseAlarm": 0,
+     "netPer100CI": [
+      0,
+      0
+     ],
+     "breaksPer100CI": [
+      0,
+      0
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "errorReductionPtsCI": [
+      0,
+      0
+     ]
+    },
+    "pass2Net": 0,
+    "pass2NetCI": [
+     0,
+     0
+    ],
+    "b3MinusThis": {
+     "est": 1.8492176386913228,
+     "ci": [
+      0.5633802816901409,
+      3.160919540229885
+     ]
+    }
+   },
+   "Flag disagreements only (never replace)": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.7923186344238976,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 0,
+     "breaksPer100": 0,
+     "netPer100": 0,
+     "costPerAnswer": 0.00935928990042674,
+     "costPerNetError": null,
+     "reviewPer100": 13.37126600284495,
+     "secsPerAnswer": 13.47339971550498,
+     "recall": 0.4520547945205479,
+     "falseAlarm": 0.05026929982046679,
+     "netPer100CI": [
+      0,
+      0
+     ],
+     "breaksPer100CI": [
+      0,
+      0
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "errorReductionPtsCI": [
+      0,
+      0
+     ]
+    },
+    "pass2Net": 0,
+    "pass2NetCI": [
+     0,
+     0
+    ],
+    "b3MinusThis": {
+     "est": 1.8492176386913228,
+     "ci": [
+      0.5633802816901409,
+      3.160919540229885
+     ]
+    }
+   },
+   "Always take the second answer": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.7923186344238976,
+     "errorReductionPts": 0,
+     "errorReductionRel": 0,
+     "fixesPer100": 3.9829302987197726,
+     "breaksPer100": 3.9829302987197726,
+     "netPer100": 0,
+     "costPerAnswer": 0.00935928990042674,
+     "costPerNetError": null,
+     "reviewPer100": 0,
+     "secsPerAnswer": 13.47339971550498,
+     "recall": 0.4520547945205479,
+     "falseAlarm": 0.05026929982046679,
+     "netPer100CI": [
+      0,
+      0
+     ],
+     "breaksPer100CI": [
+      2.5787965616045847,
+      5.578800557880056
+     ],
+     "costPerNetErrorCI": [
+      null,
+      null
+     ],
+     "errorReductionPtsCI": [
+      0,
+      0
+     ]
+    },
+    "pass2Net": 0,
+    "pass2NetCI": [
+     0,
+     0
+    ],
+    "b3MinusThis": {
+     "est": 1.8492176386913228,
+     "ci": [
+      0.5633802816901409,
+      3.160919540229885
+     ]
+    }
+   },
+   "Higher stated confidence wins (no extra model)": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.8036984352773826,
+     "errorReductionPts": 1.1379800853485065,
+     "errorReductionRel": 0.0547945205479452,
+     "fixesPer100": 2.1337126600284493,
+     "breaksPer100": 0.9957325746799431,
+     "netPer100": 1.1379800853485065,
+     "costPerAnswer": 0.00935928990042674,
+     "costPerNetError": 0.8224475999999997,
+     "reviewPer100": 0,
+     "secsPerAnswer": 13.47339971550498,
+     "recall": 0.4520547945205479,
+     "falseAlarm": 0.05026929982046679,
+     "netPer100CI": [
+      -0.14326647564469913,
+      2.511078286558346
+     ],
+     "breaksPer100CI": [
+      0.29027576197387517,
+      1.7751479289940828
+     ],
+     "costPerNetErrorCI": [
+      0.3735404666666666,
+      null
+     ],
+     "errorReductionPtsCI": [
+      -0.14326647564469913,
+      2.511078286558346
+     ]
+    },
+    "pass2Net": 1.1379800853485065,
+    "pass2NetCI": [
+     -0.14326647564469913,
+     2.511078286558346
+    ],
+    "b3MinusThis": {
+     "est": 0.7112375533428164,
+     "ci": [
+      -1.2640449438202248,
+      2.582496413199426
+     ]
+    }
+   },
+   "Gemma breaks the tie (B3)": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.8108108108108107,
+     "errorReductionPts": 1.8492176386913228,
+     "errorReductionRel": 0.08904109589041095,
+     "fixesPer100": 2.275960170697013,
+     "breaksPer100": 0.4267425320056899,
+     "netPer100": 1.8492176386913228,
+     "costPerAnswer": 0.00951801251778093,
+     "costPerNetError": 0.5147048307692303,
+     "reviewPer100": 7.112375533428165,
+     "secsPerAnswer": 18.990327169274536,
+     "recall": 0.4520547945205479,
+     "falseAlarm": 0.05026929982046679,
+     "netPer100CI": [
+      0.5633802816901409,
+      3.160919540229885
+     ],
+     "breaksPer100CI": [
+      0,
+      1.2465373961218837
+     ],
+     "costPerNetErrorCI": [
+      0.30215421000000003,
+      1.598896949999999
+     ],
+     "errorReductionPtsCI": [
+      0.5633802816901409,
+      3.160919540229885
+     ]
+    },
+    "pass2Net": 2.5604551920341394,
+    "pass2NetCI": [
+     1.4450867052023122,
+     3.8793103448275863
+    ],
+    "b3MinusThis": null
+   },
+   "gpt-oss-120b breaks the tie": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.8079658605974396,
+     "errorReductionPts": 1.5647226173541964,
+     "errorReductionRel": 0.07534246575342465,
+     "fixesPer100": 1.7069701280227596,
+     "breaksPer100": 0.1422475106685633,
+     "netPer100": 1.5647226173541964,
+     "costPerAnswer": 0.009836983698435274,
+     "costPerNetError": 0.6286726854545452,
+     "reviewPer100": 8.819345661450924,
+     "secsPerAnswer": 14.815931721194877,
+     "recall": 0.4520547945205479,
+     "falseAlarm": 0.05026929982046679,
+     "netPer100CI": [
+      0.5714285714285714,
+      2.7417027417027415
+     ],
+     "breaksPer100CI": [
+      0,
+      0.43859649122807015
+     ],
+     "costPerNetErrorCI": [
+      0.3643000500000001,
+      1.7170248999999989
+     ],
+     "errorReductionPtsCI": [
+      0.5714285714285714,
+      2.7417027417027415
+     ]
+    },
+    "pass2Net": 1.422475106685633,
+    "pass2NetCI": [
+     0.4291845493562232,
+     2.575107296137339
+    ],
+    "b3MinusThis": {
+     "est": 0.28449502133712645,
+     "ci": [
+      -1.517241379310345,
+      1.7191977077363898
+     ]
+    }
+   },
+   "Program checker breaks the tie": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.8108108108108107,
+     "errorReductionPts": 1.8492176386913228,
+     "errorReductionRel": 0.08904109589041095,
+     "fixesPer100": 1.8492176386913228,
+     "breaksPer100": 0,
+     "netPer100": 1.8492176386913228,
+     "costPerAnswer": 0.009751578492176382,
+     "costPerNetError": 0.5273353599999997,
+     "reviewPer100": 8.534850640113797,
+     "secsPerAnswer": 14.689900426742533,
+     "recall": 0.4520547945205479,
+     "falseAlarm": 0.05026929982046679,
+     "netPer100CI": [
+      0.851063829787234,
+      3.0726256983240225
+     ],
+     "breaksPer100CI": [
+      0,
+      0
+     ],
+     "costPerNetErrorCI": [
+      0.32037110479999975,
+      1.0955336033333334
+     ],
+     "errorReductionPtsCI": [
+      0.851063829787234,
+      3.0726256983240225
+     ]
+    },
+    "pass2Net": 1.9914651493598863,
+    "pass2NetCI": [
+     0.9749303621169917,
+     3.271692745376956
+    ],
+    "b3MinusThis": {
+     "est": 0,
+     "ci": [
+      -1.8131101813110182,
+      1.3452914798206277
+     ]
+    }
+   },
+   "Majority of the 6 open checkers breaks the tie": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.8221906116642959,
+     "errorReductionPts": 2.987197724039829,
+     "errorReductionRel": 0.14383561643835616,
+     "fixesPer100": 3.1294452347083928,
+     "breaksPer100": 0.1422475106685633,
+     "netPer100": 2.987197724039829,
+     "costPerAnswer": 0.010909302105263157,
+     "costPerNetError": 0.36520187523809516,
+     "reviewPer100": 5.120910384068279,
+     "secsPerAnswer": 27.555049786628718,
+     "recall": 0.4520547945205479,
+     "falseAlarm": 0.05026929982046679,
+     "netPer100CI": [
+      1.7069701280227596,
+      4.486251808972503
+     ],
+     "breaksPer100CI": [
+      0,
+      0.43859649122807015
+     ],
+     "costPerNetErrorCI": [
+      0.24898414857142864,
+      0.6135362083333332
+     ],
+     "errorReductionPtsCI": [
+      1.7069701280227596,
+      4.486251808972503
+     ]
+    },
+    "pass2Net": 2.844950213371266,
+    "pass2NetCI": [
+     1.5691868758915835,
+     4.322766570605188
+    ],
+    "b3MinusThis": {
+     "est": -1.1379800853485063,
+     "ci": [
+      -2.924791086350975,
+      0.1428571428571428
+     ]
+    }
+   },
+   "The other Claude model breaks the tie": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.8122332859174964,
+     "errorReductionPts": 1.9914651493598863,
+     "errorReductionRel": 0.0958904109589041,
+     "fixesPer100": 2.5604551920341394,
+     "breaksPer100": 0.5689900426742532,
+     "netPer100": 1.9914651493598863,
+     "costPerAnswer": 0.010788050924608819,
+     "costPerNetError": 0.5417142714285713,
+     "reviewPer100": 6.401137980085348,
+     "secsPerAnswer": 14.96813655761024,
+     "recall": 0.4520547945205479,
+     "falseAlarm": 0.05026929982046679,
+     "netPer100CI": [
+      0.8784773060029283,
+      3.1724137931034484
+     ],
+     "breaksPer100CI": [
+      0,
+      1.4326647564469914
+     ],
+     "costPerNetErrorCI": [
+      0.34668854090909074,
+      1.1419560500000003
+     ],
+     "errorReductionPtsCI": [
+      0.8784773060029283,
+      3.1724137931034484
+     ]
+    },
+    "pass2Net": 1.9914651493598863,
+    "pass2NetCI": [
+     0.8784773060029283,
+     3.1724137931034484
+    ],
+    "b3MinusThis": {
+     "est": -0.14224751066856345,
+     "ci": [
+      -1.4184397163120568,
+      1.1510791366906474
+     ]
+    }
+   },
+   "Oracle: always pick the right one (upper bound)": {
+    "pass1": {
+     "n": 703,
+     "accuracyBefore": 0.7923186344238976,
+     "accuracyAfter": 0.8321479374110953,
+     "errorReductionPts": 3.9829302987197726,
+     "errorReductionRel": 0.1917808219178082,
+     "fixesPer100": 3.9829302987197726,
+     "breaksPer100": 0,
+     "netPer100": 3.9829302987197726,
+     "costPerAnswer": 0.00935928990042674,
+     "costPerNetError": 0.2349850285714285,
+     "reviewPer100": 0,
+     "secsPerAnswer": 13.47339971550498,
+     "recall": 0.4520547945205479,
+     "falseAlarm": 0.05026929982046679,
+     "netPer100CI": [
+      2.5787965616045847,
+      5.578800557880056
+     ],
+     "breaksPer100CI": [
+      0,
+      0
+     ],
+     "costPerNetErrorCI": [
+      0.16852282195121962,
+      0.36282761111111106
+     ],
+     "errorReductionPtsCI": [
+      2.5787965616045847,
+      5.578800557880056
+     ]
+    },
+    "pass2Net": 3.9829302987197726,
+    "pass2NetCI": [
+     2.5787965616045847,
+     5.578800557880056
+    ],
+    "b3MinusThis": {
+     "est": -2.1337126600284497,
+     "ci": [
+      -4.0787623066104075,
+      -0.723589001447178
+     ]
+    }
+   }
+  },
+  "coinFlip": {
+   "netPer100": 0,
+   "netPer100CI": [
+    0,
+    0
+   ],
+   "fixesPer100": 1.9914651493598863,
+   "breaksPer100": 1.9914651493598863,
+   "costPerAnswer": 0.00935928990042674,
+   "b3MinusThis": {
+    "est": 1.8492176386913228,
+    "ci": [
+     0.5633802816901409,
+     3.160919540229885
+    ]
+   }
+  },
+  "disagreements": {
+   "items": 703,
+   "disagreements": 94,
+   "classes": {
+    "both wrong": 38,
+    "first wrong, second right": 28,
+    "first right, second wrong": 28
+   },
+   "oneRightOneWrong": 56,
+   "judges": {
+    "Gemma": {
+     "picked the right answer": 32,
+     "picked the wrong answer": 6,
+     "no decision (neither, tie or no answer)": 18
+    },
+    "gpt-oss-120b": {
+     "picked the right answer": 24,
+     "picked the wrong answer": 2,
+     "no decision (neither, tie or no answer)": 30
+    },
+    "Stated confidence": {
+     "picked the right answer": 30,
+     "picked the wrong answer": 14,
+     "no decision (neither, tie or no answer)": 12
+    }
+   },
+   "wrongAnswers": 146,
+   "wrongInsideDisagreement": 66,
+   "wrongSameWrongTwice": 74,
+   "wrongOtherUnreadable": 6
+  }
+ },
+ "thresholds": [
+  {
+   "threshold": 50,
+   "checkedShare": 0.08677098150782361,
+   "mistakesInChecked": 42,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7951635846372689,
+   "errorReductionPts": 0.2844950213371266,
+   "errorReductionRel": 0.0136986301369863,
+   "fixesPer100": 0.2844950213371266,
+   "breaksPer100": 0,
+   "netPer100": 0.2844950213371266,
+   "costPerAnswer": 0.00042590938833570407,
+   "costPerNetError": 0.14970714999999998,
+   "reviewPer100": 1.9914651493598863,
+   "secsPerAnswer": 2.012660028449502,
+   "recall": 0.13013698630136986,
+   "falseAlarm": 0.0017953321364452424,
+   "netPer100CI": [
+    0,
+    0.7163323782234957
+   ],
+   "breaksPer100CI": [
+    0,
+    0
+   ],
+   "costPerNetErrorCI": [
+    0.04836372000000001,
+    null
+   ],
+   "errorReductionPtsCI": [
+    0,
+    0.7163323782234957
+   ],
+   "pass2Net": 0.5689900426742532,
+   "pass2NetCI": [
+    0.13966480446927373,
+    1.146131805157593
+   ],
+   "confidenceTiebreakNet": 0.7112375533428165,
+   "confidenceTiebreakNetCI": [
+    0.14265335235378032,
+    1.4124293785310735
+   ],
+   "minusFullB3CI": [
+    -2.849002849002849,
+    -0.28776978417266186
+   ],
+   "addedSecsPerCheckedAnswer": 23.195081967213117,
+   "addedSecsP90Checked": 56.1
+  },
+  {
+   "threshold": 60,
+   "checkedShare": 0.11095305832147938,
+   "mistakesInChecked": 50,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7951635846372689,
+   "errorReductionPts": 0.2844950213371266,
+   "errorReductionRel": 0.0136986301369863,
+   "fixesPer100": 0.4267425320056899,
+   "breaksPer100": 0.1422475106685633,
+   "netPer100": 0.2844950213371266,
+   "costPerAnswer": 0.000535291322901849,
+   "costPerNetError": 0.18815489999999996,
+   "reviewPer100": 2.5604551920341394,
+   "secsPerAnswer": 2.3588904694167847,
+   "recall": 0.15753424657534246,
+   "falseAlarm": 0.005385996409335727,
+   "netPer100CI": [
+    -0.2805049088359046,
+    0.8658008658008658
+   ],
+   "breaksPer100CI": [
+    0,
+    0.554016620498615
+   ],
+   "costPerNetErrorCI": [
+    0.05151617999999999,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -0.2805049088359046,
+    0.8658008658008658
+   ],
+   "pass2Net": 0.7112375533428165,
+   "pass2NetCI": [
+    0.14245014245014245,
+    1.4104372355430184
+   ],
+   "confidenceTiebreakNet": 0.7112375533428165,
+   "confidenceTiebreakNetCI": [
+    0,
+    1.4577259475218658
+   ],
+   "minusFullB3CI": [
+    -2.7027027027027026,
+    -0.5571030640668524
+   ],
+   "addedSecsPerCheckedAnswer": 21.26025641025641,
+   "addedSecsP90Checked": 56.1
+  },
+  {
+   "threshold": 70,
+   "checkedShare": 0.1934566145092461,
+   "mistakesInChecked": 69,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.7994310099573257,
+   "errorReductionPts": 0.7112375533428165,
+   "errorReductionRel": 0.03424657534246575,
+   "fixesPer100": 0.9957325746799431,
+   "breaksPer100": 0.2844950213371266,
+   "netPer100": 0.7112375533428165,
+   "costPerAnswer": 0.00140459559032717,
+   "costPerNetError": 0.1974861400000001,
+   "reviewPer100": 2.987197724039829,
+   "secsPerAnswer": 4.895021337126603,
+   "recall": 0.22602739726027396,
+   "falseAlarm": 0.008976660682226212,
+   "netPer100CI": [
+    -0.2812939521800281,
+    1.585014409221902
+   ],
+   "breaksPer100CI": [
+    0,
+    1.10803324099723
+   ],
+   "costPerNetErrorCI": [
+    0.07676904000000002,
+    null
+   ],
+   "errorReductionPtsCI": [
+    -0.2812939521800281,
+    1.585014409221902
+   ],
+   "pass2Net": 1.2802275960170697,
+   "pass2NetCI": [
+    0.4411764705882353,
+    2.2889842632331905
+   ],
+   "confidenceTiebreakNet": 1.1379800853485065,
+   "confidenceTiebreakNetCI": [
+    0.4143646408839779,
+    2.1216407355021216
+   ],
+   "minusFullB3CI": [
+    -2.0319303338171264,
+    -0.28776978417266186
+   ],
+   "addedSecsPerCheckedAnswer": 25.302941176470586,
+   "addedSecsP90Checked": 54.199999999999996
+  },
+  {
+   "threshold": 75,
+   "checkedShare": 0.283072546230441,
+   "mistakesInChecked": 87,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.802275960170697,
+   "errorReductionPts": 0.9957325746799431,
+   "errorReductionRel": 0.04794520547945205,
+   "fixesPer100": 1.2802275960170697,
+   "breaksPer100": 0.2844950213371266,
+   "netPer100": 0.9957325746799431,
+   "costPerAnswer": 0.001979492318634424,
+   "costPerNetError": 0.19879758571428577,
+   "reviewPer100": 3.840682788051209,
+   "secsPerAnswer": 6.788193456614511,
+   "recall": 0.2876712328767123,
+   "falseAlarm": 0.017953321364452424,
+   "netPer100CI": [
+    0,
+    1.9914651493598863
+   ],
+   "breaksPer100CI": [
+    0,
+    1.10803324099723
+   ],
+   "costPerNetErrorCI": [
+    0.0891646923076923,
+    null
+   ],
+   "errorReductionPtsCI": [
+    0,
+    1.9914651493598863
+   ],
+   "pass2Net": 1.7069701280227596,
+   "pass2NetCI": [
+    0.8344923504867872,
+    2.828854314002829
+   ],
+   "confidenceTiebreakNet": 0.9957325746799431,
+   "confidenceTiebreakNetCI": [
+    -0.1402524544179523,
+    2.158273381294964
+   ],
+   "minusFullB3CI": [
+    -1.7167381974248925,
+    -0.1398601398601399
+   ],
+   "addedSecsPerCheckedAnswer": 23.98040201005025,
+   "addedSecsP90Checked": 58.199999999999996
+  },
+  {
+   "threshold": 80,
+   "checkedShare": 0.29445234708392604,
+   "mistakesInChecked": 89,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.8036984352773826,
+   "errorReductionPts": 1.1379800853485065,
+   "errorReductionRel": 0.0547945205479452,
+   "fixesPer100": 1.422475106685633,
+   "breaksPer100": 0.2844950213371266,
+   "netPer100": 1.1379800853485065,
+   "costPerAnswer": 0.00219792332859175,
+   "costPerNetError": 0.1931425125,
+   "reviewPer100": 3.9829302987197726,
+   "secsPerAnswer": 7.077382645803702,
+   "recall": 0.2945205479452055,
+   "falseAlarm": 0.019748653500897665,
+   "netPer100CI": [
+    0,
+    2.1645021645021645
+   ],
+   "breaksPer100CI": [
+    0,
+    1.10803324099723
+   ],
+   "costPerNetErrorCI": [
+    0.09073470714285718,
+    null
+   ],
+   "errorReductionPtsCI": [
+    0,
+    2.1645021645021645
+   ],
+   "pass2Net": 1.7069701280227596,
+   "pass2NetCI": [
+    0.8344923504867872,
+    2.828854314002829
+   ],
+   "confidenceTiebreakNet": 0.9957325746799431,
+   "confidenceTiebreakNetCI": [
+    -0.1402524544179523,
+    2.158273381294964
+   ],
+   "minusFullB3CI": [
+    -1.5384615384615383,
+    0
+   ],
+   "addedSecsPerCheckedAnswer": 24.035748792270528,
+   "addedSecsP90Checked": 58.5
+  },
+  {
+   "threshold": 85,
+   "checkedShare": 0.4822190611664296,
+   "mistakesInChecked": 121,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.8093883357041252,
+   "errorReductionPts": 1.7069701280227596,
+   "errorReductionRel": 0.0821917808219178,
+   "fixesPer100": 1.9914651493598863,
+   "breaksPer100": 0.2844950213371266,
+   "netPer100": 1.7069701280227596,
+   "costPerAnswer": 0.004787806116642959,
+   "costPerNetError": 0.2804856416666666,
+   "reviewPer100": 5.547652916073969,
+   "secsPerAnswer": 11.566571834992889,
+   "recall": 0.3904109589041096,
+   "falseAlarm": 0.03590664272890485,
+   "netPer100CI": [
+    0.5610098176718092,
+    2.881844380403458
+   ],
+   "breaksPer100CI": [
+    0,
+    1.10803324099723
+   ],
+   "costPerNetErrorCI": [
+    0.16105018421052636,
+    0.8963026999999998
+   ],
+   "errorReductionPtsCI": [
+    0.5610098176718092,
+    2.881844380403458
+   ],
+   "pass2Net": 2.5604551920341394,
+   "pass2NetCI": [
+    1.4450867052023122,
+    3.8793103448275863
+   ],
+   "confidenceTiebreakNet": 0.9957325746799431,
+   "confidenceTiebreakNetCI": [
+    -0.2861230329041488,
+    2.3776223776223775
+   ],
+   "minusFullB3CI": [
+    -0.7022471910112358,
+    0.29325513196480957
+   ],
+   "addedSecsPerCheckedAnswer": 23.98613569321534,
+   "addedSecsP90Checked": 60.9
+  },
+  {
+   "threshold": 90,
+   "checkedShare": 0.689900426742532,
+   "mistakesInChecked": 136,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.8108108108108107,
+   "errorReductionPts": 1.8492176386913228,
+   "errorReductionRel": 0.08904109589041095,
+   "fixesPer100": 2.275960170697013,
+   "breaksPer100": 0.4267425320056899,
+   "netPer100": 1.8492176386913228,
+   "costPerAnswer": 0.006570475248933141,
+   "costPerNetError": 0.35531108461538446,
+   "reviewPer100": 6.827880512091038,
+   "secsPerAnswer": 15.14395448079659,
+   "recall": 0.4452054794520548,
+   "falseAlarm": 0.04847396768402154,
+   "netPer100CI": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "breaksPer100CI": [
+    0,
+    1.2465373961218837
+   ],
+   "costPerNetErrorCI": [
+    0.20848579444444446,
+    1.1164713249999998
+   ],
+   "errorReductionPtsCI": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "pass2Net": 2.5604551920341394,
+   "pass2NetCI": [
+    1.4450867052023122,
+    3.8793103448275863
+   ],
+   "confidenceTiebreakNet": 1.1379800853485065,
+   "confidenceTiebreakNetCI": [
+    -0.14326647564469913,
+    2.511078286558346
+   ],
+   "minusFullB3CI": [
+    0,
+    0
+   ],
+   "addedSecsPerCheckedAnswer": 21.95092783505154,
+   "addedSecsP90Checked": 58.199999999999996
+  },
+  {
+   "threshold": 95,
+   "checkedShare": 0.8677098150782361,
+   "mistakesInChecked": 144,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.8108108108108107,
+   "errorReductionPts": 1.8492176386913228,
+   "errorReductionRel": 0.08904109589041095,
+   "fixesPer100": 2.275960170697013,
+   "breaksPer100": 0.4267425320056899,
+   "netPer100": 1.8492176386913228,
+   "costPerAnswer": 0.007958707254623042,
+   "costPerNetError": 0.43038239999999983,
+   "reviewPer100": 7.112375533428165,
+   "secsPerAnswer": 17.260028449502133,
+   "recall": 0.4520547945205479,
+   "falseAlarm": 0.05026929982046679,
+   "netPer100CI": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "breaksPer100CI": [
+    0,
+    1.2465373961218837
+   ],
+   "costPerNetErrorCI": [
+    0.25063587619047595,
+    1.3584393999999997
+   ],
+   "errorReductionPtsCI": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "pass2Net": 2.5604551920341394,
+   "pass2NetCI": [
+    1.4450867052023122,
+    3.8793103448275863
+   ],
+   "confidenceTiebreakNet": 1.1379800853485065,
+   "confidenceTiebreakNetCI": [
+    -0.14326647564469913,
+    2.511078286558346
+   ],
+   "minusFullB3CI": [
+    0,
+    0
+   ],
+   "addedSecsPerCheckedAnswer": 19.89147540983606,
+   "addedSecsP90Checked": 43.4
+  },
+  {
+   "threshold": 100,
+   "checkedShare": 1,
+   "mistakesInChecked": 146,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.8108108108108107,
+   "errorReductionPts": 1.8492176386913228,
+   "errorReductionRel": 0.08904109589041095,
+   "fixesPer100": 2.275960170697013,
+   "breaksPer100": 0.4267425320056899,
+   "netPer100": 1.8492176386913228,
+   "costPerAnswer": 0.00951801251778093,
+   "costPerNetError": 0.5147048307692303,
+   "reviewPer100": 7.112375533428165,
+   "secsPerAnswer": 18.990327169274536,
+   "recall": 0.4520547945205479,
+   "falseAlarm": 0.05026929982046679,
+   "netPer100CI": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "breaksPer100CI": [
+    0,
+    1.2465373961218837
+   ],
+   "costPerNetErrorCI": [
+    0.30215421000000003,
+    1.598896949999999
+   ],
+   "errorReductionPtsCI": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "pass2Net": 2.5604551920341394,
+   "pass2NetCI": [
+    1.4450867052023122,
+    3.8793103448275863
+   ],
+   "confidenceTiebreakNet": 1.1379800853485065,
+   "confidenceTiebreakNetCI": [
+    -0.14326647564469913,
+    2.511078286558346
+   ],
+   "minusFullB3CI": [
+    0,
+    0
+   ],
+   "addedSecsPerCheckedAnswer": 18.990327169274533,
+   "addedSecsP90Checked": 39.699999999999996
+  },
+  {
+   "threshold": 101,
+   "checkedShare": 1,
+   "mistakesInChecked": 146,
+   "n": 703,
+   "accuracyBefore": 0.7923186344238976,
+   "accuracyAfter": 0.8108108108108107,
+   "errorReductionPts": 1.8492176386913228,
+   "errorReductionRel": 0.08904109589041095,
+   "fixesPer100": 2.275960170697013,
+   "breaksPer100": 0.4267425320056899,
+   "netPer100": 1.8492176386913228,
+   "costPerAnswer": 0.00951801251778093,
+   "costPerNetError": 0.5147048307692303,
+   "reviewPer100": 7.112375533428165,
+   "secsPerAnswer": 18.990327169274536,
+   "recall": 0.4520547945205479,
+   "falseAlarm": 0.05026929982046679,
+   "netPer100CI": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "breaksPer100CI": [
+    0,
+    1.2465373961218837
+   ],
+   "costPerNetErrorCI": [
+    0.30215421000000003,
+    1.598896949999999
+   ],
+   "errorReductionPtsCI": [
+    0.5633802816901409,
+    3.160919540229885
+   ],
+   "pass2Net": 2.5604551920341394,
+   "pass2NetCI": [
+    1.4450867052023122,
+    3.8793103448275863
+   ],
+   "confidenceTiebreakNet": 1.1379800853485065,
+   "confidenceTiebreakNetCI": [
+    -0.14326647564469913,
+    2.511078286558346
+   ],
+   "minusFullB3CI": null,
+   "addedSecsPerCheckedAnswer": 18.990327169274533,
+   "addedSecsP90Checked": 39.699999999999996
+  }
+ ],
+ "firstAnswerSecs": {
+  "median": 9.3,
+  "p90": 27.1
+ },
+ "subgroups": {
+  "Claude Haiku 5.5": {
+   "items": 330,
+   "mistakes": 90,
+   "accuracyBefore": 0.7272727272727273,
+   "b3": {
+    "n": 330,
+    "accuracyBefore": 0.7272727272727273,
+    "accuracyAfter": 0.7515151515151515,
+    "errorReductionPts": 2.4242424242424243,
+    "errorReductionRel": 0.08888888888888889,
+    "fixesPer100": 2.727272727272727,
+    "breaksPer100": 0.30303030303030304,
+    "netPer100": 2.4242424242424243,
+    "costPerAnswer": 0.0018327915151515144,
+    "costPerNetError": 0.07560264999999997,
+    "reviewPer100": 10.303030303030303,
+    "secsPerAnswer": 22.18878787878788,
+    "recall": 0.4444444444444444,
+    "falseAlarm": 0.06666666666666667,
+    "netPer100CI": [
+     0.6042296072507553,
+     4.25531914893617
+    ],
+    "breaksPer100CI": [
+     0,
+     1.1627906976744187
+    ],
+    "costPerNetErrorCI": [
+     0.04317963333333332,
+     0.29822265000000003
+    ],
+    "errorReductionPtsCI": [
+     0.6042296072507553,
+     4.25531914893617
+    ]
+   },
+   "b3Pass2Net": 3.3333333333333335,
+   "b3Pass2NetCI": [
+    1.5527950310559007,
+    5.414012738853503
+   ],
+   "confidenceTiebreak": {
+    "n": 330,
+    "accuracyBefore": 0.7272727272727273,
+    "accuracyAfter": 0.7454545454545455,
+    "errorReductionPts": 1.8181818181818181,
+    "errorReductionRel": 0.06666666666666667,
+    "fixesPer100": 2.727272727272727,
+    "breaksPer100": 0.9090909090909091,
+    "netPer100": 1.8181818181818181,
+    "costPerAnswer": 0.0016267599999999992,
+    "costPerNetError": 0.08947179999999995,
+    "reviewPer100": 0,
+    "secsPerAnswer": 15.04272727272728,
+    "recall": 0.4444444444444444,
+    "falseAlarm": 0.06666666666666667,
+    "netPer100CI": [
+     0,
+     3.951367781155015
+    ],
+    "breaksPer100CI": [
+     0,
+     2.0648967551622417
+    ],
+    "costPerNetErrorCI": [
+     0.04227321538461541,
+     null
+    ],
+    "errorReductionPtsCI": [
+     0,
+     3.951367781155015
+    ]
+   },
+   "b3Below90": {
+    "n": 330,
+    "accuracyBefore": 0.7272727272727273,
+    "accuracyAfter": 0.7515151515151515,
+    "errorReductionPts": 2.4242424242424243,
+    "errorReductionRel": 0.08888888888888889,
+    "fixesPer100": 2.727272727272727,
+    "breaksPer100": 0.30303030303030304,
+    "netPer100": 2.4242424242424243,
+    "costPerAnswer": 0.001490613636363636,
+    "costPerNetError": 0.06148781249999999,
+    "reviewPer100": 9.696969696969697,
+    "secsPerAnswer": 18.990909090909092,
+    "recall": 0.43333333333333335,
+    "falseAlarm": 0.0625,
+    "netPer100CI": [
+     0.6042296072507553,
+     4.25531914893617
+    ],
+    "breaksPer100CI": [
+     0,
+     1.1627906976744187
+    ],
+    "costPerNetErrorCI": [
+     0.03521626923076921,
+     0.2453220999999999
+    ],
+    "errorReductionPtsCI": [
+     0.6042296072507553,
+     4.25531914893617
+    ]
+   }
+  },
+  "Claude Sonnet 5.5": {
+   "items": 373,
+   "mistakes": 56,
+   "accuracyBefore": 0.8498659517426274,
+   "b3": {
+    "n": 373,
+    "accuracyBefore": 0.8498659517426274,
+    "accuracyAfter": 0.8632707774798928,
+    "errorReductionPts": 1.3404825737265416,
+    "errorReductionRel": 0.08928571428571429,
+    "fixesPer100": 1.876675603217158,
+    "breaksPer100": 0.5361930294906166,
+    "netPer100": 1.3404825737265416,
+    "costPerAnswer": 0.016317269705093833,
+    "costPerNetError": 1.2172683199999998,
+    "reviewPer100": 4.289544235924933,
+    "secsPerAnswer": 16.160589812332432,
+    "recall": 0.4642857142857143,
+    "falseAlarm": 0.03785488958990536,
+    "netPer100CI": [
+     -0.26666666666666666,
+     2.997275204359673
+    ],
+    "breaksPer100CI": [
+     0,
+     1.3623978201634876
+    ],
+    "costPerNetErrorCI": [
+     0.5316464000000001,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -0.26666666666666666,
+     2.997275204359673
+    ]
+   },
+   "b3Pass2Net": 1.876675603217158,
+   "b3Pass2NetCI": [
+    0.5509641873278237,
+    3.4574468085106385
+   ],
+   "confidenceTiebreak": {
+    "n": 373,
+    "accuracyBefore": 0.8498659517426274,
+    "accuracyAfter": 0.8552278820375335,
+    "errorReductionPts": 0.5361930294906166,
+    "errorReductionRel": 0.03571428571428571,
+    "fixesPer100": 1.6085790884718498,
+    "breaksPer100": 1.0723860589812333,
+    "netPer100": 0.5361930294906166,
+    "costPerAnswer": 0.016200402144772114,
+    "costPerNetError": 3.0213749999999995,
+    "reviewPer100": 0,
+    "secsPerAnswer": 12.084986595174252,
+    "recall": 0.4642857142857143,
+    "falseAlarm": 0.03785488958990536,
+    "netPer100CI": [
+     -1.0810810810810811,
+     2.150537634408602
+    ],
+    "breaksPer100CI": [
+     0.26455026455026454,
+     2.197802197802198
+    ],
+    "costPerNetErrorCI": [
+     0.7489062499999999,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.0810810810810811,
+     2.150537634408602
+    ]
+   },
+   "b3Below90": {
+    "n": 373,
+    "accuracyBefore": 0.8498659517426274,
+    "accuracyAfter": 0.8632707774798928,
+    "errorReductionPts": 1.3404825737265416,
+    "errorReductionRel": 0.08928571428571429,
+    "fixesPer100": 1.876675603217158,
+    "breaksPer100": 0.5361930294906166,
+    "netPer100": 1.3404825737265416,
+    "costPerAnswer": 0.01106472278820376,
+    "costPerNetError": 0.8254283200000005,
+    "reviewPer100": 4.289544235924933,
+    "secsPerAnswer": 11.740482573726545,
+    "recall": 0.4642857142857143,
+    "falseAlarm": 0.03785488958990536,
+    "netPer100CI": [
+     -0.26666666666666666,
+     2.997275204359673
+    ],
+    "breaksPer100CI": [
+     0,
+     1.3623978201634876
+    ],
+    "costPerNetErrorCI": [
+     0.36759283636363643,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -0.26666666666666666,
+     2.997275204359673
+    ]
+   }
+  },
+  "BIG-Bench Extra Hard": {
+   "items": 334,
+   "mistakes": 94,
+   "accuracyBefore": 0.718562874251497,
+   "b3": {
+    "n": 334,
+    "accuracyBefore": 0.718562874251497,
+    "accuracyAfter": 0.7455089820359282,
+    "errorReductionPts": 2.694610778443114,
+    "errorReductionRel": 0.09574468085106383,
+    "fixesPer100": 2.9940119760479043,
+    "breaksPer100": 0.2994011976047904,
+    "netPer100": 2.694610778443114,
+    "costPerAnswer": 0.012045975149700596,
+    "costPerNetError": 0.4470395222222221,
+    "reviewPer100": 10.179640718562874,
+    "secsPerAnswer": 19.51107784431139,
+    "recall": 0.44680851063829785,
+    "falseAlarm": 0.075,
+    "netPer100CI": [
+     0.9202453987730062,
+     4.682274247491639
+    ],
+    "breaksPer100CI": [
+     0,
+     0.9463722397476341
+    ],
+    "costPerNetErrorCI": [
+     0.25507337333333335,
+     1.2380006333333338
+    ],
+    "errorReductionPtsCI": [
+     0.9202453987730062,
+     4.682274247491639
+    ]
+   },
+   "b3Pass2Net": 2.9940119760479043,
+   "b3Pass2NetCI": [
+    1.3605442176870748,
+    4.929577464788732
+   ],
+   "confidenceTiebreak": {
+    "n": 334,
+    "accuracyBefore": 0.718562874251497,
+    "accuracyAfter": 0.7335329341317365,
+    "errorReductionPts": 1.4970059880239521,
+    "errorReductionRel": 0.05319148936170213,
+    "fixesPer100": 2.9940119760479043,
+    "breaksPer100": 1.4970059880239521,
+    "netPer100": 1.4970059880239521,
+    "costPerAnswer": 0.011865146407185629,
+    "costPerNetError": 0.79259178,
+    "reviewPer100": 0,
+    "secsPerAnswer": 13.306287425149703,
+    "recall": 0.44680851063829785,
+    "falseAlarm": 0.075,
+    "netPer100CI": [
+     -0.8849557522123894,
+     3.8567493112947657
+    ],
+    "breaksPer100CI": [
+     0.3021148036253776,
+     2.9411764705882355
+    ],
+    "costPerNetErrorCI": [
+     0.30400249999999995,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -0.8849557522123894,
+     3.8567493112947657
+    ]
+   },
+   "b3Below90": {
+    "n": 334,
+    "accuracyBefore": 0.718562874251497,
+    "accuracyAfter": 0.7455089820359282,
+    "errorReductionPts": 2.694610778443114,
+    "errorReductionRel": 0.09574468085106383,
+    "fixesPer100": 2.9940119760479043,
+    "breaksPer100": 0.2994011976047904,
+    "netPer100": 2.694610778443114,
+    "costPerAnswer": 0.009489843113772453,
+    "costPerNetError": 0.3521786222222222,
+    "reviewPer100": 9.880239520958083,
+    "secsPerAnswer": 16.67844311377246,
+    "recall": 0.43617021276595747,
+    "falseAlarm": 0.075,
+    "netPer100CI": [
+     0.9202453987730062,
+     4.682274247491639
+    ],
+    "breaksPer100CI": [
+     0,
+     0.9463722397476341
+    ],
+    "costPerNetErrorCI": [
+     0.19835459374999995,
+     0.9661699500000003
+    ],
+    "errorReductionPtsCI": [
+     0.9202453987730062,
+     4.682274247491639
+    ]
+   }
+  },
+  "Omni-MATH": {
+   "items": 369,
+   "mistakes": 52,
+   "accuracyBefore": 0.8590785907859079,
+   "b3": {
+    "n": 369,
+    "accuracyBefore": 0.8590785907859079,
+    "accuracyAfter": 0.8699186991869918,
+    "errorReductionPts": 1.084010840108401,
+    "errorReductionRel": 0.07692307692307693,
+    "fixesPer100": 1.6260162601626016,
+    "breaksPer100": 0.5420054200542005,
+    "netPer100": 1.084010840108401,
+    "costPerAnswer": 0.00722982953929539,
+    "costPerNetError": 0.6669517749999997,
+    "reviewPer100": 4.336043360433604,
+    "secsPerAnswer": 18.51897018970189,
+    "recall": 0.46153846153846156,
+    "falseAlarm": 0.031545741324921134,
+    "netPer100CI": [
+     -0.7792207792207793,
+     2.7247956403269753
+    ],
+    "breaksPer100CI": [
+     0,
+     1.9169329073482428
+    ],
+    "costPerNetErrorCI": [
+     0.2650699299999999,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -0.7792207792207793,
+     2.7247956403269753
+    ]
+   },
+   "b3Pass2Net": 2.168021680216802,
+   "b3Pass2NetCI": [
+    0.78125,
+    4.093567251461988
+   ],
+   "confidenceTiebreak": {
+    "n": 369,
+    "accuracyBefore": 0.8590785907859079,
+    "accuracyAfter": 0.8672086720867209,
+    "errorReductionPts": 0.8130081300813008,
+    "errorReductionRel": 0.057692307692307696,
+    "fixesPer100": 1.3550135501355014,
+    "breaksPer100": 0.5420054200542005,
+    "netPer100": 0.8130081300813008,
+    "costPerAnswer": 0.007091116260162601,
+    "costPerNetError": 0.8722072999999999,
+    "reviewPer100": 0,
+    "secsPerAnswer": 13.624661246612465,
+    "recall": 0.46153846153846156,
+    "falseAlarm": 0.031545741324921134,
+    "netPer100CI": [
+     -0.5494505494505495,
+     2.3054755043227666
+    ],
+    "breaksPer100CI": [
+     0,
+     1.4164305949008498
+    ],
+    "costPerNetErrorCI": [
+     0.3100084250000001,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -0.5494505494505495,
+     2.3054755043227666
+    ]
+   },
+   "b3Below90": {
+    "n": 369,
+    "accuracyBefore": 0.8590785907859079,
+    "accuracyAfter": 0.8699186991869918,
+    "errorReductionPts": 1.084010840108401,
+    "errorReductionRel": 0.07692307692307693,
+    "fixesPer100": 1.6260162601626016,
+    "breaksPer100": 0.5420054200542005,
+    "netPer100": 1.084010840108401,
+    "costPerAnswer": 0.0039280121951219505,
+    "costPerNetError": 0.36235912499999995,
+    "reviewPer100": 4.065040650406504,
+    "secsPerAnswer": 13.755013550135498,
+    "recall": 0.46153846153846156,
+    "falseAlarm": 0.028391167192429023,
+    "netPer100CI": [
+     -0.7792207792207793,
+     2.7247956403269753
+    ],
+    "breaksPer100CI": [
+     0,
+     1.9169329073482428
+    ],
+    "costPerNetErrorCI": [
+     0.13695472222222227,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -0.7792207792207793,
+     2.7247956403269753
+    ]
+   }
+  },
+  "Haiku · BBEH": {
+   "items": 156,
+   "mistakes": 54,
+   "accuracyBefore": 0.6538461538461539,
+   "b3": {
+    "n": 156,
+    "accuracyBefore": 0.6538461538461539,
+    "accuracyAfter": 0.6794871794871795,
+    "errorReductionPts": 2.5641025641025643,
+    "errorReductionRel": 0.07407407407407407,
+    "fixesPer100": 2.5641025641025643,
+    "breaksPer100": 0,
+    "netPer100": 2.5641025641025643,
+    "costPerAnswer": 0.0019103878205128206,
+    "costPerNetError": 0.074505125,
+    "reviewPer100": 15.384615384615385,
+    "secsPerAnswer": 19.25064102564103,
+    "recall": 0.42592592592592593,
+    "falseAlarm": 0.08823529411764706,
+    "netPer100CI": [
+     0.5780346820809249,
+     5.333333333333333
+    ],
+    "breaksPer100CI": [
+     0,
+     0
+    ],
+    "costPerNetErrorCI": [
+     0.036891200000000006,
+     0.3538297999999999
+    ],
+    "errorReductionPtsCI": [
+     0.5780346820809249,
+     5.333333333333333
+    ]
+   },
+   "b3Pass2Net": 3.8461538461538463,
+   "b3Pass2NetCI": [
+    1.25,
+    7.100591715976331
+   ],
+   "confidenceTiebreak": {
+    "n": 156,
+    "accuracyBefore": 0.6538461538461539,
+    "accuracyAfter": 0.6730769230769231,
+    "errorReductionPts": 1.9230769230769231,
+    "errorReductionRel": 0.05555555555555555,
+    "fixesPer100": 3.2051282051282053,
+    "breaksPer100": 1.2820512820512822,
+    "netPer100": 1.9230769230769231,
+    "costPerAnswer": 0.0017081083333333334,
+    "costPerNetError": 0.08882163333333333,
+    "reviewPer100": 0,
+    "secsPerAnswer": 12.535256410256412,
+    "recall": 0.42592592592592593,
+    "falseAlarm": 0.08823529411764706,
+    "netPer100CI": [
+     -1.2738853503184713,
+     5.333333333333333
+    ],
+    "breaksPer100CI": [
+     0,
+     3.3333333333333335
+    ],
+    "costPerNetErrorCI": [
+     0.03324067500000001,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.2738853503184713,
+     5.333333333333333
+    ]
+   },
+   "b3Below90": {
+    "n": 156,
+    "accuracyBefore": 0.6538461538461539,
+    "accuracyAfter": 0.6794871794871795,
+    "errorReductionPts": 2.5641025641025643,
+    "errorReductionRel": 0.07407407407407407,
+    "fixesPer100": 2.5641025641025643,
+    "breaksPer100": 0,
+    "netPer100": 2.5641025641025643,
+    "costPerAnswer": 0.0017423230769230765,
+    "costPerNetError": 0.06795059999999999,
+    "reviewPer100": 14.743589743589743,
+    "secsPerAnswer": 18.03717948717949,
+    "recall": 0.4074074074074074,
+    "falseAlarm": 0.08823529411764706,
+    "netPer100CI": [
+     0.5780346820809249,
+     5.333333333333333
+    ],
+    "breaksPer100CI": [
+     0,
+     0
+    ],
+    "costPerNetErrorCI": [
+     0.03324142857142857,
+     0.3298494999999998
+    ],
+    "errorReductionPtsCI": [
+     0.5780346820809249,
+     5.333333333333333
+    ]
+   }
+  },
+  "Haiku · Omni-MATH": {
+   "items": 174,
+   "mistakes": 36,
+   "accuracyBefore": 0.7931034482758621,
+   "b3": {
+    "n": 174,
+    "accuracyBefore": 0.7931034482758621,
+    "accuracyAfter": 0.8160919540229885,
+    "errorReductionPts": 2.2988505747126435,
+    "errorReductionRel": 0.1111111111111111,
+    "fixesPer100": 2.8735632183908044,
+    "breaksPer100": 0.5747126436781609,
+    "netPer100": 2.2988505747126435,
+    "costPerAnswer": 0.0017632224137931034,
+    "costPerNetError": 0.076700175,
+    "reviewPer100": 5.747126436781609,
+    "secsPerAnswer": 24.82298850574713,
+    "recall": 0.4722222222222222,
+    "falseAlarm": 0.050724637681159424,
+    "netPer100CI": [
+     -0.5555555555555556,
+     5.128205128205129
+    ],
+    "breaksPer100CI": [
+     0,
+     2.0408163265306123
+    ],
+    "costPerNetErrorCI": [
+     0.03517411428571428,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -0.5555555555555556,
+     5.128205128205129
+    ]
+   },
+   "b3Pass2Net": 2.8735632183908044,
+   "b3Pass2NetCI": [
+    0.6578947368421053,
+    5.649717514124294
+   ],
+   "confidenceTiebreak": {
+    "n": 174,
+    "accuracyBefore": 0.7931034482758621,
+    "accuracyAfter": 0.8103448275862069,
+    "errorReductionPts": 1.7241379310344827,
+    "errorReductionRel": 0.08333333333333333,
+    "fixesPer100": 2.2988505747126435,
+    "breaksPer100": 0.5747126436781609,
+    "netPer100": 1.7241379310344827,
+    "costPerAnswer": 0.0015538270114942528,
+    "costPerNetError": 0.09012196666666666,
+    "reviewPer100": 0,
+    "secsPerAnswer": 17.29080459770115,
+    "recall": 0.4722222222222222,
+    "falseAlarm": 0.050724637681159424,
+    "netPer100CI": [
+     -0.6024096385542169,
+     4.411764705882353
+    ],
+    "breaksPer100CI": [
+     0,
+     1.948051948051948
+    ],
+    "costPerNetErrorCI": [
+     0.03567429999999999,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -0.6024096385542169,
+     4.411764705882353
+    ]
+   },
+   "b3Below90": {
+    "n": 174,
+    "accuracyBefore": 0.7931034482758621,
+    "accuracyAfter": 0.8160919540229885,
+    "errorReductionPts": 2.2988505747126435,
+    "errorReductionRel": 0.1111111111111111,
+    "fixesPer100": 2.8735632183908044,
+    "breaksPer100": 0.5747126436781609,
+    "netPer100": 2.2988505747126435,
+    "costPerAnswer": 0.0012649431034482753,
+    "costPerNetError": 0.05502502499999998,
+    "reviewPer100": 5.172413793103448,
+    "secsPerAnswer": 19.845977011494256,
+    "recall": 0.4722222222222222,
+    "falseAlarm": 0.043478260869565216,
+    "netPer100CI": [
+     -0.5555555555555556,
+     5.128205128205129
+    ],
+    "breaksPer100CI": [
+     0,
+     2.0408163265306123
+    ],
+    "costPerNetErrorCI": [
+     0.02561215,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -0.5555555555555556,
+     5.128205128205129
+    ]
+   }
+  },
+  "Sonnet · BBEH": {
+   "items": 178,
+   "mistakes": 40,
+   "accuracyBefore": 0.7752808988764045,
+   "b3": {
+    "n": 178,
+    "accuracyBefore": 0.7752808988764045,
+    "accuracyAfter": 0.8033707865168539,
+    "errorReductionPts": 2.808988764044944,
+    "errorReductionRel": 0.125,
+    "fixesPer100": 3.3707865168539324,
+    "breaksPer100": 0.5617977528089888,
+    "netPer100": 2.808988764044944,
+    "costPerAnswer": 0.020928849438202255,
+    "costPerNetError": 0.7450670400000002,
+    "reviewPer100": 5.617977528089888,
+    "secsPerAnswer": 19.739325842696637,
+    "recall": 0.475,
+    "falseAlarm": 0.06521739130434782,
+    "netPer100CI": [
+     0,
+     6.024096385542169
+    ],
+    "breaksPer100CI": [
+     0,
+     1.7857142857142858
+    ],
+    "costPerNetErrorCI": [
+     0.3489664,
+     null
+    ],
+    "errorReductionPtsCI": [
+     0,
+     6.024096385542169
+    ]
+   },
+   "b3Pass2Net": 2.247191011235955,
+   "b3Pass2NetCI": [
+    0.5102040816326531,
+    4.787234042553192
+   ],
+   "confidenceTiebreak": {
+    "n": 178,
+    "accuracyBefore": 0.7752808988764045,
+    "accuracyAfter": 0.7865168539325843,
+    "errorReductionPts": 1.1235955056179776,
+    "errorReductionRel": 0.05,
+    "fixesPer100": 2.808988764044944,
+    "breaksPer100": 1.6853932584269662,
+    "netPer100": 1.1235955056179776,
+    "costPerAnswer": 0.02076682022471911,
+    "costPerNetError": 1.8482470000000006,
+    "reviewPer100": 0,
+    "secsPerAnswer": 13.982022471910119,
+    "recall": 0.475,
+    "falseAlarm": 0.06521739130434782,
+    "netPer100CI": [
+     -1.8518518518518519,
+     4.166666666666667
+    ],
+    "breaksPer100CI": [
+     0,
+     3.932584269662921
+    ],
+    "costPerNetErrorCI": [
+     0.4870195999999999,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.8518518518518519,
+     4.166666666666667
+    ]
+   },
+   "b3Below90": {
+    "n": 178,
+    "accuracyBefore": 0.7752808988764045,
+    "accuracyAfter": 0.8033707865168539,
+    "errorReductionPts": 2.808988764044944,
+    "errorReductionRel": 0.125,
+    "fixesPer100": 3.3707865168539324,
+    "breaksPer100": 0.5617977528089888,
+    "netPer100": 2.808988764044944,
+    "costPerAnswer": 0.01627980449438203,
+    "costPerNetError": 0.5795610400000003,
+    "reviewPer100": 5.617977528089888,
+    "secsPerAnswer": 15.487640449438203,
+    "recall": 0.475,
+    "falseAlarm": 0.06521739130434782,
+    "netPer100CI": [
+     0,
+     6.024096385542169
+    ],
+    "breaksPer100CI": [
+     0,
+     1.7857142857142858
+    ],
+    "costPerNetErrorCI": [
+     0.26454309090909095,
+     null
+    ],
+    "errorReductionPtsCI": [
+     0,
+     6.024096385542169
+    ]
+   }
+  },
+  "Sonnet · Omni-MATH": {
+   "items": 195,
+   "mistakes": 16,
+   "accuracyBefore": 0.9179487179487179,
+   "b3": {
+    "n": 195,
+    "accuracyBefore": 0.9179487179487179,
+    "accuracyAfter": 0.9179487179487179,
+    "errorReductionPts": 0,
+    "errorReductionRel": 0,
+    "fixesPer100": 0.5128205128205128,
+    "breaksPer100": 0.5128205128205128,
+    "netPer100": 0,
+    "costPerAnswer": 0.01210772512820513,
+    "costPerNetError": null,
+    "reviewPer100": 3.076923076923077,
+    "secsPerAnswer": 12.893846153846152,
+    "recall": 0.4375,
+    "falseAlarm": 0.01675977653631285,
+    "netPer100CI": [
+     -1.5789473684210527,
+     1.5
+    ],
+    "breaksPer100CI": [
+     0,
+     1.82648401826484
+    ],
+    "costPerNetErrorCI": [
+     0.8337809333333331,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.5789473684210527,
+     1.5
+    ]
+   },
+   "b3Pass2Net": 1.5384615384615385,
+   "b3Pass2NetCI": [
+    0,
+    3.5
+   ],
+   "confidenceTiebreak": {
+    "n": 195,
+    "accuracyBefore": 0.9179487179487179,
+    "accuracyAfter": 0.9179487179487179,
+    "errorReductionPts": 0,
+    "errorReductionRel": 0,
+    "fixesPer100": 0.5128205128205128,
+    "breaksPer100": 0.5128205128205128,
+    "netPer100": 0,
+    "costPerAnswer": 0.012032082051282054,
+    "costPerNetError": null,
+    "reviewPer100": 0,
+    "secsPerAnswer": 10.353333333333339,
+    "recall": 0.4375,
+    "falseAlarm": 0.01675977653631285,
+    "netPer100CI": [
+     -1.5151515151515151,
+     1.5151515151515151
+    ],
+    "breaksPer100CI": [
+     0,
+     1.7241379310344827
+    ],
+    "costPerNetErrorCI": [
+     0.8390553333333332,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.5151515151515151,
+     1.5151515151515151
+    ]
+   },
+   "b3Below90": {
+    "n": 195,
+    "accuracyBefore": 0.9179487179487179,
+    "accuracyAfter": 0.9179487179487179,
+    "errorReductionPts": 0,
+    "errorReductionRel": 0,
+    "fixesPer100": 0.5128205128205128,
+    "breaksPer100": 0.5128205128205128,
+    "netPer100": 0,
+    "costPerAnswer": 0.0063042892307692295,
+    "costPerNetError": null,
+    "reviewPer100": 3.076923076923077,
+    "secsPerAnswer": 8.320000000000002,
+    "recall": 0.4375,
+    "falseAlarm": 0.01675977653631285,
+    "netPer100CI": [
+     -1.5789473684210527,
+     1.5
+    ],
+    "breaksPer100CI": [
+     0,
+     1.82648401826484
+    ],
+    "costPerNetErrorCI": [
+     0.4492960000000001,
+     null
+    ],
+    "errorReductionPtsCI": [
+     -1.5789473684210527,
+     1.5
+    ]
+   }
+  }
+ },
+ "unreadable": {
+  "slots": 800,
+  "causes": {
+   "HA · a reply with no readable answer": 10,
+   "HB · a reply with no readable answer": 7,
+   "SA · a reply with no readable answer": 14,
+   "SB · a reply with no readable answer": 10,
+   "HA · no reply after the allowed retries (empty)": 25,
+   "HB · no reply after the allowed retries (empty)": 28,
+   "SB · no reply after the allowed retries (empty)": 2,
+   "SA · no reply after the allowed retries (empty)": 1
+  },
+  "endToEnd": {
+   "No check": {
+    "right": 557,
+    "wrong": 146,
+    "none": 97
+   },
+   "B3 (frozen rule: a missing answer stays missing)": {
+    "right": 570,
+    "wrong": 133,
+    "none": 97
+   },
+   "B3, and a missing answer falls back to Claude's other run": {
+    "right": 585,
+    "wrong": 139,
+    "none": 76
+   },
+   "B3, then the other run, then Gemma": {
+    "right": 605,
+    "wrong": 171,
+    "none": 24
+   }
+  },
+  "claudeSpend": {
+   "Claude Sonnet 5.5": {
+    "all": 7.784065999999992,
+    "empty": 1.2124880000000002,
+    "attempts": 418,
+    "emptyAttempts": 13
+   },
+   "Claude Haiku 5.5": {
+    "all": 1.5076446,
+    "empty": 0.8994895999999997,
+    "attempts": 573,
+    "emptyAttempts": 191
+   }
+  }
+ },
+ "signals": {
+  "items": 703,
+  "wrong": 146,
+  "models": {
+   "Confidence and model": {
+    "auroc": 0.7747718944443078,
+    "aurocCI": [
+     0.7184256055363322,
+     0.8305498955404813
+    ],
+    "brier": 0.1377826884345173,
+    "minusBase": null
+   },
+   "+ Claude's two answers disagree": {
+    "auroc": 0.8335628735151619,
+    "aurocCI": [
+     0.7772187966075285,
+     0.8892926356589147
+    ],
+    "brier": 0.11535667115181099,
+    "minusBase": {
+     "est": 0.058790979070854066,
+     "ci": [
+      0.030741644483880504,
+      0.09104225023342671
+     ]
+    }
+   },
+   "+ Gemma disagrees": {
+    "auroc": 0.8391579154472345,
+    "aurocCI": [
+     0.7730113636363637,
+     0.8998866148874652
+    ],
+    "brier": 0.11619763153591153,
+    "minusBase": {
+     "est": 0.06438602100292667,
+     "ci": [
+      0.0169345324221446,
+      0.11211825860948665
+     ]
+    }
+   },
+   "+ Claude's two answers disagree + Gemma disagrees": {
+    "auroc": 0.8665551757212071,
+    "aurocCI": [
+     0.8032836613202897,
+     0.9250267662231121
+    ],
+    "brier": 0.1016409735563551,
+    "minusBase": {
+     "est": 0.09178328127689928,
+     "ci": [
+      0.04540564881294873,
+      0.14041977427232533
+     ]
+    }
+   },
+   "+ share of the 6 open checkers that disagree": {
+    "auroc": 0.844586950640663,
+    "aurocCI": [
+     0.7788184183571353,
+     0.9021909507767172
+    ],
+    "brier": 0.11707735649124981,
+    "minusBase": {
+     "est": 0.0698150561963552,
+     "ci": [
+      0.028859608208955168,
+      0.11507949698077669
+     ]
+    }
+   },
+   "+ all of the above and the program checker": {
+    "auroc": 0.8732999680283318,
+    "aurocCI": [
+     0.8080617495711835,
+     0.9301461640874408
+    ],
+    "brier": 0.09784286783988788,
+    "minusBase": {
+     "est": 0.09852807358402393,
+     "ci": [
+      0.049894122423005616,
+      0.14961413095580478
+     ]
+    }
+   }
+  },
+  "single": {
+   "Stated confidence alone (lower = riskier)": {
+    "auroc": 0.7963035832861957,
+    "aurocCI": [
+     0.733785172966124,
+     0.8529956727892096
+    ]
+   },
+   "Claude's two answers disagree": {
+    "auroc": 0.7008927473500406,
+    "aurocCI": [
+     0.6527851458885942,
+     0.7572683627352979
+    ]
+   },
+   "Gemma disagrees": {
+    "auroc": 0.7782027003762819,
+    "aurocCI": [
+     0.7112695366054291,
+     0.8428050052137643
+    ]
+   },
+   "Share of the 6 open checkers that disagree": {
+    "auroc": 0.8054216571161555,
+    "aurocCI": [
+     0.738507946512989,
+     0.8673953085215884
+    ]
+   },
+   "Program checker disagrees": {
+    "auroc": 0.6665846880302994,
+    "aurocCI": [
+     0.6015437327736617,
+     0.7356417414028628
+    ]
+   }
+  },
+  "stratified": {
+   "Claude's two answers|85–94|agree": {
+    "n": 247,
+    "wrong": 14
+   },
+   "Gemma|85–94|agrees": {
+    "n": 198,
+    "wrong": 9
+   },
+   "Claude's two answers|below 70|second unreadable": {
+    "n": 8,
+    "wrong": 4
+   },
+   "Gemma|below 70|agrees": {
+    "n": 41,
+    "wrong": 6
+   },
+   "Claude's two answers|70–84|agree": {
+    "n": 158,
+    "wrong": 26
+   },
+   "Gemma|70–84|disagrees": {
+    "n": 78,
+    "wrong": 37
+   },
+   "Claude's two answers|95 and up|agree": {
+    "n": 93,
+    "wrong": 2
+   },
+   "Gemma|95 and up|agrees": {
+    "n": 86,
+    "wrong": 1
+   },
+   "Gemma|85–94|disagrees": {
+    "n": 61,
+    "wrong": 14
+   },
+   "Gemma|70–84|agrees": {
+    "n": 116,
+    "wrong": 14
+   },
+   "Claude's two answers|below 70|agree": {
+    "n": 90,
+    "wrong": 32
+   },
+   "Gemma|below 70|disagrees": {
+    "n": 93,
+    "wrong": 62
+   },
+   "Claude's two answers|below 70|disagree": {
+    "n": 38,
+    "wrong": 33
+   },
+   "Claude's two answers|70–84|disagree": {
+    "n": 39,
+    "wrong": 24
+   },
+   "Gemma|below 70|no answer": {
+    "n": 2,
+    "wrong": 1
+   },
+   "Gemma|70–84|no answer": {
+    "n": 9,
+    "wrong": 1
+   },
+   "Gemma|85–94|no answer": {
+    "n": 12,
+    "wrong": 0
+   },
+   "Claude's two answers|85–94|disagree": {
+    "n": 17,
+    "wrong": 9
+   },
+   "Claude's two answers|85–94|second unreadable": {
+    "n": 7,
+    "wrong": 0
+   },
+   "Claude's two answers|70–84|second unreadable": {
+    "n": 6,
+    "wrong": 2
+   },
+   "Gemma|95 and up|disagrees": {
+    "n": 7,
+    "wrong": 1
+   }
+  },
+  "note": "Out-of-fold predictions from 10-fold cross-validation grouped by question (seed explore-b3-cv); logistic regression with an L2 penalty of 1 on the slopes; intervals from the same 2,000 question resamples, without refitting."
+ },
+ "round4": {
+  "items": 1600,
+  "mistakes": 37,
+  "disagreements": 52,
+  "rules": {
+   "Always take the second answer": {
+    "netPer100": 0,
+    "fixesPer100": 1.5625,
+    "breaksPer100": 1.5625,
+    "netPer100CI": [
+     0,
+     0
+    ],
+    "b3MinusThis": [
+     0.6875,
+     1.875
+    ]
+   },
+   "Higher stated confidence wins (no extra model)": {
+    "netPer100": -0.25,
+    "fixesPer100": 0.4375,
+    "breaksPer100": 0.6875,
+    "netPer100CI": [
+     -0.75,
+     0.25
+    ],
+    "b3MinusThis": [
+     0.75,
+     2.3125
+    ]
+   },
+   "Gemma breaks the tie (B3)": {
+    "netPer100": 1.25,
+    "fixesPer100": 1.25,
+    "breaksPer100": 0,
+    "netPer100CI": [
+     0.6875,
+     1.875
+    ],
+    "b3MinusThis": null
+   },
+   "gpt-oss-120b breaks the tie": {
+    "netPer100": 1.4375,
+    "fixesPer100": 1.4375,
+    "breaksPer100": 0,
+    "netPer100CI": [
+     0.875,
+     2.0625
+    ],
+    "b3MinusThis": [
+     -0.4375,
+     0
+    ]
+   },
+   "Oracle: always pick the right one (upper bound)": {
+    "netPer100": 1.5625,
+    "fixesPer100": 1.5625,
+    "breaksPer100": 0,
+    "netPer100CI": [
+     0.9375,
+     2.25
+    ],
+    "b3MinusThis": [
+     -0.6875,
+     -0.0625
+    ]
+   }
+  },
+  "coinFlipNet": 0,
+  "reproduces": true
+ },
+ "sizing": {
+  "method": "Normal approximation for a ratio of per-question sums (answers clustered within questions), one-sided alpha 0.025, from the pilot's B3 checker pass 1. The observed effect was selected after the fact, so smaller true effects are planned for.",
+  "netAboveZero": {
+   "answersPerQuestion": 3.605128205128205,
+   "questionsWithAnAnswer": 0.975,
+   "observedPer100": 1.849217638691323,
+   "sePer100OneQuestion": 8.960448186749266,
+   "sizes": [
+    {
+     "effectPer100": 1.8492176386913228,
+     "n80": 190,
+     "n90": 254
+    },
+    {
+     "effectPer100": 1.25,
+     "n80": 414,
+     "n90": 554
+    },
+    {
+     "effectPer100": 1,
+     "n80": 647,
+     "n90": 866
+    },
+    {
+     "effectPer100": 0.75,
+     "n80": 1150,
+     "n90": 1539
+    }
+   ]
+  },
+  "netAboveZeroBelow90": {
+   "answersPerQuestion": 3.605128205128205,
+   "questionsWithAnAnswer": 0.975,
+   "observedPer100": 1.849217638691323,
+   "sePer100OneQuestion": 8.960448186749266,
+   "sizes": [
+    {
+     "effectPer100": 1.8492176386913228,
+     "n80": 190,
+     "n90": 254
+    },
+    {
+     "effectPer100": 1,
+     "n80": 647,
+     "n90": 866
+    },
+    {
+     "effectPer100": 0.75,
+     "n80": 1150,
+     "n90": 1539
+    }
+   ]
+  },
+  "brokenBelowOne": {
+   "answersPerQuestion": 3.605128205128205,
+   "questionsWithAnAnswer": 0.975,
+   "observedPer100": 0.42674253200568996,
+   "sePer100OneQuestion": 4.4289836945177505,
+   "sizes": [
+    {
+     "effectPer100": 0.4267425320056899,
+     "n80": 481,
+     "n90": 644
+    }
+   ]
+  },
+  "gemmaOverConfidence": {
+   "answersPerQuestion": 3.605128205128205,
+   "questionsWithAnAnswer": 0.975,
+   "observedPer100": 0.7112375533428165,
+   "sePer100OneQuestion": 13.341262092909357,
+   "sizes": [
+    {
+     "effectPer100": 0.7112375533428164,
+     "n80": 2833,
+     "n90": 3792
+    },
+    {
+     "effectPer100": 0.5,
+     "n80": 5732,
+     "n90": 7673
+    }
+   ]
+  },
+  "costPerQuestion": {
+   "haikuTwoRuns": 0.007538223,
+   "sonnetTwoRuns": 0.03892033000000002,
+   "gemmaOnePass": 0.0009847419999999996,
+   "gemmaTwoPasses": 0.002031373999999999,
+   "perQuestionOneGemmaPass": 0.04744329500000001,
+   "perQuestionTwoGemmaPasses": 0.048489927000000016,
+   "perQuestionHaikuOnly": 0.008522965,
+   "perQuestionSonnetOnly": 0.039905072000000014
+  },
+  "freshQuestionsLeft": {
+   "BIG-Bench Extra Hard (eligible 3,204, pilot used 100)": 3104,
+   "Omni-MATH difficulty 6+ (eligible 262, pilot used 100)": 162
+  },
+  "haikuOnly": {
+   "netAboveZero": {
+    "answersPerQuestion": 1.9186046511627908,
+    "questionsWithAnAnswer": 0.86,
+    "observedPer100": 2.4242424242424243,
+    "sePer100OneQuestion": 12.352080663312162,
+    "sizes": [
+     {
+      "effectPer100": 2.4242424242424243,
+      "n80": 237,
+      "n90": 318
+     },
+     {
+      "effectPer100": 1.25,
+      "n80": 892,
+      "n90": 1194
+     },
+     {
+      "effectPer100": 1,
+      "n80": 1393,
+      "n90": 1865
+     }
+    ]
+   },
+   "brokenBelowOne": {
+    "answersPerQuestion": 1.9186046511627908,
+    "questionsWithAnAnswer": 0.86,
+    "observedPer100": 0.30303030303030304,
+    "sePer100OneQuestion": 3.9734551528265336,
+    "sizes": [
+     {
+      "effectPer100": 0.30303030303030304,
+      "n80": 297,
+      "n90": 398
+     }
+    ]
+   }
+  },
+  "sonnetOnly": {
+   "netAboveZero": {
+    "answersPerQuestion": 1.9631578947368422,
+    "questionsWithAnAnswer": 0.95,
+    "observedPer100": 1.3404825737265416,
+    "sePer100OneQuestion": 11.031783735129641,
+    "sizes": [
+     {
+      "effectPer100": 1.3404825737265416,
+      "n80": 560,
+      "n90": 750
+     },
+     {
+      "effectPer100": 1,
+      "n80": 1006,
+      "n90": 1347
+     },
+     {
+      "effectPer100": 0.75,
+      "n80": 1788,
+      "n90": 2393
+     }
+    ]
+   },
+   "brokenBelowOne": {
+    "answersPerQuestion": 1.9631578947368422,
+    "questionsWithAnAnswer": 0.95,
+    "observedPer100": 0.5361930294906166,
+    "sePer100OneQuestion": 5.211533615595889,
+    "sizes": [
+     {
+      "effectPer100": 0.5361930294906166,
+      "n80": 1044,
+      "n90": 1397
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1825 @@
+{
+ "status": "DRAFT v3: becomes frozen only when the user approves v3 and the file's sha256 is recorded before any model call",
+ "study": "Haiku-only validation of B3 (correction) and of disagreement signals (detection), separating Claude's own contribution from Gemma's",
+ "questions": {
+  "count": 3200,
+  "mix": {
+   "BIG-Bench Extra Hard": 3038,
+   "Omni-MATH difficulty 6+": 162
+  },
+  "generator": "gen/hard.mjs, the pilot's selection rule",
+  "seed": "validation-b3-haiku-20261215",
+  "exclude": [
+   "every item drawn for the pilot (runs/pilot/questions/used-in-pilot.json)",
+   "every round-4 item"
+  ],
+  "order": "stratified fixed random order, as in the pilot; ids V0001 onward",
+  "poolAfterExclusions": {
+   "BIG-Bench Extra Hard": 3104,
+   "Omni-MATH difficulty 6+": 162,
+   "checkedWith": "gen/hard.mjs --report-only, seed validation-b3-haiku-20261215, on a scratch copy"
+  },
+  "drawScript": "validation-b3/draw.mjs: runs gen/hard.mjs unchanged with the plan's seed and mix, relabels the ids V0001 onward in the run order, checks that no item was used before (data/exclude-*.json) and none twice, and writes a manifest of sha256s. It refuses the plan's seed until this file is frozen (frozen-parameters.json, its sha256 recorded in harness/FROZEN.md)",
+  "afterRun": "used-in-validation.json is copied to data/exclude-validation.json, so no later set can draw these items"
+ },
+ "sources": {
+  "haiku": {
+   "model": "anthropic/claude-haiku-5.5",
+   "version": "anthropic/claude-haiku-5.5-20261007",
+   "endpoint": "anthropic",
+   "runs": [
+    "A",
+    "B",
+    "C"
+   ],
+   "settings": "identical to the pilot: reasoning enabled (adaptive), verbosity medium, max_tokens 9000, streaming, the pilot's system prompt"
+  },
+  "gemma": {
+   "model": "google/gemma-4-31b-it",
+   "version": "google/gemma-4-31b-it-20260402",
+   "endpoint": "deepinfra/fp8",
+   "passes": [
+    1,
+    2
+   ],
+   "settings": "identical to the pilot: temperature 0.7, max_tokens 9000, the pilot's checker prompt"
+  },
+  "retries": "as the pilot: an empty reply up to 3 tries; a 429 or an outage up to 6 tries with backoff; calls cut by local sleep asked again without counting as tries",
+  "runC": "run C: a third independent Haiku answer with identical settings; it is never a first answer, only the third signal (detection) or the judge (correction)"
+ },
+ "grader": "grader v2 (lib/grade2.mjs, sha256 daabcbacc077184aa91ac01fb088683dc939ae98921a7834485e8997972c659c)",
+ "strategies": {
+  "B3": "exactly the frozen pilot definition (adaptive/pilot-analysis.mjs, sha256 309c69e2...): Claude run r is the first answer and the other run the second; if the second is readable and differs, ask Gemma pass 1; replace with the second answer only if Gemma gives it; otherwise keep (and send for review if Gemma matches neither)",
+  "claudeAlone": "the same two Claude answers; when they differ, the one with the higher stated confidence wins (ties and missing confidences keep the first); no open model",
+  "b3Below90": "B3 applied only when the first answer's stated confidence is below 90 (a missing confidence counts as below)",
+  "CCC": "same-model correction: when Claude's first two answers differ, replace with the second only if Claude's run C gives it; otherwise keep the first (send for review if run C matches neither); equal to a majority of three Claude answers with ties keeping the first",
+  "CCGG": "cross-model correction at the third Claude answer's cost: when the first two differ, Gemma's two passes vote; replace with the second if more passes give the second than the first; ties keep the first"
+ },
+ "detectionFeatures": {
+  "conf": "stated confidence / 100, clamped to [0, 1]; missing -> 0.5",
+  "self": "1 if the other Claude run is readable and differs from this answer, else 0",
+  "selfMiss": "1 if the other Claude run is missing or unreadable",
+  "gemma": "1 if Gemma pass 1 is readable and differs from this answer, else 0",
+  "gemmaMiss": "1 if Gemma pass 1 is missing or unreadable",
+  "third": "1 if Claude run C is readable and differs from this answer, else 0",
+  "thirdMiss": "1 if Claude run C is missing or unreadable",
+  "gemma2": "1 if Gemma pass 2 is readable and differs from this answer, else 0",
+  "gemma2Miss": "1 if Gemma pass 2 is missing or unreadable"
+ },
+ "models": {
+  "M1": "confidence only",
+  "M2": "confidence + Claude's self-disagreement",
+  "M3": "confidence + Claude's self-disagreement + Gemma's disagreement",
+  "M3c": "confidence + Claude's self-disagreement + Claude run C's disagreement (same-model)",
+  "M3gg": "M3 + Gemma pass 2's disagreement (cross-model at the third Claude answer's cost)"
+ },
+ "frozenCoefficients": {
+  "M1": {
+   "intercept": 1.455827,
+   "conf": -3.298379
+  },
+  "M2": {
+   "intercept": 0.715762,
+   "conf": -2.918546,
+   "self": 2.053409,
+   "selfMiss": 0.299467
+  },
+  "M3": {
+   "intercept": -1.197988,
+   "conf": -1.582107,
+   "self": 1.492444,
+   "selfMiss": 0.280547,
+   "gemma": 2.181347,
+   "gemmaMiss": 0.227279
+  }
+ },
+ "coefficientFit": "logistic regression with an L2 penalty of 1 on the slopes, fitted once on all 330 readable pilot Haiku answers (validation-b3/prep.mjs); applied unchanged to the new questions",
+ "primaryDetectionMetric": "AUROC, as specified by the user; log-loss is evaluated alongside it as a pre-registered secondary test, not as a replacement",
+ "reviewRates": [
+  0.05,
+  0.1,
+  0.2,
+  0.3
+ ],
+ "reviewTieBreak": "answers with equal risk are ordered by sha256('v-b3-tie:' + question id + '|' + run)",
+ "calibration": "logistic recalibration intercept and slope; expected calibration error over 10 equal-width bins of predicted risk; a reliability table over the same bins",
+ "safetyLimitBrokenPer100": 1,
+ "tests": {
+  "primaryFamily": {
+   "alphaOneSided": 0.025,
+   "method": "Holm over 2 hypotheses",
+   "hypotheses": {
+    "H_C": "correction: B3 net errors prevented per 100 > 0 AND B3 broken per 100 < 1 (intersection-union: p = the larger of the two)",
+    "H_D": "detection, Gemma's increment: AUROC(M3) - AUROC(M2) > 0"
+   }
+  },
+  "secondaryFamily": {
+   "alphaOneSided": 0.025,
+   "method": "Holm over 6 hypotheses",
+   "hypotheses": {
+    "S1": "Claude's self-disagreement: AUROC(M2) - AUROC(M1) > 0",
+    "S2": "Claude's self-disagreement: log-loss(M1) - log-loss(M2) > 0",
+    "S3": "Gemma's increment: log-loss(M2) - log-loss(M3) > 0",
+    "S4": "Claude alone: net errors prevented per 100 > 0",
+    "S5": "Gemma's increment in correction: B3 net - Claude alone net > 0",
+    "S6": "B3 below confidence 90: net errors prevented per 100 > 0"
+   }
+  },
+  "exploratory": "everything else, as estimates with 95% intervals and no tests: AUPRC; Brier; calibration; errors captured and precision at each review rate; AUROC(M3) - AUROC(M1); log-loss(M1) - log-loss(M3); broken answers of Claude alone; Gemma pass 2; by source; end-to-end accuracy with missing answers counted wrong; the optional run C comparisons; also: M3c - M2 (a third Claude answer against none), M3gg - M3, the per-1,000 benefit at each review rate for every pair of models, and latency and actual cost per pipeline",
+  "secondaryFamilyCrossModel": {
+   "alphaOneSided": 0.025,
+   "method": "Holm over 6 hypotheses",
+   "hypotheses": {
+    "X1": "correction accuracy: net(B3, Claude + Claude + Gemma) - net(Claude + Claude + Claude) > 0",
+    "X2": "incorrect corrections: broken(Claude + Claude + Claude) - broken(B3) > 0",
+    "X3": "detection: AUROC(M3) - AUROC(M3c) > 0",
+    "X4": "detection at equal cost: AUROC(M3gg) - AUROC(M3c) > 0",
+    "X5": "correction at equal cost: net(two Gemma passes vote) - net(Claude + Claude + Claude) > 0",
+    "X6": "practical: extra mistakes caught per 1,000 answers, M3 - M3c, mean over the 5%, 10%, 20% and 30% review rates > 0"
+   }
+  }
+ },
+ "practicalThresholds": {
+  "detectionAUROCIncrement": 0.02,
+  "correctionNetIncrementPer100": 0.5,
+  "use": "for interpretation only: an increment is called not practically meaningful if its 95% upper bound is below the threshold; the thresholds are not used to size the study",
+  "correctionBrokenDifferencePer100": 0.5,
+  "mistakesCaughtPer1000": 5
+ },
+ "plannedEffects": {
+  "rule": "half the pilot's estimate for every comparison; B3 net rounded to +1.25 per 100; the safety limit planned at a true broken rate of 0.5 per 100",
+  "values": {
+   "H_C1": 1.25,
+   "H_C2": 0.5,
+   "H_D": 0.0191,
+   "S1": 0.0313,
+   "S2": 0.0328,
+   "S3": 0.0337,
+   "S4": 0.9091,
+   "S5": 0.303,
+   "S6": 1.25
+  },
+  "crossModelScenarios": "no pilot data exist for a third Claude answer: power is shown if a third Claude answer adds nothing beyond the first two (detection) or judges as Claude's stated confidence does (correction), and at half of those differences",
+  "kScenarios": {
+   "label": "projection",
+   "k": "the share of Gemma's measured incremental detection benefit that a third Claude answer delivers (an assumption: the pilot had no third Claude answer). k = 0: a third Claude answer adds nothing; k = 100%: it matches Gemma",
+   "measuredInputs": {
+    "gemmaAUROCIncrement": {
+     "est": 0.0382,
+     "basis": "measured: AUROC(M3) − AUROC(M2), pilot out-of-fold"
+    },
+    "twoGemmaPassesAUROCIncrement": {
+     "est": 0.046,
+     "basis": "measured: AUROC(M3gg) − AUROC(M2)"
+    },
+    "gemmaMistakesCaughtPer1000": {
+     "est": 11.4,
+     "basis": "measured: extra mistakes caught per 1,000 answers, M3 − M2, mean over the four review rates"
+    }
+   },
+   "method": "normal approximation at 3,200 questions with the per-question standard errors measured in the pilot; alpha = 0.025/6 per claim (Holm's first step, a lower bound on Holm's power)",
+   "detection": {
+    "X3": {
+     "k=0%": {
+      "trueDifference": 0.03819,
+      "crossModelBetter": 0.998,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.002
+     },
+     "k=100%": {
+      "trueDifference": 0,
+      "crossModelBetter": 0.004,
+      "sameModelBetter": 0.004,
+      "equivalent": 0.19,
+      "inconclusive": 0.802
+     },
+     "k=25%": {
+      "trueDifference": 0.02865,
+      "crossModelBetter": 0.931,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.069
+     },
+     "k=50%": {
+      "trueDifference": 0.0191,
+      "crossModelBetter": 0.544,
+      "sameModelBetter": 0,
+      "equivalent": 0.005,
+      "inconclusive": 0.451
+     },
+     "k=75%": {
+      "trueDifference": 0.009549,
+      "crossModelBetter": 0.103,
+      "sameModelBetter": 0,
+      "equivalent": 0.075,
+      "inconclusive": 0.822
+     }
+    },
+    "X4": {
+     "k=0%": {
+      "trueDifference": 0.04597,
+      "crossModelBetter": 1,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0
+     },
+     "k=100%": {
+      "trueDifference": 0.007778,
+      "crossModelBetter": 0.053,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.947
+     },
+     "k=25%": {
+      "trueDifference": 0.03642,
+      "crossModelBetter": 0.984,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.016
+     },
+     "k=50%": {
+      "trueDifference": 0.02688,
+      "crossModelBetter": 0.815,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.185
+     },
+     "k=75%": {
+      "trueDifference": 0.01733,
+      "crossModelBetter": 0.36,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.64
+     }
+    },
+    "X6": {
+     "k=0%": {
+      "trueDifference": 11.36,
+      "crossModelBetter": 1,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0
+     },
+     "k=100%": {
+      "trueDifference": 0,
+      "crossModelBetter": 0.004,
+      "sameModelBetter": 0.004,
+      "equivalent": 0.691,
+      "inconclusive": 0.3
+     },
+     "k=25%": {
+      "trueDifference": 8.523,
+      "crossModelBetter": 1,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0
+     },
+     "k=50%": {
+      "trueDifference": 5.682,
+      "crossModelBetter": 0.935,
+      "sameModelBetter": 0,
+      "equivalent": 0.001,
+      "inconclusive": 0.064
+     },
+     "k=75%": {
+      "trueDifference": 2.841,
+      "crossModelBetter": 0.287,
+      "sameModelBetter": 0,
+      "equivalent": 0.144,
+      "inconclusive": 0.569
+     }
+    }
+   },
+   "sensitivity": {
+    "gemmaBenefitHalved": {
+     "X3": {
+      "k=0%": {
+       "trueDifference": 0.0191,
+       "crossModelBetter": 0.544,
+       "sameModelBetter": 0,
+       "equivalent": 0.005,
+       "inconclusive": 0.451
+      },
+      "k=100%": {
+       "trueDifference": 0,
+       "crossModelBetter": 0.004,
+       "sameModelBetter": 0.004,
+       "equivalent": 0.19,
+       "inconclusive": 0.802
+      },
+      "k=25%": {
+       "trueDifference": 0.01432,
+       "crossModelBetter": 0.282,
+       "sameModelBetter": 0,
+       "equivalent": 0.024,
+       "inconclusive": 0.694
+      },
+      "k=50%": {
+       "trueDifference": 0.009549,
+       "crossModelBetter": 0.103,
+       "sameModelBetter": 0,
+       "equivalent": 0.075,
+       "inconclusive": 0.822
+      },
+      "k=75%": {
+       "trueDifference": 0.004774,
+       "crossModelBetter": 0.026,
+       "sameModelBetter": 0,
+       "equivalent": 0.151,
+       "inconclusive": 0.823
+      }
+     },
+     "X4": {
+      "k=0%": {
+       "trueDifference": 0.02299,
+       "crossModelBetter": 0.65,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.35
+      },
+      "k=100%": {
+       "trueDifference": 0.003889,
+       "crossModelBetter": 0.017,
+       "sameModelBetter": 0.001,
+       "equivalent": 0,
+       "inconclusive": 0.982
+      },
+      "k=25%": {
+       "trueDifference": 0.01821,
+       "crossModelBetter": 0.404,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.596
+      },
+      "k=50%": {
+       "trueDifference": 0.01344,
+       "crossModelBetter": 0.192,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.808
+      },
+      "k=75%": {
+       "trueDifference": 0.008663,
+       "crossModelBetter": 0.067,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.933
+      }
+     },
+     "X6": {
+      "k=0%": {
+       "trueDifference": 5.682,
+       "crossModelBetter": 0.935,
+       "sameModelBetter": 0,
+       "equivalent": 0.001,
+       "inconclusive": 0.064
+      },
+      "k=100%": {
+       "trueDifference": 0,
+       "crossModelBetter": 0.004,
+       "sameModelBetter": 0.004,
+       "equivalent": 0.691,
+       "inconclusive": 0.3
+      },
+      "k=25%": {
+       "trueDifference": 4.261,
+       "crossModelBetter": 0.684,
+       "sameModelBetter": 0,
+       "equivalent": 0.018,
+       "inconclusive": 0.298
+      },
+      "k=50%": {
+       "trueDifference": 2.841,
+       "crossModelBetter": 0.287,
+       "sameModelBetter": 0,
+       "equivalent": 0.144,
+       "inconclusive": 0.569
+      },
+      "k=75%": {
+       "trueDifference": 1.42,
+       "crossModelBetter": 0.055,
+       "sameModelBetter": 0,
+       "equivalent": 0.472,
+       "inconclusive": 0.473
+      }
+     }
+    },
+    "standardErrorsTimes1_25": {
+     "X3": {
+      "k=0%": {
+       "trueDifference": 0.03819,
+       "crossModelBetter": 0.961,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.039
+      },
+      "k=100%": {
+       "trueDifference": 0,
+       "crossModelBetter": 0.004,
+       "sameModelBetter": 0.004,
+       "equivalent": 0,
+       "inconclusive": 0.992
+      },
+      "k=25%": {
+       "trueDifference": 0.02865,
+       "crossModelBetter": 0.745,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.255
+      },
+      "k=50%": {
+       "trueDifference": 0.0191,
+       "crossModelBetter": 0.33,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.67
+      },
+      "k=75%": {
+       "trueDifference": 0.009549,
+       "crossModelBetter": 0.062,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.938
+      }
+     },
+     "X4": {
+      "k=0%": {
+       "trueDifference": 0.04597,
+       "crossModelBetter": 0.986,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.014
+      },
+      "k=100%": {
+       "trueDifference": 0.007778,
+       "crossModelBetter": 0.034,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.965
+      },
+      "k=25%": {
+       "trueDifference": 0.03642,
+       "crossModelBetter": 0.884,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.116
+      },
+      "k=50%": {
+       "trueDifference": 0.02688,
+       "crossModelBetter": 0.575,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.425
+      },
+      "k=75%": {
+       "trueDifference": 0.01733,
+       "crossModelBetter": 0.208,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.792
+      }
+     },
+     "X6": {
+      "k=0%": {
+       "trueDifference": 11.36,
+       "crossModelBetter": 1,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0
+      },
+      "k=100%": {
+       "trueDifference": 0,
+       "crossModelBetter": 0.004,
+       "sameModelBetter": 0.004,
+       "equivalent": 0.226,
+       "inconclusive": 0.766
+      },
+      "k=25%": {
+       "trueDifference": 8.523,
+       "crossModelBetter": 0.991,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.009
+      },
+      "k=50%": {
+       "trueDifference": 5.682,
+       "crossModelBetter": 0.754,
+       "sameModelBetter": 0,
+       "equivalent": 0.001,
+       "inconclusive": 0.245
+      },
+      "k=75%": {
+       "trueDifference": 2.841,
+       "crossModelBetter": 0.164,
+       "sameModelBetter": 0,
+       "equivalent": 0.059,
+       "inconclusive": 0.777
+      }
+     }
+    },
+    "standardErrorsTimes1_5": {
+     "X3": {
+      "k=0%": {
+       "trueDifference": 0.03819,
+       "crossModelBetter": 0.848,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.152
+      },
+      "k=100%": {
+       "trueDifference": 0,
+       "crossModelBetter": 0.004,
+       "sameModelBetter": 0.004,
+       "equivalent": 0,
+       "inconclusive": 0.992
+      },
+      "k=25%": {
+       "trueDifference": 0.02865,
+       "crossModelBetter": 0.544,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.456
+      },
+      "k=50%": {
+       "trueDifference": 0.0191,
+       "crossModelBetter": 0.21,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.79
+      },
+      "k=75%": {
+       "trueDifference": 0.009549,
+       "crossModelBetter": 0.043,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.957
+      }
+     },
+     "X4": {
+      "k=0%": {
+       "trueDifference": 0.04597,
+       "crossModelBetter": 0.918,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.082
+      },
+      "k=100%": {
+       "trueDifference": 0.007778,
+       "crossModelBetter": 0.025,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.974
+      },
+      "k=25%": {
+       "trueDifference": 0.03642,
+       "crossModelBetter": 0.711,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.289
+      },
+      "k=50%": {
+       "trueDifference": 0.02688,
+       "crossModelBetter": 0.389,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.611
+      },
+      "k=75%": {
+       "trueDifference": 0.01733,
+       "crossModelBetter": 0.132,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.868
+      }
+     },
+     "X6": {
+      "k=0%": {
+       "trueDifference": 11.36,
+       "crossModelBetter": 0.998,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.002
+      },
+      "k=100%": {
+       "trueDifference": 0,
+       "crossModelBetter": 0.004,
+       "sameModelBetter": 0.004,
+       "equivalent": 0,
+       "inconclusive": 0.992
+      },
+      "k=25%": {
+       "trueDifference": 8.523,
+       "crossModelBetter": 0.935,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.065
+      },
+      "k=50%": {
+       "trueDifference": 5.682,
+       "crossModelBetter": 0.552,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.448
+      },
+      "k=75%": {
+       "trueDifference": 2.841,
+       "crossModelBetter": 0.105,
+       "sameModelBetter": 0,
+       "equivalent": 0,
+       "inconclusive": 0.895
+      }
+     }
+    }
+   },
+   "correction": {
+    "X1": {
+     "k=0%": {
+      "trueDifference": 0.6061,
+      "crossModelBetter": 0.197,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.803
+     },
+     "k=100%": {
+      "trueDifference": 0,
+      "crossModelBetter": 0.004,
+      "sameModelBetter": 0.004,
+      "equivalent": 0,
+      "inconclusive": 0.992
+     },
+     "k=25%": {
+      "trueDifference": 0.4545,
+      "crossModelBetter": 0.097,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.903
+     },
+     "k=50%": {
+      "trueDifference": 0.303,
+      "crossModelBetter": 0.04,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.959
+     },
+     "k=75%": {
+      "trueDifference": 0.1515,
+      "crossModelBetter": 0.014,
+      "sameModelBetter": 0.001,
+      "equivalent": 0,
+      "inconclusive": 0.985
+     }
+    },
+    "X2": {
+     "k=0%": {
+      "trueDifference": 0.6061,
+      "crossModelBetter": 0.913,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.086
+     },
+     "k=100%": {
+      "trueDifference": 0,
+      "crossModelBetter": 0.004,
+      "sameModelBetter": 0.004,
+      "equivalent": 0.492,
+      "inconclusive": 0.499
+     },
+     "k=25%": {
+      "trueDifference": 0.4545,
+      "crossModelBetter": 0.641,
+      "sameModelBetter": 0,
+      "equivalent": 0.01,
+      "inconclusive": 0.349
+     },
+     "k=50%": {
+      "trueDifference": 0.303,
+      "crossModelBetter": 0.262,
+      "sameModelBetter": 0,
+      "equivalent": 0.087,
+      "inconclusive": 0.652
+     },
+     "k=75%": {
+      "trueDifference": 0.1515,
+      "crossModelBetter": 0.051,
+      "sameModelBetter": 0,
+      "equivalent": 0.32,
+      "inconclusive": 0.63
+     }
+    },
+    "X5": {
+     "k=0%": {
+      "trueDifference": 1.818,
+      "crossModelBetter": 1,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0
+     },
+     "k=100%": {
+      "trueDifference": 1.212,
+      "crossModelBetter": 0.952,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.048
+     },
+     "k=25%": {
+      "trueDifference": 1.667,
+      "crossModelBetter": 0.999,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.001
+     },
+     "k=50%": {
+      "trueDifference": 1.515,
+      "crossModelBetter": 0.997,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.003
+     },
+     "k=75%": {
+      "trueDifference": 1.364,
+      "crossModelBetter": 0.986,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.014
+     }
+    },
+    "X5ifSecondGemmaPassAddsNothing": {
+     "k=0%": {
+      "trueDifference": 0.6061,
+      "crossModelBetter": 0.312,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.688
+     },
+     "k=100%": {
+      "trueDifference": 0,
+      "crossModelBetter": 0.004,
+      "sameModelBetter": 0.004,
+      "equivalent": 0,
+      "inconclusive": 0.992
+     },
+     "k=25%": {
+      "trueDifference": 0.4545,
+      "crossModelBetter": 0.152,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.848
+     },
+     "k=50%": {
+      "trueDifference": 0.303,
+      "crossModelBetter": 0.059,
+      "sameModelBetter": 0,
+      "equivalent": 0,
+      "inconclusive": 0.941
+     },
+     "k=75%": {
+      "trueDifference": 0.1515,
+      "crossModelBetter": 0.018,
+      "sameModelBetter": 0.001,
+      "equivalent": 0,
+      "inconclusive": 0.981
+     }
+    },
+    "assumption": "C+C+C = Claude-judged + k x (B3 - Claude-judged): the third Claude answer as judge recovers k of Gemma's measured correction advantage"
+   }
+  },
+  "verdictScenarios": {
+   "label": "projection; k and the correlations between statistics are assumptions",
+   "method": "100,000 draws per cell from a normal model of the six statistics at 3,200 questions (pilot standard errors); one-sided normal p-values; Holm across X1-X6 for each claim type at 0.025, as in the analysis; then the two verdicts. The bootstrap p-values of the real analysis are approximated by normal ones.",
+   "correlations": {
+    "main": "0.7 among the detection statistics (X3, X4, X6), 0.5 among the correction statistics (X1, X2, X5), 0 between the blocks",
+    "low": "0.4 among detection",
+    "high": "0.9 among detection"
+   },
+   "source": "prep-v3-verdicts.json (prep-v3-verdicts.mjs)",
+   "main": {
+    "k=0%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=25%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=50%": {
+     "detection": {
+      "cross-model advantage": 0.96,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.04
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=75%": {
+     "detection": {
+      "cross-model advantage": 0.47,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.14,
+      "inconclusive": 0.38
+     },
+     "correction": {
+      "cross-model advantage": 0.99,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.01
+     }
+    },
+    "k=100%": {
+     "detection": {
+      "cross-model advantage": 0.06,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.69,
+      "inconclusive": 0.24
+     },
+     "correction": {
+      "cross-model advantage": 0.95,
+      "same-model advantage": 0,
+      "mixed": 0.01,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.05
+     }
+    }
+   },
+   "detectionCorrelationLow": {
+    "k=0%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=25%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=50%": {
+     "detection": {
+      "cross-model advantage": 0.98,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.02
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=75%": {
+     "detection": {
+      "cross-model advantage": 0.54,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.12,
+      "inconclusive": 0.34
+     },
+     "correction": {
+      "cross-model advantage": 0.99,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.01
+     }
+    },
+    "k=100%": {
+     "detection": {
+      "cross-model advantage": 0.07,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.67,
+      "inconclusive": 0.25
+     },
+     "correction": {
+      "cross-model advantage": 0.95,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.05
+     }
+    }
+   },
+   "detectionCorrelationHigh": {
+    "k=0%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=25%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=50%": {
+     "detection": {
+      "cross-model advantage": 0.95,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.05
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=75%": {
+     "detection": {
+      "cross-model advantage": 0.42,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.15,
+      "inconclusive": 0.43
+     },
+     "correction": {
+      "cross-model advantage": 0.99,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.01
+     }
+    },
+    "k=100%": {
+     "detection": {
+      "cross-model advantage": 0.06,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.7,
+      "inconclusive": 0.23
+     },
+     "correction": {
+      "cross-model advantage": 0.95,
+      "same-model advantage": 0,
+      "mixed": 0.01,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.05
+     }
+    }
+   },
+   "gemmaBenefitHalved": {
+    "k=0%": {
+     "detection": {
+      "cross-model advantage": 0.96,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.04
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=25%": {
+     "detection": {
+      "cross-model advantage": 0.77,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.02,
+      "inconclusive": 0.22
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=50%": {
+     "detection": {
+      "cross-model advantage": 0.39,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.15,
+      "inconclusive": 0.46
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=75%": {
+     "detection": {
+      "cross-model advantage": 0.12,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.48,
+      "inconclusive": 0.4
+     },
+     "correction": {
+      "cross-model advantage": 0.99,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.01
+     }
+    },
+    "k=100%": {
+     "detection": {
+      "cross-model advantage": 0.02,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.71,
+      "inconclusive": 0.26
+     },
+     "correction": {
+      "cross-model advantage": 0.95,
+      "same-model advantage": 0,
+      "mixed": 0.01,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.05
+     }
+    }
+   },
+   "standardErrors125": {
+    "k=0%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     }
+    },
+    "k=25%": {
+     "detection": {
+      "cross-model advantage": 0.99,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.01
+     },
+     "correction": {
+      "cross-model advantage": 0.99,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.01
+     }
+    },
+    "k=50%": {
+     "detection": {
+      "cross-model advantage": 0.83,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.17
+     },
+     "correction": {
+      "cross-model advantage": 0.96,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.04
+     }
+    },
+    "k=75%": {
+     "detection": {
+      "cross-model advantage": 0.3,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.06,
+      "inconclusive": 0.64
+     },
+     "correction": {
+      "cross-model advantage": 0.9,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.1
+     }
+    },
+    "k=100%": {
+     "detection": {
+      "cross-model advantage": 0.04,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.22,
+      "inconclusive": 0.73
+     },
+     "correction": {
+      "cross-model advantage": 0.79,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.21
+     }
+    }
+   },
+   "correctionSecondGemmaPassAddsNothing": {
+    "k=0%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 0.95,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.05
+     }
+    },
+    "k=25%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 0.75,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.25
+     }
+    },
+    "k=50%": {
+     "detection": {
+      "cross-model advantage": 0.96,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.04
+     },
+     "correction": {
+      "cross-model advantage": 0.37,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.63
+     }
+    },
+    "k=75%": {
+     "detection": {
+      "cross-model advantage": 0.45,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.15,
+      "inconclusive": 0.4
+     },
+     "correction": {
+      "cross-model advantage": 0.08,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.92
+     }
+    },
+    "k=100%": {
+     "detection": {
+      "cross-model advantage": 0.06,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.69,
+      "inconclusive": 0.24
+     },
+     "correction": {
+      "cross-model advantage": 0.01,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.98
+     }
+    }
+   },
+   "correctionEffectsHalved": {
+    "k=0%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 0.82,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.18
+     }
+    },
+    "k=25%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 0.73,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.27
+     }
+    },
+    "k=50%": {
+     "detection": {
+      "cross-model advantage": 0.96,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.04
+     },
+     "correction": {
+      "cross-model advantage": 0.6,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.4
+     }
+    },
+    "k=75%": {
+     "detection": {
+      "cross-model advantage": 0.46,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.15,
+      "inconclusive": 0.39
+     },
+     "correction": {
+      "cross-model advantage": 0.44,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.56
+     }
+    },
+    "k=100%": {
+     "detection": {
+      "cross-model advantage": 0.06,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.69,
+      "inconclusive": 0.24
+     },
+     "correction": {
+      "cross-model advantage": 0.32,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.67
+     }
+    }
+   },
+   "correctionBoth": {
+    "k=0%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 0.39,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.61
+     }
+    },
+    "k=25%": {
+     "detection": {
+      "cross-model advantage": 1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0
+     },
+     "correction": {
+      "cross-model advantage": 0.22,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.78
+     }
+    },
+    "k=50%": {
+     "detection": {
+      "cross-model advantage": 0.95,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.05
+     },
+     "correction": {
+      "cross-model advantage": 0.1,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.89
+     }
+    },
+    "k=75%": {
+     "detection": {
+      "cross-model advantage": 0.45,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.15,
+      "inconclusive": 0.41
+     },
+     "correction": {
+      "cross-model advantage": 0.04,
+      "same-model advantage": 0,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.96
+     }
+    },
+    "k=100%": {
+     "detection": {
+      "cross-model advantage": 0.06,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.7,
+      "inconclusive": 0.24
+     },
+     "correction": {
+      "cross-model advantage": 0.01,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.98
+     }
+    }
+   },
+   "allEquivalent": {
+    "main": {
+     "detection": {
+      "cross-model advantage": 0.01,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.71,
+      "inconclusive": 0.27
+     },
+     "correction": {
+      "cross-model advantage": 0.01,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.98
+     }
+    },
+    "standardErrors125": {
+     "detection": {
+      "cross-model advantage": 0.01,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0.23,
+      "inconclusive": 0.76
+     },
+     "correction": {
+      "cross-model advantage": 0.01,
+      "same-model advantage": 0.01,
+      "mixed": 0,
+      "no practically meaningful advantage": 0,
+      "inconclusive": 0.98
+     }
+    }
+   }
+  },
+  "whyX5HasMorePowerThanX1": {
+   "label": "measured (pilot, 330 Haiku answers) and projection",
+   "counts": {
+    "B3": {
+     "net": 8,
+     "broken": 1,
+     "fixed": 9
+    },
+    "twoGemmaPassesVote": {
+     "net": 12,
+     "broken": 0,
+     "fixed": 12
+    },
+    "claudeJudged": {
+     "net": 6,
+     "broken": 3,
+     "fixed": 9
+    }
+   },
+   "X1": {
+    "planningDifferencePer100": 0.606,
+    "perQuestionSE": 17.814,
+    "standardized": 0.034
+   },
+   "X5": {
+    "planningDifferencePer100": 1.818,
+    "perQuestionSE": 14.794,
+    "standardized": 0.123
+   },
+   "ratio": {
+    "standardizedEffect": 3.612,
+    "fromEffectSize": 3,
+    "fromSmallerSE": 1.204
+   },
+   "caveat": "X5's planning effect rests on a 4-answer pilot difference (the two-pass vote's net 12 against B3's net 8, of 330); if the second Gemma pass adds nothing, X5's power falls to that of X1 with X5's SE (0.31 at k = 0)"
+  }
+ },
+ "bootstrap": {
+  "unit": "question (all answers to a question are resampled together)",
+  "resamples": 10000,
+  "seed": "validation-b3-boot",
+  "pValue": "the share of resamples at or beyond the null boundary",
+  "intervals": "percentile 95%"
+ },
+ "missing": {
+  "firstAnswer": "a Claude answer that is missing or unreadable is not a unit of analysis (the frozen rule: no strategy replaces a missing answer); its rate is reported, and end-to-end accuracy with missing answers counted wrong is reported as a secondary outcome",
+  "secondAnswer": "B3 and Claude alone keep the first answer; for the models, self = 0 and selfMiss = 1",
+  "gemma": "B3 keeps the first answer; for the models, gemma = 0 and gemmaMiss = 1",
+  "confidence": "set to 0.5 for the models; counts as below every B3 threshold; Claude alone treats it as the lowest confidence; a sensitivity analysis sets it to 0",
+  "questions": "a question with no readable Claude answer contributes no unit; the count is reported",
+  "runC": "a missing or unreadable run C: Claude + Claude + Claude keeps the first answer; for M3c, third = 0 and thirdMiss = 1",
+  "gemma2": "a missing Gemma pass 2: in the two-pass vote it casts no vote; for M3gg, gemma2 = 0 and gemma2Miss = 1"
+ },
+ "budget": {
+  "expectedUSD": 47.44,
+  "hardCapUSD": 75,
+  "basis": "pilot billing per question by source, every billed attempt included: BIG-Bench Extra Hard $0.01499, Omni-MATH $0.01169 (run C estimated as the mean of runs A and B)",
+  "reservation": "each question reserves its worst case (0.0653 USD: every call at max_tokens, 3 billed tries) only while it runs",
+  "keyLimit": "the OpenRouter key has $1.93 left; it needs at least $75 more before the run",
+  "status": "unchanged from v2, NOT authorised: the paid run needs the user's separate go-ahead after freezing, and a key top-up by the user"
+ },
+ "stopping": "stop when every question is complete, or when the cap would be passed (then analyse the completed prefix of the fixed order and report the power achieved); no accuracy or detection result is looked at before the end",
+ "version": "v3 (v2 plus the revisions asked for before freezing on 2026-12-15; v1 and v2 kept unchanged)",
+ "crossModelFits": "for the cross-model family, M3, M3c and M3gg are fitted the same way within the new data: logistic, L2 penalty 1, 10-fold cross-validation grouped by question, seed validation-b3-cv; their out-of-fold predictions are compared. (M3c cannot be fitted in advance: the pilot has no third Claude answer.) The primary H_D keeps v1's frozen coefficients.",
+ "decisionRule": {
+  "pValue": "one-sided, from the 10,000 stratified question resamples: the share of resamples with the statistic at or beyond the null boundary",
+  "primary": "unchanged from v1: H_C and H_D, Holm at a one-sided family-wise 0.025; H_C enters with p = max(p_C1, p_C2) (C1: B3 net > 0; C2: B3 broken < 1 per 100)",
+  "familyA": "unchanged from v1: S1-S6, Holm at a one-sided family-wise 0.025",
+  "familyB": {
+   "sign": "X1-X6 are each signed so that a positive value favours cross-model (Claude + Claude + Gemma) over same-model (Claude + Claude + Claude)",
+   "claimTypes": {
+    "crossModelBetter": "H0: X <= 0 against X > 0; p = the share of resamples with X <= 0",
+    "sameModelBetter": "H0: X >= 0 against X < 0; p = the share of resamples with X >= 0",
+    "equivalent": "two one-sided tests (TOST): H0: |X| >= margin against |X| < margin; p = the larger of the shares with X >= +margin and with X <= -margin"
+   },
+   "multiplicity": "each claim type on its own: Holm across X1-X6 at a one-sided family-wise 0.025. Cross-model and same-model superiority get the same alpha, the same family and the same procedure, so neither direction is favoured; together they form a two-sided test at 0.05. Error bound: at most 0.025 for each claim type, at most 0.075 across the three combined (union bound)",
+   "margins": {
+    "X1": {
+     "value": 0.5,
+     "unit": "net corrections per 100 answers"
+    },
+    "X2": {
+     "value": 0.5,
+     "unit": "broken answers per 100"
+    },
+    "X3": {
+     "value": 0.02,
+     "unit": "AUROC"
+    },
+    "X4": {
+     "value": 0.02,
+     "unit": "AUROC"
+    },
+    "X5": {
+     "value": 0.5,
+     "unit": "net corrections per 100 answers"
+    },
+    "X6": {
+     "value": 5,
+     "unit": "mistakes caught per 1,000 answers"
+    }
+   },
+   "marginsSource": "unchanged from v2 (practicalThresholds); fixed before any validation data",
+   "classes": {
+    "cross-model better": "cross-model superiority rejected by Holm",
+    "same-model better": "same-model superiority rejected by Holm",
+    "cross-model better, within the margin": "cross-model superiority AND equivalence both rejected: a real difference smaller than the margin",
+    "same-model better, within the margin": "the mirror image",
+    "equivalent within the margin": "only equivalence rejected",
+    "inconclusive": "none rejected"
+   },
+   "verdicts": {
+    "choice": "made by the user on 2026-12-15, before any data, in these words: 'Choose the practical measure in §12 for the overall detection verdict, while retaining all other pre-registered statistical comparisons. Require formal equivalence within ±5 mistakes per 1,000 before claiming no practically meaningful detection advantage. Keep correction and detection verdicts separate. Report results at each individual review rate as well as their average.'",
+    "detection": {
+     "comparisons": [
+      "X3",
+      "X4",
+      "X6"
+     ],
+     "noAdvantageNeeds": "X6 equivalent within +-5 mistakes caught per 1,000 answers (two one-sided tests, Holm), and no directional claim on X3, X4 or X6"
+    },
+    "correction": {
+     "comparisons": [
+      "X1",
+      "X2",
+      "X5"
+     ],
+     "noAdvantageNeeds": "X1 equivalent within +-0.5 net corrections per 100 answers (two one-sided tests, Holm), and no directional claim on X1, X2 or X5. Projected chance about 0 at this size: a stated limitation"
+    },
+    "rules": {
+     "mixed": "at least one comparison of the verdict cross-model better and at least one same-model better",
+     "cross-model advantage": "at least one comparison of the verdict cross-model better, none same-model better; reported as 'smaller than the practical margin' when every such comparison is also equivalent within its margin",
+     "same-model advantage": "the mirror image",
+     "no practically meaningful advantage": "no directional claim within the verdict, and its practical measure (X6 for detection, X1 for correction) equivalent within its margin",
+     "inconclusive": "anything else"
+    },
+    "multiplicity": "unchanged: Holm across all six comparisons for each claim type, so splitting the verdict does not loosen error control",
+    "replacesSingleOverallVerdict": "v3's earlier single verdict ('no measurable advantage either way' needing X3, X4 and X6 all equivalent) is replaced by the two verdicts above"
+   }
+  },
+  "intervals": "two-sided 95% percentile intervals from the same resamples for every estimate",
+  "replaces": "v2's 'reverse' class (descriptive, interval-based) is replaced by the tested same-model claim, and v2's 'no practically meaningful difference' (interval inside the margin) by the TOST equivalence test, each with its own Holm"
+ },
+ "labels": {
+  "measured": "computed from pilot data",
+  "assumption": "a scenario, not observed",
+  "projection": "arithmetic combining measured values and assumptions"
+ },
+ "seeds": {
+  "questions": "validation-b3-haiku-20261215 (the plan's; used once, after freezing)",
+  "dryRun": "validation-b3-dryrun-mock (the mock dry run only; its questions went only to the local mock)",
+  "crossValidation": "validation-b3-cv",
+  "bootstrap": "validation-b3-boot",
+  "twoLevelBootstrap": "validation-b3-boot-two-level",
+  "reviewTieBreak": "sha256 of 'v-b3-tie:<question id>|<run>'"
+ },
+ "subgroups": {
+  "status": "descriptive; not tested; no subgroup result changes a pre-registered conclusion",
+  "groups": [
+   "BIG-Bench Extra Hard (all tasks)",
+   "Omni-MATH",
+   "each BIG-Bench Extra Hard task (18)",
+   "Omni-MATH difficulty 6-6.5, 7-7.5 and 8-9.5",
+   "answer type: numeric, option letter, single word"
+  ],
+  "statistics": [
+   "accuracy before correction",
+   "B3 net and broken",
+   "C+C+C net and broken",
+   "Claude-judged net",
+   "AUROC M3 - M2 (H_D)",
+   "AUROC M3cv - M3c (X3)",
+   "mistakes caught per 1,000, M3cv - M3c (X6)"
+  ],
+  "correlatedQuestions": "every interval resamples whole questions: the two Claude first answers of a question and every call on it move together. Subgroup intervals use the same stratified resamples restricted to the subgroup's questions (the first 2,000), and only for subgroups of 20 or more questions",
+  "twoLevelSensitivity": "resample strata (BBEH tasks, Omni-MATH difficulty levels), then questions within each drawn stratum (seed validation-b3-boot-two-level, 2,000 resamples), for B3 net, H_D, X3 and X6: how far results generalise beyond these particular tasks",
+  "sourceBalanced": "BIG-Bench Extra Hard is 95% of the questions (the pool, not a choice): a summary weighting the two benchmarks equally is reported beside the pooled one",
+  "projectedSizes": {
+   "label": "projection: pool counts (measured) x the pilot's answer and error rates (measured on another question mix)",
+   "groups": {
+    "BIG-Bench Extra Hard (all tasks)": {
+     "questions": 3038,
+     "units": 5013,
+     "mistakes": 1735
+    },
+    "Omni-MATH": {
+     "questions": 162,
+     "units": 267,
+     "mistakes": 55
+    },
+    "BBEH: boardgame qa": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: boolean expressions": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: buggy tables": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: causal understanding": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: disambiguation qa": {
+     "questions": 115,
+     "units": 190,
+     "mistakes": 66
+    },
+    "BBEH: dyck languages": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: geometric shapes": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: hyperbaton": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: linguini": {
+     "questions": 44,
+     "units": 73,
+     "mistakes": 25
+    },
+    "BBEH: movie recommendation": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: multistep arithmetic": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: nycc": {
+     "questions": 190,
+     "units": 314,
+     "mistakes": 109
+    },
+    "BBEH: object counting": {
+     "questions": 189,
+     "units": 312,
+     "mistakes": 108
+    },
+    "BBEH: object properties": {
+     "questions": 189,
+     "units": 312,
+     "mistakes": 108
+    },
+    "BBEH: shuffled objects": {
+     "questions": 189,
+     "units": 312,
+     "mistakes": 108
+    },
+    "BBEH: spatial reasoning": {
+     "questions": 128,
+     "units": 211,
+     "mistakes": 73
+    },
+    "BBEH: word sorting": {
+     "questions": 95,
+     "units": 157,
+     "mistakes": 54
+    },
+    "BBEH: zebra puzzles": {
+     "questions": 189,
+     "units": 312,
+     "mistakes": 108
+    }
+   }
+  }
+ },
+ "practicalRules": {
+  "missingAnswers": {
+   "questionsUsed": "only questions complete for every source and pass (questions-complete.json); question-major mode finishes every question it starts",
+   "units": "a unit is a readable first answer from Claude run A or run B (each serves as first, the other as second). An unavailable (no reply after the allowed tries) or unreadable first answer is not a unit",
+   "secondAnswerMissing": "self = 0 and selfMiss = 1; every correction strategy keeps the first answer",
+   "judgeMissing": "a missing or unreadable judge (Gemma pass 1 for B3, Claude run C for C+C+C, either Gemma pass in the two-pass vote) casts no vote: the first answer is kept and, where the strategy flags disagreements for review, the answer is flagged",
+   "detectionFeatures": "gemma, third or gemma2 = 0 and the matching Miss indicator = 1",
+   "endToEnd": "accuracy over every first-answer slot (2 per question), missing and unreadable answers counted wrong: with no check, after B3, after C+C+C",
+   "reported": "per call (Claude runs A, B and C; Gemma passes 1 and 2): readable, unavailable, unreadable"
+  },
+  "retries": {
+   "policy": "the runner's, unchanged from the pilot: up to 3 billed tries are reserved per call; it retries after a rate limit (429), an empty reply or a dropped stream; a call that fails every try is unavailable",
+   "cost": "every billed attempt counts toward a pipeline's actual cost, retries and failed attempts included",
+   "localOutages": "attempts cut off by this computer sleeping or losing its network ('local outage') are billed but are not a property of any pipeline: their cost is reported separately and left out of pipeline costs and latency"
+  },
+  "latency": {
+   "perCall": "wall clock from the first attempt's start to the last attempt's end, minus time in local outages (retry waits are included)",
+   "correctionPipelines": "sequential: the second Claude answer, then, only when the first two differ, the judge. C+C: the second answer; C+C+G (B3): plus Gemma pass 1; C+C+C: plus Claude run C; C+C+G+G: plus the slower of the two Gemma passes (run in parallel)",
+   "detectionPipelines": "parallel: M2: the second Claude answer; M3: the slower of it and Gemma pass 1; M3c: the slower of it and Claude run C; M3gg: the slowest of it and both Gemma passes",
+   "reported": "median, 90th percentile and mean, per Claude first answer; the first answer's own latency is common to every pipeline and left out"
+  },
+  "actualCost": {
+   "perPipeline": "mean billed USD per Claude first answer, counting the calls each pipeline uses. Every call is made for every question, so a pipeline that calls its judge only on disagreement is charged the judge's cost only where the first two answers differ",
+   "equalCost": "X4 and X5 compare two Gemma passes with one Claude answer, from the pilot's measured cost ratio (one Haiku answer cost about as much as 1.88 Gemma calls). The ratio actually measured is reported (equalCostRatio); X4 and X5 are not redefined if it differs",
+   "value": "extra mistakes caught per 1,000 answers at the same review rates (5, 10, 20, 30%), per extra dollar and per extra second, for Gemma against no third signal and against a third Claude answer"
+  },
+  "reviewRates": "each review rate (5, 10, 20 and 30% of answers reviewed) is reported with its 95% interval, and the mean of the four; X6 is tested on the mean. The same table is reported for two Gemma passes against a third Claude answer (equal cost) and for Gemma against no third signal",
+  "decisionUse": "these measures are descriptive: they never change a test's result. Whether Gemma's value justifies its cost and latency is the user's product decision, made with them"
+ },
+ "code": {
+  "note": "sha256 when this draft was written; recomputed and recorded in harness/FROZEN.md at freezing. Any change after freezing is a deviation, reported as such",
+  "harnessOrigin": "a copy of the pilot's runner with Deviation 3's crash-recovery reader (deviations/dev3-standby: run.dev3.mjs, logio.dev3.mjs; prepared and tested for the pilot, never applied there), plus one change: in question-major mode a profile may list passes per source (passes_by_source), so Claude Haiku gets runs A, B and C and Gemma passes 1 and 2. The pilot's own files are unchanged",
+  "files": {
+   "validation-b3/harness/run.mjs": "6add5c41382a91f9aec8c4dbc84527f0e91e2ef2081384681589b7c2f3a49b5c",
+   "validation-b3/harness/config/sources.json": "a41d10df4bfd3e15aadf1b232ecdf25a2f8b60a2be03c62cc196e5097e783f26",
+   "validation-b3/harness/lib/confidence.mjs": "179729cc2241779400b9518ae47eb00205bfd663852438e4f3a2dd6fa2603b86",
+   "validation-b3/harness/lib/extract-r4.mjs": "6aa42d45b6ebc9901c4f507f4585b1367b0444b913baa9d119d721501efcc0e3",
+   "validation-b3/harness/lib/extract2.mjs": "7cb190aafdd38b1d00072124bc787f22737fa17db2e70a9d1fa5b6163ac45f83",
+   "validation-b3/harness/lib/grade2.mjs": "daabcbacc077184aa91ac01fb088683dc939ae98921a7834485e8997972c659c",
+   "validation-b3/harness/lib/logio.mjs": "4226676eb3b3d4276fe6d2c3276d8df953d887ededb2432426a57ad82387bbee",
+   "validation-b3/harness/lib/router@d43ebd0.mjs": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+   "validation-b3/harness/lib/sandbox.mjs": "c0e48418ffa884021d3f0b3a857b8cba3177eda607d4b737f580b9adeea35b28",
+   "validation-b3/harness/lib/sandbox.sb": "1b02b48bb40bcaf5276bb41008051115ee807acd490e607d4be7334426559da6",
+   "validation-b3/harness/lib/sandbox_run.py": "e1948ca9b9dae50ebb24aa8e2f9717654674674c70edc20ace30ce7b54efd1e1",
+   "validation-b3/harness/test/mock-provider.mjs": "2861826967a57174d3b0384933ce7910576f00b5e642373e226b54b10ff25c9d",
+   "validation-b3/harness/test/dry-run-validation.mjs": "864c7e1349011e7ea1b451ec7681ec4f127dd3400c6b9a9c8a9df50ddfcf2922",
+   "validation-b3/harness/test/scale-test-analysis.mjs": "1c5c5a80c259d48b8f096ea2cdde572523a74815628a47a6d332d1cfb7718e8a",
+   "validation-b3/harness/tools/integrity-check.mjs": "61fc52b6239a7155b7831bf8ec58c749bcc60379d7b70120336746f662832f91",
+   "validation-b3/draw.mjs": "f17d37262d8221f9ac32ad6c408c713d7d9ef3bebb89cddd88857ba759d24934",
+   "validation-b3/analysis.mjs": "d7b079aeb66540a80b18b337e2514021b70cfc25bdb7e7ec8242dcf53b6a4bce",
+   "gen/hard.mjs": "51fdb123078b88431a300af5747d5c0f1ed5850b32fd3a8731b1af5bc7be5156",
+   "lib/grade2.mjs": "daabcbacc077184aa91ac01fb088683dc939ae98921a7834485e8997972c659c"
+  }
+ },
+ "dryRun": "required before freezing: the mock dry run (validation-b3/harness/test/dry-run-validation.mjs, mock seed, local mock only) passes every check with the files whose hashes are listed in code.files"
+}

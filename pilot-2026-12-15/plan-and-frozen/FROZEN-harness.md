@@ -1,0 +1,59 @@
+# FROZEN — the hard-question pilot's pre-registration
+
+Version 1 fixes the plan, its seed (`pilot-hard-20261214`) and the harness before anything is drawn. Version 2, appended after the
+draw, fixes the questions and their order before any model is asked. `run.mjs` refuses to call any model unless
+APPROVED.json's `plan_sha256` equals PLAN.md's current sha256, and this file records the sha256 of
+`questions/pilot.json` and `questions/pilot-order.json`.
+
+## Version 1 — 2026-12-14T06:33:15.888Z (before the draw)
+
+```
+356da8aeb8ff9befa2542fa2e6d1795b88fa57d6c4f31f25c304e65bd39e9a17  PLAN.md
+dfac7ec2f6835dd9b7f4656b987df2a0b6e88962ff19335938ce34a2845d24b3  README.md
+483c0e89a236fbda6c4ff5d284de749781b8058aa272f9d3175a7f278d277511  config/sources.json
+9396ad75903ff6fcf1753de5ba1d2326263aae592ec792c37cbfa0fb7f9fdacb  run.mjs
+d2c8aaf3805f96b58568fe75f687350abafe4bc0c4fa30b28d2dd61113e2a929  prepare.mjs
+4591e38a80c053416d4c4be46305bdb72947350cc87d1c6b8ae8295ba1d67d2b  start.sh
+6a13d3571705c2b8d517e7b7cfa8868f8dcd10f93f2d9073939307f5ed967344  freeze.mjs
+af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a  lib/router@d43ebd0.mjs
+7cb190aafdd38b1d00072124bc787f22737fa17db2e70a9d1fa5b6163ac45f83  lib/extract2.mjs
+6aa42d45b6ebc9901c4f507f4585b1367b0444b913baa9d119d721501efcc0e3  lib/extract-r4.mjs
+daabcbacc077184aa91ac01fb088683dc939ae98921a7834485e8997972c659c  lib/grade2.mjs
+179729cc2241779400b9518ae47eb00205bfd663852438e4f3a2dd6fa2603b86  lib/confidence.mjs
+cfd400ec863845e7b5334fc10fbded868277a7bddd20f698d9f852d76f33a818  lib/logio.mjs
+c0e48418ffa884021d3f0b3a857b8cba3177eda607d4b737f580b9adeea35b28  lib/sandbox.mjs
+e1948ca9b9dae50ebb24aa8e2f9717654674674c70edc20ace30ce7b54efd1e1  lib/sandbox_run.py
+1b02b48bb40bcaf5276bb41008051115ee807acd490e607d4be7334426559da6  lib/sandbox.sb
+51fdb123078b88431a300af5747d5c0f1ed5850b32fd3a8731b1af5bc7be5156  gen/hard.mjs
+f2d781afcbac1b4c219d9582198994d02e7f49706c1ecb4f5b015e3d9cfcb584  gen/gen.mjs
+532f954833fe820f49c79e57a408d72e0091ea8624323ef36dc438c5e2a99e68  gen/verify.py
+bb53d944fcba16ac291e913b5ac554201aad34a7cc857266c587ea9d7643d5fb  gen/ext2.mjs
+486c011a8d3bd7b6cbb2afec77efeedef844f542615bd7d0fd96044c4046d0d7  gen/pycanon2.py
+9372dd08479b83d6360baffc1bc8b908accf68523eb4b88b289bcbddded8e855  data/hard-raw/MANIFEST.json
+5e86b6edf8309d24cbcac301edddf6986b66152f1839596be33e5097e44d71ee  data/exclude-round4.json
+a075e6fed2e811fc5b465bddada9d53e31b5c4e5c9b272bb831780d8e6d80568  data/HARD-SOURCES.md
+d2c5fca685582a3732d76ad2e590c381ad608e830053f72352e714764819d96a  validation/validate-v2.mjs
+aa222247f2b04768f8e8bf9c10c39869faba17c7d1f748ebb6c5ccdc2758fc82  validation/v2-known-answers.json
+77d8b9ef72b83fb860b7cf5a4ddd09ca5c7064329c44b78a586e740dc3282e66  validation/AUDIT.md
+a8f01002711f4a272fb9a9b4fa34f38bc8f149fa0c25546fd3d2a57ed3d2c4a0  validation/letters-AJ.mjs
+00b83fd3fbfe5edda4b57c4ee105d2ce18b06979cdf9bc63a7521a089ad68913  validation/letters-AJ.json
+8abc2ee6fe0175dbe23b39e22b13a37ce3a8d85eb3c658b517a62b544d392e7b  validation/grade2-before-AJ.mjs
+dc1c324aa084e588f391da6ec894471d6e33839e590bee2dd0e6f798fc8c5884  validation/LETTERS-A-J.md
+10e15c69efc034b8a3b25e4c95e9ac197ab13a2dae9dcccac2108c75e4f587ae  validation/DRY-RUN-REPORT.json
+a43610e7be7bd7b69589724ea430614dc3cff8214afbbb7e0324b36062593c2d  test/dry-run.mjs
+3c60123f6b62387bec84fa227fbddfca614e1c5f5ae3b991a1c27c6558eb4aa5  test/mock-provider.mjs
+b08601be4c3295f5838102c1a4f8311fd3e8c8fdd8865076a781edd7ae84421d  test/make-fixtures.mjs
+```
+
+## Version 2 — 2026-12-14T06:33:29.534Z (after the draw, before any call)
+
+PLAN.md with "Questions as drawn" appended, and the question files:
+
+```
+34d4a7aefe0107108210f39bf56ac2e57a9b993aaa0a732ae33da5f3f845b160  PLAN.md
+8bf80da7a9ad362f624b1711153abb9674a6828f9d853a3758b34acbf41c5c9a  runs/pilot/questions/pilot.json
+d7a45a0b2d067d35b93b4889cff1176d2790c2a867cc9d6f37c4245f3457257a  runs/pilot/questions/pilot-order.json
+ec1822931225262c6d36d9b61bfee4f59fc084b6ba27aa9226b0df2db5bbe427  runs/pilot/questions/used-in-pilot.json
+64675e6d1859a5a0ef9c47ce88981834fbc566063d8815af7103614d7c65e3d5  runs/pilot/questions/MANIFEST.json
+ec1822931225262c6d36d9b61bfee4f59fc084b6ba27aa9226b0df2db5bbe427  data/exclude-pilot.json
+```

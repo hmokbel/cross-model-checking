@@ -1,0 +1,27 @@
+{
+ "made_at": "2026-12-15T18:36:57.921Z",
+ "seed": "validation-b3-haiku-20261215",
+ "plan_seed": true,
+ "mix": "omni=162,bbeh=3038",
+ "questions": 3200,
+ "by_source": {
+  "bbeh": 3038,
+  "omni": 162
+ },
+ "files": {
+  "validation.json": "dcef00751db34567f1220597e0e822bb2f83361ada78c5e53725eb1316e21b0e",
+  "validation-order.json": "b8ef3294ceecd98c9e704db9d548a79d0583998c56fe7a071428b7ad1841e325",
+  "used-in-validation.json": "bb78b493826241a1795dabb49b8df43adbeeff1c1d0d338eb3116b2cf58d89e6"
+ },
+ "generator_sha256": "51fdb123078b88431a300af5747d5c0f1ed5850b32fd3a8731b1af5bc7be5156",
+ "draw_script_sha256": "f17d37262d8221f9ac32ad6c408c713d7d9ef3bebb89cddd88857ba759d24934",
+ "exclusion_files": {
+  "exclude-pilot.json": "ec1822931225262c6d36d9b61bfee4f59fc084b6ba27aa9226b0df2db5bbe427",
+  "exclude-round4.json": "5e86b6edf8309d24cbcac301edddf6986b66152f1839596be33e5097e44d71ee"
+ },
+ "checks": {
+  "items_used_before": 0,
+  "drawn_twice": 0,
+  "order_matches_questions": true
+ }
+}

@@ -1,0 +1,461 @@
+{
+ "made_at": "2026-12-15T17:20:08.685Z",
+ "draft": "v2",
+ "reproducesV1": true,
+ "units": 330,
+ "wrong": 90,
+ "pilotOutOfFoldAuroc": {
+  "M1": 0.7359490740740741,
+  "M2": 0.7985648148148148,
+  "M3": 0.8367592592592593,
+  "M3gg": 0.8445370370370371
+ },
+ "M3ggCoefficientsForReference": {
+  "intercept": -1.638745,
+  "conf": -1.380053,
+  "self": 1.488101,
+  "selfMiss": 0.388877,
+  "gemma": 1.654127,
+  "gemmaMiss": 0.139866,
+  "gemma2": 1.111292,
+  "gemma2Miss": 0.071337
+ },
+ "deltas": {
+  "M3 − M2": {
+   "est": 0.03819444444444453,
+   "se": 0.027789889006951403,
+   "ci": [
+    -0.014873083024854572,
+    0.09318872616744955
+   ]
+  },
+  "M3gg − M2": {
+   "est": 0.0459722222222223,
+   "se": 0.03040391007653595,
+   "ci": [
+    -0.015095119933829615,
+    0.10522567435235464
+   ]
+  },
+  "M3gg − M3": {
+   "est": 0.007777777777777772,
+   "se": 0.014462221658304042,
+   "ci": [
+    -0.016978081207330242,
+    0.038506901974488805
+   ]
+  }
+ },
+ "practical": {
+  "M3 − M2 (Gemma vs no third signal)": {
+   "0.05": {
+    "est": 3.0303030303030303,
+    "se": 4.47063331296984,
+    "ci": [
+     -6.024096385542169,
+     12.345679012345679
+    ]
+   },
+   "0.1": {
+    "est": 18.181818181818183,
+    "se": 7.494441132979422,
+    "ci": [
+     0,
+     30.48780487804878
+    ]
+   },
+   "0.2": {
+    "est": 3.0303030303030303,
+    "se": 10.25963628175327,
+    "ci": [
+     -9.06344410876133,
+     30.959752321981423
+    ]
+   },
+   "0.3": {
+    "est": 21.21212121212121,
+    "se": 12.60272089615889,
+    "ci": [
+     -3.0211480362537766,
+     46.15384615384615
+    ]
+   },
+   "meanOverRates": {
+    "est": 11.363636363636363,
+    "se": 5.470000647332587,
+    "ci": [
+     1.5479876160990713,
+     23.134328358208954
+    ]
+   }
+  },
+  "M3gg − M2 (two Gemma passes vs no third signal)": {
+   "0.05": {
+    "est": 6.0606060606060606,
+    "se": 5.294420117737161,
+    "ci": [
+     -3.067484662576687,
+     18.181818181818183
+    ]
+   },
+   "0.1": {
+    "est": 24.242424242424242,
+    "se": 7.505494867432945,
+    "ci": [
+     6.024096385542169,
+     36.03603603603604
+    ]
+   },
+   "0.2": {
+    "est": 3.0303030303030303,
+    "se": 10.822226640230607,
+    "ci": [
+     -8.982035928143713,
+     33.43465045592705
+    ]
+   },
+   "0.3": {
+    "est": 30.303030303030305,
+    "se": 13.641912429413663,
+    "ci": [
+     0,
+     52.147239263803684
+    ]
+   },
+   "meanOverRates": {
+    "est": 15.90909090909091,
+    "se": 5.6176196758820005,
+    "ci": [
+     4.587155963302752,
+     27.027027027027028
+    ]
+   }
+  },
+  "M2 − M1 (Claude's self-disagreement vs confidence alone)": {
+   "0.05": {
+    "est": 6.0606060606060606,
+    "se": 8.898056678520742,
+    "ci": [
+     -11.940298507462687,
+     23.952095808383234
+    ]
+   },
+   "0.1": {
+    "est": -3.0303030303030303,
+    "se": 10.234253980543672,
+    "ci": [
+     -15.19756838905775,
+     24.169184290030213
+    ]
+   },
+   "0.2": {
+    "est": 30.303030303030305,
+    "se": 14.774332667010905,
+    "ci": [
+     -5.9880239520958085,
+     54.054054054054056
+    ]
+   },
+   "0.3": {
+    "est": 39.39393939393939,
+    "se": 14.30534141117902,
+    "ci": [
+     9.06344410876133,
+     66.26506024096386
+    ]
+   },
+   "meanOverRates": {
+    "est": 18.18181818181818,
+    "se": 7.757609327157656,
+    "ci": [
+     2.2865853658536586,
+     32.57575757575758
+    ]
+   }
+  }
+ },
+ "benefitPrecisionAt3200": {
+  "M3 − M2 (Gemma vs no third signal)": {
+   "0.05": 2.190570087655405,
+   "0.1": 3.6722087051897203,
+   "0.2": 5.0271294413325665,
+   "0.3": 6.175219814629791,
+   "meanOverRates": 2.6802510871871417
+  },
+  "M3gg − M2 (two Gemma passes vs no third signal)": {
+   "0.05": 2.5942182079101492,
+   "0.1": 3.677624935588336,
+   "0.2": 5.302793653673235,
+   "0.3": 6.68441431320083,
+   "meanOverRates": 2.7525830826050974
+  },
+  "M2 − M1 (Claude's self-disagreement vs confidence alone)": {
+   "0.05": 4.359967689965057,
+   "0.1": 5.014692342180575,
+   "0.2": 7.23929003784134,
+   "0.3": 7.009488543405019,
+   "meanOverRates": 3.801158751823307
+  }
+ },
+ "correction": {
+  "b3": {
+   "net": 2.4242424242424243,
+   "broken": 0.30303030303030304
+  },
+  "claudeJudged": {
+   "net": 1.8181818181818181,
+   "broken": 0.9090909090909091
+  },
+  "b3TwoGemmaPasses": {
+   "net": 3.6363636363636362,
+   "broken": 0
+  },
+  "diffs": {
+   "B3 − Claude-judged (net)": {
+    "est": 0.6060606060606061,
+    "ci": [
+     -1.8404907975460123,
+     3.3536585365853657
+    ],
+    "se1": 17.814042790097954
+   },
+   "Claude-judged − B3 (broken)": {
+    "est": 0.6060606060606061,
+    "ci": [
+     -0.6006006006006006,
+     1.829268292682927
+    ],
+    "se1": 7.946910305653067
+   },
+   "B3gg − Claude-judged (net)": {
+    "est": 1.8181818181818181,
+    "ci": [
+     -0.30120481927710846,
+     4.25531914893617
+    ],
+    "se1": 14.794380254441217
+   }
+  }
+ },
+ "crossModel": {
+  "X1": {
+   "name": "Correction accuracy: net(C+C+G) − net(C+C+C) > 0",
+   "proxy": "B3 − Claude judging by its stated confidence (pilot)",
+   "proxyEstimate": 0.6060606060606061,
+   "proxyCI": [
+    -1.8404907975460123,
+    3.3536585365853657
+   ],
+   "practicalThreshold": 0.5,
+   "powerIfProxyHolds": 0.19668848269457637,
+   "powerIfHalfProxy": 0.04041544544347286,
+   "chanceToShowNoMeaningfulDifferenceIfTrulyEqual": 0,
+   "halfWidth95": 0.6655587092745187
+  },
+  "X2": {
+   "name": "Incorrect corrections: broken(C+C+C) − broken(C+C+G) > 0",
+   "proxy": "Claude judging by confidence minus B3, broken per 100 (pilot)",
+   "proxyEstimate": 0.6060606060606061,
+   "proxyCI": [
+    -0.6006006006006006,
+    1.829268292682927
+   ],
+   "practicalThreshold": 0.5,
+   "powerIfProxyHolds": 0.9134790199191108,
+   "powerIfHalfProxy": 0.2617747987283929,
+   "chanceToShowNoMeaningfulDifferenceIfTrulyEqual": 0.8199686825708332,
+   "halfWidth95": 0.29690819922644535
+  },
+  "X3": {
+   "name": "Detection: AUROC(M3, Gemma) − AUROC(M3c, third Claude) > 0",
+   "proxy": "AUROC(M3) − AUROC(M2): a third Claude answer that adds nothing beyond the first two",
+   "proxyEstimate": 0.03819444444444453,
+   "proxyCI": [
+    -0.014873083024854572,
+    0.09318872616744955
+   ],
+   "practicalThreshold": 0.02,
+   "powerIfProxyHolds": 0.997877334772559,
+   "powerIfHalfProxy": 0.5440100164689397,
+   "chanceToShowNoMeaningfulDifferenceIfTrulyEqual": 0.6417899191412235,
+   "halfWidth95": 0.013616795504405125
+  },
+  "X4": {
+   "name": "Detection, equal cost: AUROC(M3gg, two Gemma passes) − AUROC(M3c) > 0",
+   "proxy": "AUROC(M3gg) − AUROC(M2): a third Claude answer that adds nothing",
+   "proxyEstimate": 0.0459722222222223,
+   "proxyCI": [
+    -0.015095119933829615,
+    0.10522567435235464
+   ],
+   "practicalThreshold": 0.02,
+   "powerIfProxyHolds": 0.9996750611486438,
+   "powerIfHalfProxy": 0.6501920238700764,
+   "chanceToShowNoMeaningfulDifferenceIfTrulyEqual": 0.49795586445033635,
+   "halfWidth95": 0.014897642302311928
+  },
+  "X5": {
+   "name": "Correction, equal cost: net(two Gemma passes vote) − net(C+C+C) > 0",
+   "proxy": "B3gg − Claude judging by confidence (pilot)",
+   "proxyEstimate": 1.8181818181818181,
+   "proxyCI": [
+    -0.30120481927710846,
+    4.25531914893617
+   ],
+   "practicalThreshold": 0.5,
+   "powerIfProxyHolds": 0.9999301672671097,
+   "powerIfHalfProxy": 0.7208244273772192,
+   "chanceToShowNoMeaningfulDifferenceIfTrulyEqual": 0,
+   "halfWidth95": 0.5527396977027346
+  },
+  "X6": {
+   "name": "Practical: extra mistakes caught per 1,000 answers, mean over the 5/10/20/30% review rates, M3 − M3c > 0",
+   "proxy": "M3 − M2 per 1,000 answers: a third Claude answer that adds nothing",
+   "proxyEstimate": 11.363636363636363,
+   "proxyCI": [
+    1.5479876160990713,
+    23.134328358208954
+   ],
+   "practicalThreshold": 5,
+   "powerIfProxyHolds": 0.9999999929035267,
+   "powerIfHalfProxy": 0.9353203624641079,
+   "chanceToShowNoMeaningfulDifferenceIfTrulyEqual": 0.9101790747847942,
+   "halfWidth95": 2.6802510871871417
+  }
+ },
+ "alphaCrossModelFamilyFirstStep": 0.004166666666666667,
+ "v1Families": {
+  "H_C1": {
+   "name": "B3 net errors prevented per 100 > 0",
+   "family": "primary",
+   "powerPlanned": 0.9989201781654411,
+   "powerAtPilotEffect": 0.9999999999999996,
+   "label": "adequately powered"
+  },
+  "H_C2": {
+   "name": "B3 broken per 100 < 1",
+   "family": "primary",
+   "powerPlanned": 0.9999934872140267,
+   "powerAtPilotEffect": 0.9999999999982919,
+   "label": "adequately powered"
+  },
+  "H_D": {
+   "name": "AUROC(M3) − AUROC(M2) > 0",
+   "family": "primary",
+   "powerPlanned": 0.6940630262495333,
+   "powerAtPilotEffect": 0.999435371235551,
+   "label": "powered only if the pilot's effect holds"
+  },
+  "S1": {
+   "name": "AUROC(M2) − AUROC(M1) > 0",
+   "family": "secondary",
+   "powerPlanned": 0.9852668266152943,
+   "powerAtPilotEffect": 0.9999999999986424,
+   "label": "adequately powered"
+  },
+  "S2": {
+   "name": "log-loss(M1) − log-loss(M2) > 0",
+   "family": "secondary",
+   "powerPlanned": 0.9999573567947869,
+   "powerAtPilotEffect": 1,
+   "label": "adequately powered"
+  },
+  "S3": {
+   "name": "log-loss(M2) − log-loss(M3) > 0",
+   "family": "secondary",
+   "powerPlanned": 0.9926274228424365,
+   "powerAtPilotEffect": 0.9999999999999714,
+   "label": "adequately powered"
+  },
+  "S4": {
+   "name": "Claude alone (confidence breaks ties): net per 100 > 0",
+   "family": "secondary",
+   "powerPlanned": 0.8018579954436216,
+   "powerAtPilotEffect": 0.999992700322872,
+   "label": "adequately powered"
+  },
+  "S5": {
+   "name": "B3 − Claude alone: net per 100 > 0",
+   "family": "secondary",
+   "powerPlanned": 0.04041544544347286,
+   "powerAtPilotEffect": 0.19668848269457637,
+   "label": "underpowered"
+  },
+  "S6": {
+   "name": "B3 checked only below stated confidence 90: net per 100 > 0",
+   "family": "secondary",
+   "powerPlanned": 0.9962131711687523,
+   "powerAtPilotEffect": 0.9999999999999905,
+   "label": "adequately powered"
+  }
+ },
+ "cost": {
+  "byDomainPerQuestion": {
+   "bbeh": {
+    "haikuA": 0.004214622,
+    "haikuB": 0.0044431659999999975,
+    "haikuC": 0.004328893999999999,
+    "gemma1": 0.000975766,
+    "gemma2": 0.0010286339999999998,
+    "total": 0.014991081999999996
+   },
+   "omni": {
+    "haikuA": 0.0031643720000000004,
+    "haikuB": 0.0032542860000000016,
+    "haikuC": 0.003209329000000001,
+    "gemma1": 0.0009937180000000004,
+    "gemma2": 0.0010646299999999998,
+    "total": 0.011686335000000006
+   }
+  },
+  "mix": {
+   "bbeh": 3038,
+   "omni": 162
+  },
+  "expectedUSD": 47.43609338599999,
+  "worstCasePerQuestion": 0.06525,
+  "perAnswer": {
+   "claudeCall": 0.0016267599999999988,
+   "gemmaCall": 0.0008661945454545444,
+   "gemmaCallsPerClaudeCall": 1.8780538489148992
+  }
+ },
+ "latency": {
+  "correctionCCG": {
+   "median": 12.1,
+   "p90": 43.900000000000006,
+   "mean": 21.896545454545233
+  },
+  "correctionCCC": {
+   "median": 11.2,
+   "p90": 33.3,
+   "mean": 17.869393939393795
+  },
+  "detectionCCG": {
+   "median": 30.8,
+   "p90": 78.6,
+   "mean": 42.59056060606067
+  },
+  "detectionCCC": {
+   "median": 16.1,
+   "p90": 32.1,
+   "mean": 21.92915151515127
+  },
+  "detectionCCGG": {
+   "median": 44.2,
+   "p90": 113.2,
+   "mean": 58.626954545454566
+  },
+  "calls": {
+   "haikuMedian": 10.4,
+   "haikuP90": 29,
+   "gemmaMedian": 29.3,
+   "gemmaP90": 78.6
+  }
+ },
+ "questionPool": {
+  "bbehEligibleAfterExclusions": 3104,
+  "omniEligibleAfterExclusions": 162,
+  "checkedWith": "gen/hard.mjs --report-only on a scratch copy, seed validation-b3-haiku-20261215"
+ }
+}

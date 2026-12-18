@@ -1,0 +1,812 @@
+{
+ "made_at": "2026-12-15T17:29:53.356Z",
+ "draft": "v3",
+ "labels": {
+  "measured": "computed from pilot data",
+  "assumption": "a scenario, not observed",
+  "projection": "arithmetic combining measured values and assumptions"
+ },
+ "inputs": {
+  "G": {
+   "auc": {
+    "est": 0.03819444444444453,
+    "se1": 0.3644609775205196,
+    "basis": "measured: AUROC(M3) − AUROC(M2), pilot out-of-fold"
+   },
+   "aucGG": {
+    "est": 0.0459722222222223,
+    "se1": 0.39874354245058125,
+    "basis": "measured: AUROC(M3gg) − AUROC(M2)"
+   },
+   "per1000": {
+    "est": 11.363636363636363,
+    "se1": 71.73838594555117,
+    "basis": "measured: extra mistakes caught per 1,000 answers, M3 − M2, mean over the four review rates"
+   }
+  },
+  "correctionDifferences": {
+   "B3 − Claude-judged (net)": {
+    "est": 0.6060606060606061,
+    "ci": [
+     -1.8404907975460123,
+     3.3536585365853657
+    ],
+    "se1": 17.814042790097954
+   },
+   "Claude-judged − B3 (broken)": {
+    "est": 0.6060606060606061,
+    "ci": [
+     -0.6006006006006006,
+     1.829268292682927
+    ],
+    "se1": 7.946910305653067
+   },
+   "B3gg − Claude-judged (net)": {
+    "est": 1.8181818181818181,
+    "ci": [
+     -0.30120481927710846,
+     4.25531914893617
+    ],
+    "se1": 14.794380254441217
+   }
+  },
+  "basis": "measured (pilot, Haiku); see prep-v2.json"
+ },
+ "decisionRule": {
+  "family": "X1–X6",
+  "claimTypes": [
+   "cross-model better",
+   "same-model better",
+   "equivalent within the margin"
+  ],
+  "perClaimType": "Holm across X1–X6 at a one-sided family-wise 0.025",
+  "powerUses": "Holm's first step, α = 0.025/6 = 0.00417, z = 2.638 (a lower bound on Holm's power)",
+  "margins": {
+   "auroc": 0.02,
+   "per1000": 5,
+   "per100": 0.5
+  }
+ },
+ "detection": {
+  "main": {
+   "X3": {
+    "0": {
+     "trueDifference": 0.03819444444444453,
+     "crossModelBetter": 0.997877334772559,
+     "sameModelBetter": 2.0671808472223927e-16,
+     "equivalent": 6.851006184582786e-8,
+     "inconclusive": 0.002122596717378926
+    },
+    "1": {
+     "trueDifference": 0,
+     "crossModelBetter": 0.004166666666666709,
+     "sameModelBetter": 0.004166666666666709,
+     "equivalent": 0.1900453314071695,
+     "inconclusive": 0.801621335259497
+    },
+    "0.25": {
+     "trueDifference": 0.028645833333333398,
+     "crossModelBetter": 0.9312203533909531,
+     "sameModelBetter": 6.869347107798471e-12,
+     "equivalent": 0.000045268287728106316,
+     "inconclusive": 0.06873437831444944
+    },
+    "0.5": {
+     "trueDifference": 0.019097222222222265,
+     "crossModelBetter": 0.5440100164689397,
+     "sameModelBetter": 3.588980747004701e-8,
+     "equivalent": 0.004667181130120879,
+     "inconclusive": 0.451322766511132
+    },
+    "0.75": {
+     "trueDifference": 0.009548611111111133,
+     "crossModelBetter": 0.1031402322635469,
+     "sameModelBetter": 0.000030033312470356286,
+     "equivalent": 0.07524705793205544,
+     "inconclusive": 0.8215826764919274
+    }
+   },
+   "X4": {
+    "0": {
+     "trueDifference": 0.0459722222222223,
+     "crossModelBetter": 0.9996750611486438,
+     "sameModelBetter": 1.894316782270148e-18,
+     "equivalent": 0,
+     "inconclusive": 0.0003249388513562027
+    },
+    "1": {
+     "trueDifference": 0.007777777777777772,
+     "crossModelBetter": 0.05315529915045826,
+     "sameModelBetter": 0.0001253942086275097,
+     "equivalent": 0,
+     "inconclusive": 0.9467193066409142
+    },
+    "0.25": {
+     "trueDifference": 0.03642361111111117,
+     "crossModelBetter": 0.9843683445987833,
+     "sameModelBetter": 5.4641161413344005e-14,
+     "equivalent": 0,
+     "inconclusive": 0.015631655401162053
+    },
+    "0.5": {
+     "trueDifference": 0.026875000000000038,
+     "crossModelBetter": 0.8152657020764779,
+     "sameModelBetter": 3.3427886169360205e-10,
+     "equivalent": 0,
+     "inconclusive": 0.18473429758924328
+    },
+    "0.75": {
+     "trueDifference": 0.017326388888888905,
+     "crossModelBetter": 0.35988515766688584,
+     "sameModelBetter": 4.383493629659524e-7,
+     "equivalent": 0,
+     "inconclusive": 0.6401144039837513
+    }
+   },
+   "X6": {
+    "0": {
+     "trueDifference": 11.363636363636363,
+     "crossModelBetter": 0.9999999929035267,
+     "sameModelBetter": 3.479357999420433e-28,
+     "equivalent": 1.5409895581797173e-13,
+     "inconclusive": 7.0963191989292795e-9
+    },
+    "1": {
+     "trueDifference": 0,
+     "crossModelBetter": 0.004166666666666709,
+     "sameModelBetter": 0.004166666666666709,
+     "equivalent": 0.6913440308196075,
+     "inconclusive": 0.300322635847059
+    },
+    "0.25": {
+     "trueDifference": 8.522727272727273,
+     "crossModelBetter": 0.9998371928546745,
+     "sameModelBetter": 3.6888812657499146e-19,
+     "equivalent": 9.243703935624126e-8,
+     "inconclusive": 0.0001627147082861043
+    },
+    "0.5": {
+     "trueDifference": 5.681818181818182,
+     "crossModelBetter": 0.9353203624641079,
+     "sameModelBetter": 5.5173212037089e-12,
+     "equivalent": 0.0008538251654937046,
+     "inconclusive": 0.0638258123648811
+    },
+    "0.75": {
+     "trueDifference": 2.840909090909091,
+     "crossModelBetter": 0.28746222865196397,
+     "sameModelBetter": 0.0000012057819542133262,
+     "equivalent": 0.14372614536834294,
+     "inconclusive": 0.568810420197739
+    }
+   }
+  },
+  "gemmaBenefitHalved": {
+   "X3": {
+    "0": {
+     "trueDifference": 0.019097222222222265,
+     "crossModelBetter": 0.5440100164689397,
+     "sameModelBetter": 3.588980747004701e-8,
+     "equivalent": 0.004667181130120879,
+     "inconclusive": 0.451322766511132
+    },
+    "1": {
+     "trueDifference": 0,
+     "crossModelBetter": 0.004166666666666709,
+     "sameModelBetter": 0.004166666666666709,
+     "equivalent": 0.1900453314071695,
+     "inconclusive": 0.801621335259497
+    },
+    "0.25": {
+     "trueDifference": 0.014322916666666699,
+     "crossModelBetter": 0.28208467982901525,
+     "sameModelBetter": 0.0000013031979783482965,
+     "equivalent": 0.023629344770092597,
+     "inconclusive": 0.6942846722029138
+    },
+    "0.5": {
+     "trueDifference": 0.009548611111111133,
+     "crossModelBetter": 0.1031402322635469,
+     "sameModelBetter": 0.000030033312470356286,
+     "equivalent": 0.07524705793205544,
+     "inconclusive": 0.8215826764919274
+    },
+    "0.75": {
+     "trueDifference": 0.004774305555555566,
+     "crossModelBetter": 0.025524873444392644,
+     "sameModelBetter": 0.000441419115701972,
+     "equivalent": 0.15075448631221233,
+     "inconclusive": 0.823279221127693
+    }
+   },
+   "X4": {
+    "0": {
+     "trueDifference": 0.02298611111111115,
+     "crossModelBetter": 0.6501920238700764,
+     "sameModelBetter": 7.486192561559774e-9,
+     "equivalent": 0,
+     "inconclusive": 0.3498079686437311
+    },
+    "1": {
+     "trueDifference": 0.003888888888888886,
+     "crossModelBetter": 0.016725339919691287,
+     "sameModelBetter": 0.0008167243357370544,
+     "equivalent": 0,
+     "inconclusive": 0.9824579357445716
+    },
+    "0.25": {
+     "trueDifference": 0.018211805555555585,
+     "crossModelBetter": 0.4042821334365934,
+     "sameModelBetter": 2.402631832731412e-7,
+     "equivalent": 0,
+     "inconclusive": 0.5957176263002234
+    },
+    "0.5": {
+     "trueDifference": 0.013437500000000019,
+     "crossModelBetter": 0.19204198942304132,
+     "sameModelBetter": 0.000005266126032831795,
+     "equivalent": 0,
+     "inconclusive": 0.8079527444509259
+    },
+    "0.75": {
+     "trueDifference": 0.008663194444444453,
+     "crossModelBetter": 0.0670000132656248,
+     "sameModelBetter": 0.00007906956901684299,
+     "equivalent": 0,
+     "inconclusive": 0.9329209171653584
+    }
+   },
+   "X6": {
+    "0": {
+     "trueDifference": 5.681818181818182,
+     "crossModelBetter": 0.9353203624641079,
+     "sameModelBetter": 5.5173212037089e-12,
+     "equivalent": 0.0008538251654937046,
+     "inconclusive": 0.0638258123648811
+    },
+    "1": {
+     "trueDifference": 0,
+     "crossModelBetter": 0.004166666666666709,
+     "sameModelBetter": 0.004166666666666709,
+     "equivalent": 0.6913440308196075,
+     "inconclusive": 0.300322635847059
+    },
+    "0.25": {
+     "trueDifference": 4.261363636363637,
+     "crossModelBetter": 0.6836429318498425,
+     "sameModelBetter": 4.3597681501267286e-9,
+     "equivalent": 0.017929199469827628,
+     "inconclusive": 0.29842786432056173
+    },
+    "0.5": {
+     "trueDifference": 2.840909090909091,
+     "crossModelBetter": 0.28746222865196397,
+     "sameModelBetter": 0.0000012057819542133262,
+     "equivalent": 0.14372614536834294,
+     "inconclusive": 0.568810420197739
+    },
+    "0.75": {
+     "trueDifference": 1.4204545454545454,
+     "crossModelBetter": 0.05485065484974267,
+     "sameModelBetter": 0.0001180358110794799,
+     "equivalent": 0.47189722684470436,
+     "inconclusive": 0.4731340824944734
+    }
+   }
+  },
+  "standardErrors125": {
+   "X3": {
+    "0": {
+     "trueDifference": 0.03819444444444453,
+     "crossModelBetter": 0.9607810479313766,
+     "sameModelBetter": 9.932853583040165e-13,
+     "equivalent": 0,
+     "inconclusive": 0.03921895206763007
+    },
+    "1": {
+     "trueDifference": 0,
+     "crossModelBetter": 0.004166666666666709,
+     "sameModelBetter": 0.004166666666666709,
+     "equivalent": 0,
+     "inconclusive": 0.9916666666666665
+    },
+    "0.25": {
+     "trueDifference": 0.028645833333333398,
+     "crossModelBetter": 0.7454698821190379,
+     "sameModelBetter": 1.4579780036220892e-9,
+     "equivalent": 0,
+     "inconclusive": 0.2545301164229841
+    },
+    "0.5": {
+     "trueDifference": 0.019097222222222265,
+     "crossModelBetter": 0.3302512647128217,
+     "sameModelBetter": 6.589515222460693e-7,
+     "equivalent": 0,
+     "inconclusive": 0.669748076335656
+    },
+    "0.75": {
+     "trueDifference": 0.009548611111111133,
+     "crossModelBetter": 0.06193390962732291,
+     "sameModelBetter": 0.00009285377229554913,
+     "equivalent": 0,
+     "inconclusive": 0.9379732366003816
+    }
+   },
+   "X4": {
+    "0": {
+     "trueDifference": 0.0459722222222223,
+     "crossModelBetter": 0.9861071863618224,
+     "sameModelBetter": 3.838317282444111e-14,
+     "equivalent": 0,
+     "inconclusive": 0.013892813638139243
+    },
+    "1": {
+     "trueDifference": 0.007777777777777772,
+     "crossModelBetter": 0.034405920293844226,
+     "sameModelBetter": 0.0002732929780949203,
+     "equivalent": 0,
+     "inconclusive": 0.9653207867280608
+    },
+    "0.25": {
+     "trueDifference": 0.03642361111111117,
+     "crossModelBetter": 0.8840171387878286,
+     "sameModelBetter": 4.864555734746545e-11,
+     "equivalent": 0,
+     "inconclusive": 0.11598286116352582
+    },
+    "0.5": {
+     "trueDifference": 0.026875000000000038,
+     "crossModelBetter": 0.5754721061877452,
+     "sameModelBetter": 2.2960924469192674e-8,
+     "equivalent": 0,
+     "inconclusive": 0.42452787085133026
+    },
+    "0.75": {
+     "trueDifference": 0.017326388888888905,
+     "crossModelBetter": 0.20763204043231698,
+     "sameModelBetter": 0.000004066207336444346,
+     "equivalent": 0,
+     "inconclusive": 0.7923638933603466
+    }
+   },
+   "X6": {
+    "0": {
+     "trueDifference": 11.363636363636363,
+     "crossModelBetter": 0.9999695708576078,
+     "sameModelBetter": 8.131805755120626e-21,
+     "equivalent": 9.859713046012075e-11,
+     "inconclusive": 0.000030429043795021642
+    },
+    "1": {
+     "trueDifference": 0,
+     "crossModelBetter": 0.004166666666666709,
+     "sameModelBetter": 0.004166666666666709,
+     "equivalent": 0.22572301923424476,
+     "inconclusive": 0.7659436474324217
+    },
+    "0.25": {
+     "trueDifference": 8.522727272727273,
+     "crossModelBetter": 0.9905529305546619,
+     "sameModelBetter": 1.2391419763821513e-14,
+     "equivalent": 0.0000012407750764609204,
+     "inconclusive": 0.009445828670249278
+    },
+    "0.5": {
+     "trueDifference": 5.681818181818182,
+     "crossModelBetter": 0.7535346809385978,
+     "sameModelBetter": 1.2488495498907743e-9,
+     "equivalent": 0.0010415576290820905,
+     "inconclusive": 0.2454237601834706
+    },
+    "0.75": {
+     "trueDifference": 2.840909090909091,
+     "crossModelBetter": 0.16445715049743992,
+     "sameModelBetter": 0.000008537615894092374,
+     "equivalent": 0.058875968785742305,
+     "inconclusive": 0.7766583431009236
+    }
+   }
+  },
+  "standardErrors150": {
+   "X3": {
+    "0": {
+     "trueDifference": 0.03819444444444453,
+     "crossModelBetter": 0.8477446145986302,
+     "sameModelBetter": 1.4629638236307645e-10,
+     "equivalent": 0,
+     "inconclusive": 0.15225538525507346
+    },
+    "1": {
+     "trueDifference": 0,
+     "crossModelBetter": 0.004166666666666709,
+     "sameModelBetter": 0.004166666666666709,
+     "equivalent": 0,
+     "inconclusive": 0.9916666666666665
+    },
+    "0.25": {
+     "trueDifference": 0.028645833333333398,
+     "crossModelBetter": 0.5440100164689401,
+     "sameModelBetter": 3.588980747004701e-8,
+     "equivalent": 0,
+     "inconclusive": 0.45598994764125245
+    },
+    "0.5": {
+     "trueDifference": 0.019097222222222265,
+     "crossModelBetter": 0.21020027025344762,
+     "sameModelBetter": 0.000003899935840815372,
+     "equivalent": 0,
+     "inconclusive": 0.7897958298107116
+    },
+    "0.75": {
+     "trueDifference": 0.009548611111111133,
+     "crossModelBetter": 0.042535319791085005,
+     "sameModelBetter": 0.00018936965824004406,
+     "equivalent": 0,
+     "inconclusive": 0.9572753105506749
+    }
+   },
+   "X4": {
+    "0": {
+     "trueDifference": 0.0459722222222223,
+     "crossModelBetter": 0.918321822643576,
+     "sameModelBetter": 1.2825336320691466e-11,
+     "equivalent": 0,
+     "inconclusive": 0.08167817734359868
+    },
+    "1": {
+     "trueDifference": 0.007777777777777772,
+     "crossModelBetter": 0.02522737744568967,
+     "sameModelBetter": 0.00044944510300245073,
+     "equivalent": 0,
+     "inconclusive": 0.9743231774513078
+    },
+    "0.25": {
+     "trueDifference": 0.03642361111111117,
+     "crossModelBetter": 0.7110253028311825,
+     "sameModelBetter": 2.7322288154088663e-9,
+     "equivalent": 0,
+     "inconclusive": 0.2889746944365887
+    },
+    "0.5": {
+     "trueDifference": 0.026875000000000038,
+     "crossModelBetter": 0.3893139140789908,
+     "sameModelBetter": 2.94011471154909e-7,
+     "equivalent": 0,
+     "inconclusive": 0.6106857919095381
+    },
+    "0.75": {
+     "trueDifference": 0.017326388888888905,
+     "crossModelBetter": 0.13165600996111218,
+     "sameModelBetter": 0.000016067129296369805,
+     "equivalent": 0,
+     "inconclusive": 0.8683279229095915
+    }
+   },
+   "X6": {
+    "0": {
+     "trueDifference": 11.363636363636363,
+     "crossModelBetter": 0.9981436108566644,
+     "sameModelBetter": 1.4573930437731908e-16,
+     "equivalent": 0,
+     "inconclusive": 0.0018563891433354893
+    },
+    "1": {
+     "trueDifference": 0,
+     "crossModelBetter": 0.004166666666666709,
+     "sameModelBetter": 0.004166666666666709,
+     "equivalent": 0,
+     "inconclusive": 0.9916666666666665
+    },
+    "0.25": {
+     "trueDifference": 8.522727272727273,
+     "crossModelBetter": 0.935320362464108,
+     "sameModelBetter": 5.517321203708861e-12,
+     "equivalent": 0,
+     "inconclusive": 0.06467963753037469
+    },
+    "0.5": {
+     "trueDifference": 5.681818181818182,
+     "crossModelBetter": 0.5523770341658776,
+     "sameModelBetter": 3.190525548548261e-8,
+     "equivalent": 0,
+     "inconclusive": 0.44762293392886693
+    },
+    "0.75": {
+     "trueDifference": 2.840909090909091,
+     "crossModelBetter": 0.1050490758173982,
+     "sameModelBetter": 0.000028717172076878777,
+     "equivalent": 0,
+     "inconclusive": 0.8949222070105249
+    }
+   }
+  },
+  "basis": "projection: measured Gemma benefit × (1 − k), where k is an assumption"
+ },
+ "correction": {
+  "X1": {
+   "0": {
+    "trueDifference": 0.6060606060606061,
+    "crossModelBetter": 0.19668848269457637,
+    "sameModelBetter": 0.00000487079430810474,
+    "equivalent": 0,
+    "inconclusive": 0.8033066465111155
+   },
+   "1": {
+    "trueDifference": 0,
+    "crossModelBetter": 0.004166666666666709,
+    "sameModelBetter": 0.004166666666666709,
+    "equivalent": 0,
+    "inconclusive": 0.9916666666666665
+   },
+   "0.25": {
+    "trueDifference": 0.4545454545454546,
+    "crossModelBetter": 0.0968525000363922,
+    "sameModelBetter": 0.00003493661115825617,
+    "equivalent": 0,
+    "inconclusive": 0.9031125633524495
+   },
+   "0.5": {
+    "trueDifference": 0.30303030303030304,
+    "crossModelBetter": 0.04041544544347286,
+    "sameModelBetter": 0.00020732272636608918,
+    "equivalent": 0,
+    "inconclusive": 0.959377231830161
+   },
+   "0.75": {
+    "trueDifference": 0.15151515151515152,
+    "crossModelBetter": 0.014187080392163808,
+    "sameModelBetter": 0.0010197181951780879,
+    "equivalent": 0,
+    "inconclusive": 0.9847932014126581
+   }
+  },
+  "X2": {
+   "0": {
+    "trueDifference": 0.6060606060606061,
+    "crossModelBetter": 0.9134790199191108,
+    "sameModelBetter": 1.5873605172354787e-11,
+    "equivalent": 0.0004198197510563162,
+    "inconclusive": 0.08610116031395923
+   },
+   "1": {
+    "trueDifference": 0,
+    "crossModelBetter": 0.004166666666666709,
+    "sameModelBetter": 0.004166666666666709,
+    "equivalent": 0.4922612541545872,
+    "inconclusive": 0.49940541251207926
+   },
+   "0.25": {
+    "trueDifference": 0.4545454545454546,
+    "crossModelBetter": 0.6414382587131247,
+    "sameModelBetter": 8.58419977670644e-9,
+    "equivalent": 0.009563608481553576,
+    "inconclusive": 0.348998124221122
+   },
+   "0.5": {
+    "trueDifference": 0.30303030303030304,
+    "crossModelBetter": 0.2617747987283929,
+    "sameModelBetter": 0.0000017554619783395345,
+    "equivalent": 0.0865703907622346,
+    "inconclusive": 0.6516530550473941
+   },
+   "0.75": {
+    "trueDifference": 0.15151515151515152,
+    "crossModelBetter": 0.050703342062010125,
+    "sameModelBetter": 0.00013717678684224677,
+    "equivalent": 0.31954585506266264,
+    "inconclusive": 0.629613626088485
+   }
+  },
+  "X5": {
+   "0": {
+    "trueDifference": 1.8181818181818181,
+    "crossModelBetter": 0.9999301672671097,
+    "sameModelBetter": 5.2456801062786283e-20,
+    "equivalent": 0,
+    "inconclusive": 0.00006983273289029585
+   },
+   "1": {
+    "trueDifference": 1.212121212121212,
+    "crossModelBetter": 0.9515236406605467,
+    "sameModelBetter": 2.0247219674517913e-12,
+    "equivalent": 0,
+    "inconclusive": 0.04847635933742855
+   },
+   "0.25": {
+    "trueDifference": 1.6666666666666665,
+    "crossModelBetter": 0.9994652092373727,
+    "sameModelBetter": 6.3351195935398505e-18,
+    "equivalent": 0,
+    "inconclusive": 0.0005347907626272956
+   },
+   "0.5": {
+    "trueDifference": 1.5151515151515151,
+    "crossModelBetter": 0.9968745506304191,
+    "sameModelBetter": 5.754634291105898e-16,
+    "equivalent": 0,
+    "inconclusive": 0.0031254493695803483
+   },
+   "0.75": {
+    "trueDifference": 1.3636363636363635,
+    "crossModelBetter": 0.985992266490195,
+    "sameModelBetter": 3.933721530451132e-14,
+    "equivalent": 0,
+    "inconclusive": 0.014007733509765662
+   }
+  },
+  "X5ifSecondGemmaPassAddsNothing": {
+   "0": {
+    "trueDifference": 0.6060606060606061,
+    "crossModelBetter": 0.3123409577197258,
+    "sameModelBetter": 8.462959860841039e-7,
+    "equivalent": 0,
+    "inconclusive": 0.6876581959842881
+   },
+   "1": {
+    "trueDifference": 0,
+    "crossModelBetter": 0.004166666666666709,
+    "sameModelBetter": 0.004166666666666709,
+    "equivalent": 0,
+    "inconclusive": 0.9916666666666665
+   },
+   "0.25": {
+    "trueDifference": 0.4545454545454546,
+    "crossModelBetter": 0.1523316803012359,
+    "sameModelBetter": 0.000010693929367449432,
+    "equivalent": 0,
+    "inconclusive": 0.8476576257693966
+   },
+   "0.5": {
+    "trueDifference": 0.30303030303030304,
+    "crossModelBetter": 0.05893896751874673,
+    "sameModelBetter": 0.00010252793050549235,
+    "equivalent": 0,
+    "inconclusive": 0.9409585045507478
+   },
+   "0.75": {
+    "trueDifference": 0.15151515151515152,
+    "crossModelBetter": 0.017820340933402627,
+    "sameModelBetter": 0.0007479081837079867,
+    "equivalent": 0,
+    "inconclusive": 0.9814317508828894
+   }
+  },
+  "basis": "projection: measured pilot differences; k is an assumption"
+ },
+ "whyX5": {
+  "units": 330,
+  "B3": {
+   "net": 8,
+   "broken": 1,
+   "fixed": 9
+  },
+  "B3gg": {
+   "net": 12,
+   "broken": 0,
+   "fixed": 12
+  },
+  "claudeJudged": {
+   "net": 6,
+   "broken": 3,
+   "fixed": 9
+  },
+  "X1": {
+   "difference": 0.6060606060606061,
+   "perQuestionSE": 17.814042790097954,
+   "standardized": 0.03402150837975356
+  },
+  "X5": {
+   "difference": 1.8181818181818181,
+   "perQuestionSE": 14.794380254441217,
+   "standardized": 0.12289678830149083
+  },
+  "ratio": 3.612326265187806,
+  "fromEffect": 3,
+  "fromSE": 1.204108755062602
+ },
+ "subgroups": {
+  "expected": {
+   "BIG-Bench Extra Hard (all tasks)": {
+    "questions": 3038,
+    "units": 5013,
+    "mistakes": 1735
+   },
+   "Omni-MATH": {
+    "questions": 162,
+    "units": 267,
+    "mistakes": 55
+   },
+   "BBEH: boardgame qa": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: boolean expressions": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: buggy tables": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: causal understanding": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: disambiguation qa": {
+    "questions": 115,
+    "units": 190,
+    "mistakes": 66
+   },
+   "BBEH: dyck languages": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: geometric shapes": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: hyperbaton": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: linguini": {
+    "questions": 44,
+    "units": 73,
+    "mistakes": 25
+   },
+   "BBEH: movie recommendation": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: multistep arithmetic": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: nycc": {
+    "questions": 190,
+    "units": 314,
+    "mistakes": 109
+   },
+   "BBEH: object counting": {
+    "questions": 189,
+    "units": 312,
+    "mistakes": 108
+   },
+   "BBEH: object properties": {
+    "questions": 189,
+    "units": 312,
+    "mistakes": 108
+   },
+   "BBEH: shuffled objects": {
+    "questions": 189,
+    "units": 312,
+    "mistakes": 108
+   },
+   "BBEH: spatial reasoning": {
+    "questions": 128,
+    "units": 211,
+    "mistakes": 73
+   },
+   "BBEH: word sorting": {
+    "questions": 95,
+    "units": 157,
+    "mistakes": 54
+   },
+   "BBEH: zebra puzzles": {
+    "questions": 189,
+    "units": 312,
+    "mistakes": 108
+   }
+  },
+  "basis": "projection: pool counts (measured) × pilot answer and error rates (measured on another question mix)"
+ }
+}

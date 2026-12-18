@@ -1,0 +1,251 @@
+{
+ "made_at": "2026-12-15T18:45:23.799Z",
+ "minutes": 8.2,
+ "result": "FAIL",
+ "passed": 31,
+ "of": 32,
+ "zeroCost": "every request went to a mock on 127.0.0.1; no API key was read; nothing was spent",
+ "mockSeed": "validation-b3-dryrun-mock",
+ "planSeedUsed": false,
+ "questions": 40,
+ "mix": {
+  "bbeh": 36,
+  "omni": 4
+ },
+ "resamplesForSpeed": 1000,
+ "resamplesInThePlan": 10000,
+ "params": {
+  "file": "frozen-parameters.json",
+  "sha256": "08a262aa3fc59ae06ba8d19cce6b2bedee00b79565c40a51f1b9fd0a5a72858a",
+  "status": "FROZEN 2026-12-15T18:36:50.373Z: pre-registration v3, approved for freezing by the user; no paid run is approved"
+ },
+ "checks": [
+  {
+   "name": "40 questions drawn with the MOCK seed (4 Omni-MATH, 36 BIG-Bench Extra Hard), none used before",
+   "ok": true,
+   "detail": "40 validation questions drawn, seed validation-b3-dryrun-mock (not the plan's): {\"bbeh\":36,\"omni\":4}; none used before (300 excluded items in 2 files); validation.json sha256 c636503744b6"
+  },
+  {
+   "name": "manifest hashes match the files; not the plan's seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "ids V0001 onward in the run order; every eligible BIG-Bench Extra Hard task drawn (round-robin)",
+   "ok": true,
+   "detail": "18 of 18 tasks; types {\"letter\":14,\"word\":8,\"int\":16,\"dec\":2}"
+  },
+  {
+   "name": "guard: the plan's seed is refused before freezing (nothing drawn)",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "name": "guard: a draw never replaces an earlier one",
+   "ok": true,
+   "detail": "STOP: validation-b3/harness/test/out/dry-2026-12-15T18-37-14-057Z/run/questions/validation.json already exists; a draw never replaces an earlier one. Nothing was drawn."
+  },
+  {
+   "name": "runner killed mid-run with SIGKILL",
+   "ok": true,
+   "detail": "57 answers saved, 70 end records at the kill"
+  },
+  {
+   "name": "resumed run finishes (exit 0)",
+   "ok": true,
+   "detail": "run ends after 3.6 min; spent $0.4876 of $5 (local total $0.2306, key usage $0.4876)"
+  },
+  {
+   "name": "every question complete for every source and pass, in the run order; cap not reached",
+   "ok": true,
+   "detail": "40 complete, 0 incomplete"
+  },
+  {
+   "name": "Claude Haiku runs A, B and C and Gemma passes 1 and 2 saved, 40 answers each",
+   "ok": true,
+   "detail": "claude-haiku-5.5 p1: 40; claude-haiku-5.5 p2: 40; claude-haiku-5.5 p3: 40; gemma-4-31b p1: 40; gemma-4-31b p2: 40"
+  },
+  {
+   "name": "Gemma has no pass 3 (no answers file, no raw log, no request)",
+   "ok": true,
+   "detail": "283 attempts logged"
+  },
+  {
+   "name": "no saved answer lost or replaced after the kill",
+   "ok": true,
+   "detail": "0 lost of 57 saved at the kill"
+  },
+  {
+   "name": "no question answered twice in a pass",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "attempts cut off by the kill are findable (a start record without an end record)",
+   "ok": true,
+   "detail": "1 cut off"
+  },
+  {
+   "name": "raw logs read back whole",
+   "ok": true,
+   "detail": "0 damaged records"
+  },
+  {
+   "name": "every answer has its end record",
+   "ok": true,
+   "detail": "200 answers, 0 without; 0 unavailable"
+  },
+  {
+   "name": "stored answers re-extract from the logged full reply (v2 and pinned)",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "answered replies have their full text logged",
+   "ok": true,
+   "detail": "0 empty"
+  },
+  {
+   "name": "every request has its configured settings, the strict pin to its endpoint, and no key in the log",
+   "ok": true,
+   "detail": "268 requests, 0 bad"
+  },
+  {
+   "name": "every request went to the local mock (127.0.0.1); nothing left this machine",
+   "ok": true,
+   "detail": "0 elsewhere"
+  },
+  {
+   "name": "Claude: every answer has its stated confidence (0-100), read from the full reply",
+   "ok": true,
+   "detail": "120 answers, 0 without"
+  },
+  {
+   "name": "faults injected and recovered from: 429s, empty replies and dropped streams",
+   "ok": true,
+   "detail": "20 requests answered 429 (retried by the router); attempt outcomes {\"429\":1,\"ok\":200,\"outage\":12,\"held (waited, not a try)\":35,\"empty\":35}"
+  },
+  {
+   "name": "integrity check (the pilot's, with per-source passes) passes",
+   "ok": true,
+   "detail": "integrity OK at 2026-12-15T18:42:31.900Z: 200 saved answers, 200 complete raw responses, 0 extra complete responses (re-asks), 0 damaged raw records, 0 final member(s) mid-write, 0 response(s) from the last 2 min still being saved; 40 questions complete for every source (the first 40 of the order, plus 0 in the in-flight window); run ended"
+  },
+  {
+   "name": "the varied mock produced disagreements and mistakes for both models",
+   "ok": true,
+   "detail": "Claude runs A and B differ on 18 of 40 questions; Claude wrong 37 of 120 (31%; the mock aims at about 27%), Gemma wrong 27 of 80 (34%; aims at about 38%)"
+  },
+  {
+   "name": "guard: a non-local provider without APPROVED.json is refused before any request",
+   "ok": true,
+   "detail": "STOP: a real provider needs APPROVED.json (the user's approval, scope, cap and frozen-plan hash). Nothing was sent."
+  },
+  {
+   "name": "guard: under an approval, questions not recorded in the frozen record are refused before any model request",
+   "ok": true,
+   "detail": "2026-12-15T18:42:32.371Z STOP: questions/validation.json (sha256 c636503744b6) isn't recorded in test/out/dry-2026-12-15T18-37-14-057Z/guard-approval/FROZEN-TEST.md; the questions and their order must be recorded before any call. Nothing was sent."
+  },
+  {
+   "name": "with the questions recorded, the approved path runs; the cap stops it between questions, every started question complete",
+   "ok": true,
+   "detail": "exit 6; 7 of 40 complete at a test cap of $0.6132 (key usage before $0.4876, largest worst case per question $0.0955, spent $0.0397); 0 partial"
+  },
+  {
+   "name": "analysis runs on the finished run (exit 0)",
+   "ok": true,
+   "detail": "wrote validation-b3/harness/test/out/dry-2026-12-15T18-37-14-057Z/analysis.json/.md: 40 questions, 80 units, 22 wrong; overall: detection: inconclusive; correction: inconclusive"
+  },
+  {
+   "name": "every section the plan reports is present",
+   "ok": true,
+   "detail": "13 sections"
+  },
+  {
+   "name": "the written report has every table and no unfilled value",
+   "ok": true,
+   "detail": "137 lines"
+  },
+  {
+   "name": "independent recount matches the analysis: units, mistakes, B3 and C+C+C fixed and broken",
+   "ok": true,
+   "detail": "80 units, 22 wrong; B3 fixed 7, broke 5; C+C+C fixed 7, broke 2"
+  },
+  {
+   "name": "the analysis is reproducible (a second run gives identical results)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "missing answers: counted per call, the units shrink, the analysis completes",
+   "ok": true,
+   "detail": "units 80 -> 77; unavailable: run B +2, run C +3, Gemma 1 +1, Gemma 2 +2; wrote validation-b3/harness/test/out/dry-2026-12-15T18-37-14-057Z/analysis-missing.json/.md: 40 questions, 77 units, 22 wrong; overall: detection: inconclusive; correction: inconclusive"
+  }
+ ],
+ "run": {
+  "attempts": 283,
+  "outcomes": {
+   "429": 1,
+   "ok": 200,
+   "outage": 12,
+   "held (waited, not a try)": 35,
+   "empty": 35
+  },
+  "savedAtKill": 57,
+  "endsAtKill": 70,
+  "answers": 200,
+  "unavailable": 0
+ },
+ "analysisOnMock": {
+  "verdicts": {
+   "detection": "inconclusive",
+   "correction": "inconclusive"
+  },
+  "units": 80,
+  "mistakes": 22,
+  "note": "mock data: the numbers test the code path, not any hypothesis"
+ },
+ "missingTest": {
+  "removed": {
+   "claude-haiku-5.5@anthropic|3": [
+    "V0001",
+    "V0002",
+    "V0005"
+   ],
+   "gemma-4-31b@deepinfra|2": [
+    "V0001",
+    "V0002"
+   ],
+   "claude-haiku-5.5@anthropic|2": [
+    "V0001",
+    "V0002"
+   ],
+   "gemma-4-31b@deepinfra|1": [
+    "V0001"
+   ],
+   "unreadableA": [
+    "V0004"
+   ]
+  }
+ },
+ "codeSha256": {
+  "validation-b3/harness/run.mjs": "6add5c41382a91f9aec8c4dbc84527f0e91e2ef2081384681589b7c2f3a49b5c",
+  "validation-b3/harness/config/sources.json": "a41d10df4bfd3e15aadf1b232ecdf25a2f8b60a2be03c62cc196e5097e783f26",
+  "validation-b3/harness/lib/confidence.mjs": "179729cc2241779400b9518ae47eb00205bfd663852438e4f3a2dd6fa2603b86",
+  "validation-b3/harness/lib/extract-r4.mjs": "6aa42d45b6ebc9901c4f507f4585b1367b0444b913baa9d119d721501efcc0e3",
+  "validation-b3/harness/lib/extract2.mjs": "7cb190aafdd38b1d00072124bc787f22737fa17db2e70a9d1fa5b6163ac45f83",
+  "validation-b3/harness/lib/grade2.mjs": "daabcbacc077184aa91ac01fb088683dc939ae98921a7834485e8997972c659c",
+  "validation-b3/harness/lib/logio.mjs": "4226676eb3b3d4276fe6d2c3276d8df953d887ededb2432426a57ad82387bbee",
+  "validation-b3/harness/lib/router@d43ebd0.mjs": "af2785a2ac31c07a307f55ffd208e978456ed43b72bd19a46dc1a7941faf818a",
+  "validation-b3/harness/lib/sandbox.mjs": "c0e48418ffa884021d3f0b3a857b8cba3177eda607d4b737f580b9adeea35b28",
+  "validation-b3/harness/lib/sandbox.sb": "1b02b48bb40bcaf5276bb41008051115ee807acd490e607d4be7334426559da6",
+  "validation-b3/harness/lib/sandbox_run.py": "e1948ca9b9dae50ebb24aa8e2f9717654674674c70edc20ace30ce7b54efd1e1",
+  "validation-b3/harness/test/mock-provider.mjs": "2861826967a57174d3b0384933ce7910576f00b5e642373e226b54b10ff25c9d",
+  "validation-b3/harness/test/dry-run-validation.mjs": "864c7e1349011e7ea1b451ec7681ec4f127dd3400c6b9a9c8a9df50ddfcf2922",
+  "validation-b3/harness/test/scale-test-analysis.mjs": "1c5c5a80c259d48b8f096ea2cdde572523a74815628a47a6d332d1cfb7718e8a",
+  "validation-b3/harness/tools/integrity-check.mjs": "61fc52b6239a7155b7831bf8ec58c749bcc60379d7b70120336746f662832f91",
+  "validation-b3/draw.mjs": "f17d37262d8221f9ac32ad6c408c713d7d9ef3bebb89cddd88857ba759d24934",
+  "validation-b3/analysis.mjs": "d7b079aeb66540a80b18b337e2514021b70cfc25bdb7e7ec8242dcf53b6a4bce",
+  "gen/hard.mjs": "51fdb123078b88431a300af5747d5c0f1ed5850b32fd3a8731b1af5bc7be5156",
+  "lib/grade2.mjs": "daabcbacc077184aa91ac01fb088683dc939ae98921a7834485e8997972c659c"
+ }
+}

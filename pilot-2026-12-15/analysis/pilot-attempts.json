@@ -1,0 +1,259 @@
+{
+ "made_at": "2026-12-15T03:45:49.286Z",
+ "run": "~/replication/runs/pilot",
+ "sources": {
+  "claude-haiku-5.5@anthropic pass 1": {
+   "attempts": 270,
+   "outcomesWhileAwake": {
+    "ok": 172,
+    "no answer": 3,
+    "empty": 89,
+    "held (waited, not a try)": 1
+   },
+   "sleepInterrupted": 5,
+   "retries": 69,
+   "gaveUp": 25,
+   "okMedianSecs": 10.73,
+   "okP90Secs": 31.98
+  },
+  "claude-haiku-5.5@anthropic pass 2": {
+   "attempts": 303,
+   "outcomesWhileAwake": {
+    "ok": 172,
+    "empty": 102,
+    "held (waited, not a try)": 13
+   },
+   "sleepInterrupted": 16,
+   "retries": 89,
+   "gaveUp": 30,
+   "okMedianSecs": 10.804,
+   "okP90Secs": 29.749
+  },
+  "claude-sonnet-5.5@anthropic pass 1": {
+   "attempts": 207,
+   "outcomesWhileAwake": {
+    "ok": 194,
+    "no answer": 5,
+    "empty": 4
+   },
+   "sleepInterrupted": 4,
+   "retries": 7,
+   "gaveUp": 1,
+   "okMedianSecs": 9.217,
+   "okP90Secs": 23.505
+  },
+  "claude-sonnet-5.5@anthropic pass 2": {
+   "attempts": 211,
+   "outcomesWhileAwake": {
+    "ok": 194,
+    "no answer": 4,
+    "held (waited, not a try)": 1,
+    "empty": 9
+   },
+   "sleepInterrupted": 3,
+   "retries": 10,
+   "gaveUp": 2,
+   "okMedianSecs": 9.018,
+   "okP90Secs": 25.643
+  },
+  "deepseek-v4-pro@deepinfra pass 1": {
+   "attempts": 223,
+   "outcomesWhileAwake": {
+    "429": 15,
+    "ok": 199,
+    "held (waited, not a try)": 7
+   },
+   "sleepInterrupted": 2,
+   "retries": 16,
+   "gaveUp": 1,
+   "okMedianSecs": 8.957,
+   "okP90Secs": 24.074
+  },
+  "deepseek-v4-pro@deepinfra pass 2": {
+   "attempts": 223,
+   "outcomesWhileAwake": {
+    "429": 14,
+    "ok": 197,
+    "held (waited, not a try)": 7,
+    "no answer": 2
+   },
+   "sleepInterrupted": 3,
+   "retries": 16,
+   "gaveUp": 1,
+   "okMedianSecs": 9.53,
+   "okP90Secs": 27.805
+  },
+  "gemma-4-31b@deepinfra pass 1": {
+   "attempts": 209,
+   "outcomesWhileAwake": {
+    "429": 1,
+    "ok": 197,
+    "no answer": 3,
+    "held (waited, not a try)": 2
+   },
+   "sleepInterrupted": 6,
+   "retries": 7,
+   "gaveUp": 0,
+   "okMedianSecs": 31.764,
+   "okP90Secs": 84.712
+  },
+  "gemma-4-31b@deepinfra pass 2": {
+   "attempts": 209,
+   "outcomesWhileAwake": {
+    "429": 1,
+    "ok": 196,
+    "no answer": 4,
+    "held (waited, not a try)": 2
+   },
+   "sleepInterrupted": 6,
+   "retries": 7,
+   "gaveUp": 0,
+   "okMedianSecs": 31.953,
+   "okP90Secs": 88.013
+  },
+  "gpt-oss-120b-program@groq pass 1": {
+   "attempts": 245,
+   "outcomesWhileAwake": {
+    "429": 13,
+    "ok": 148,
+    "no verdict": 47,
+    "held (waited, not a try)": 9,
+    "empty": 26
+   },
+   "sleepInterrupted": 2,
+   "retries": 36,
+   "gaveUp": 5,
+   "okMedianSecs": 6.234,
+   "okP90Secs": 13.828
+  },
+  "gpt-oss-120b-program@groq pass 2": {
+   "attempts": 244,
+   "outcomesWhileAwake": {
+    "429": 11,
+    "ok": 154,
+    "no verdict": 42,
+    "held (waited, not a try)": 10,
+    "empty": 23
+   },
+   "sleepInterrupted": 4,
+   "retries": 34,
+   "gaveUp": 5,
+   "okMedianSecs": 7.106,
+   "okP90Secs": 15.187
+  },
+  "gpt-oss-120b@groq pass 1": {
+   "attempts": 293,
+   "outcomesWhileAwake": {
+    "429": 14,
+    "ok": 176,
+    "empty": 92,
+    "held (waited, not a try)": 7
+   },
+   "sleepInterrupted": 4,
+   "retries": 86,
+   "gaveUp": 26,
+   "okMedianSecs": 9.074,
+   "okP90Secs": 17.016
+  },
+  "gpt-oss-120b@groq pass 2": {
+   "attempts": 280,
+   "outcomesWhileAwake": {
+    "429": 9,
+    "ok": 184,
+    "empty": 76,
+    "held (waited, not a try)": 7
+   },
+   "sleepInterrupted": 4,
+   "retries": 73,
+   "gaveUp": 18,
+   "okMedianSecs": 8.601,
+   "okP90Secs": 18.001
+  },
+  "gpt-oss-20b@groq pass 1": {
+   "attempts": 403,
+   "outcomesWhileAwake": {
+    "429": 10,
+    "ok": 134,
+    "empty": 244,
+    "held (waited, not a try)": 6
+   },
+   "sleepInterrupted": 9,
+   "retries": 197,
+   "gaveUp": 67,
+   "okMedianSecs": 4.921,
+   "okP90Secs": 8.788
+  },
+  "gpt-oss-20b@groq pass 2": {
+   "attempts": 386,
+   "outcomesWhileAwake": {
+    "429": 6,
+    "ok": 138,
+    "empty": 233,
+    "held (waited, not a try)": 2
+   },
+   "sleepInterrupted": 7,
+   "retries": 184,
+   "gaveUp": 63,
+   "okMedianSecs": 5.578,
+   "okP90Secs": 9.258
+  },
+  "mistral-small-2603@mistral pass 1": {
+   "attempts": 217,
+   "outcomesWhileAwake": {
+    "429": 1,
+    "ok": 197,
+    "held (waited, not a try)": 7,
+    "no answer": 3,
+    "outage": 3
+   },
+   "sleepInterrupted": 6,
+   "retries": 10,
+   "gaveUp": 0,
+   "okMedianSecs": 11.403,
+   "okP90Secs": 24.238
+  },
+  "mistral-small-2603@mistral pass 2": {
+   "attempts": 206,
+   "outcomesWhileAwake": {
+    "429": 1,
+    "ok": 199,
+    "no answer": 1,
+    "held (waited, not a try)": 2
+   },
+   "sleepInterrupted": 3,
+   "retries": 4,
+   "gaveUp": 0,
+   "okMedianSecs": 11.328,
+   "okP90Secs": 26.126
+  },
+  "qwen3-32b@deepinfra pass 1": {
+   "attempts": 490,
+   "outcomesWhileAwake": {
+    "429": 63,
+    "ok": 110,
+    "empty": 259,
+    "held (waited, not a try)": 31,
+    "no answer": 1
+   },
+   "sleepInterrupted": 26,
+   "retries": 255,
+   "gaveUp": 92,
+   "okMedianSecs": 150.833,
+   "okP90Secs": 281.893
+  },
+  "qwen3-32b@deepinfra pass 2": {
+   "attempts": 512,
+   "outcomesWhileAwake": {
+    "429": 63,
+    "ok": 102,
+    "empty": 283,
+    "held (waited, not a try)": 38
+   },
+   "sleepInterrupted": 26,
+   "retries": 269,
+   "gaveUp": 102,
+   "okMedianSecs": 131.629,
+   "okP90Secs": 283.63
+  }
+ }
+}

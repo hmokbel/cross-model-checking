@@ -1,0 +1,283 @@
+2026-12-14T06:34:42.760Z run starts [profile pilot, exploratory]: 9 sources (gpt-oss-20b@groq, gpt-oss-120b@groq, qwen3-32b@deepinfra, gemma-4-31b@deepinfra, mistral-small-2603@mistral, deepseek-v4-pro@deepinfra, claude-haiku-5.5@anthropic, claude-sonnet-5.5@anthropic, gpt-oss-120b-program@groq); sets pilot; passes 1,2; base https://openrouter.ai/api/v1; spent so far $3.2599 of $25
+2026-12-14T06:34:44.261Z gpt-oss-20b@groq pilot pass 1: groq (unknown), $0.170/$0.360 per 1M
+2026-12-14T06:34:44.261Z gpt-oss-20b@groq pilot pass 2: groq (unknown), $0.170/$0.360 per 1M
+2026-12-14T06:34:44.262Z gpt-oss-120b@groq pilot pass 1: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T06:34:44.262Z gpt-oss-120b@groq pilot pass 2: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T06:34:44.262Z qwen3-32b@deepinfra pilot pass 1: deepinfra/fp8 (fp8), $0.080/$0.280 per 1M
+2026-12-14T06:34:44.262Z qwen3-32b@deepinfra pilot pass 2: deepinfra/fp8 (fp8), $0.080/$0.280 per 1M
+2026-12-14T06:34:44.262Z gemma-4-31b@deepinfra pilot pass 1: deepinfra/fp8 (fp8), $0.200/$0.400 per 1M
+2026-12-14T06:34:44.262Z gemma-4-31b@deepinfra pilot pass 2: deepinfra/fp8 (fp8), $0.200/$0.400 per 1M
+2026-12-14T06:34:44.262Z mistral-small-2603@mistral pilot pass 1: mistral/zdr (unknown), $0.150/$0.600 per 1M
+2026-12-14T06:34:44.262Z mistral-small-2603@mistral pilot pass 2: mistral/zdr (unknown), $0.150/$0.600 per 1M
+2026-12-14T06:34:44.263Z deepseek-v4-pro@deepinfra pilot pass 1: deepinfra/fp8 (fp8), $1.300/$2.600 per 1M
+2026-12-14T06:34:44.263Z deepseek-v4-pro@deepinfra pilot pass 2: deepinfra/fp8 (fp8), $1.300/$2.600 per 1M
+2026-12-14T06:34:44.263Z claude-haiku-5.5@anthropic pilot pass 1 (run A): anthropic (unknown), $0.100/$0.500 per 1M
+2026-12-14T06:34:44.263Z claude-haiku-5.5@anthropic pilot pass 2 (run B): anthropic (unknown), $0.100/$0.500 per 1M
+2026-12-14T06:34:44.263Z claude-sonnet-5.5@anthropic pilot pass 1 (run A): anthropic (unknown), $2.000/$10.000 per 1M
+2026-12-14T06:34:44.263Z claude-sonnet-5.5@anthropic pilot pass 2 (run B): anthropic (unknown), $2.000/$10.000 per 1M
+2026-12-14T06:34:44.263Z gpt-oss-120b-program@groq pilot pass 1: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T06:34:44.263Z gpt-oss-120b-program@groq pilot pass 2: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T06:35:34.964Z question H001 (bbeh: causal understanding) complete for every source; 1 complete of 200; spend $3.5108 of $25, reserved $2.9978
+2026-12-14T06:38:23.615Z question H002 (omni: imo_longlists) complete for every source; 2 complete of 200; spend $3.5311 of $25, reserved $2.9866
+2026-12-14T06:39:59.256Z question H003 (bbeh: dyck languages) complete for every source; 3 complete of 200; spend $3.5828 of $25, reserved $2.9358
+2026-12-14T06:42:54.152Z question H005 (bbeh: boardgame qa) complete for every source; 4 complete of 200; spend $3.6592 of $25, reserved $2.9114
+2026-12-14T06:43:46.059Z question H007 (bbeh: nycc) complete for every source; 5 complete of 200; spend $3.7179 of $25, reserved $2.8729
+2026-12-14T06:50:15.745Z question H004 (omni: HMMT_2) complete for every source; 6 complete of 200; spend $3.8350 of $25, reserved $2.8947
+2026-12-14T06:52:48.255Z question H006 (omni: international_zhautykov_olympiad) complete for every source; 7 complete of 200; spend $3.8895 of $25, reserved $2.9131
+2026-12-14T06:54:03.937Z question H009 (bbeh: movie recommendation) complete for every source; 8 complete of 200; spend $3.9438 of $25, reserved $2.9289
+2026-12-14T07:02:26.404Z question H008 (omni: imo_shortlist) complete for every source; 9 complete of 200; spend $4.1454 of $25, reserved $2.9366
+2026-12-14T07:05:29.882Z question H010 (omni: imo_shortlist) complete for every source; 10 complete of 200; spend $4.3718 of $25, reserved $2.8850
+2026-12-14T07:09:39.259Z question H011 (bbeh: spatial reasoning) complete for every source; 11 complete of 200; spend $4.4602 of $25, reserved $2.6400
+2026-12-14T07:10:41.934Z question H013 (bbeh: hyperbaton) complete for every source; 12 complete of 200; spend $4.4721 of $25, reserved $2.5111
+2026-12-14T07:21:55.764Z question H012 (omni: imo_shortlist) complete for every source; 13 complete of 200; spend $4.5771 of $25, reserved $2.4582
+2026-12-14T07:22:39.311Z question H014 (omni: HMMT_2) complete for every source; 14 complete of 200; spend $4.7832 of $25, reserved $2.5890
+2026-12-14T07:23:45.489Z question H017 (bbeh: disambiguation qa) complete for every source; 15 complete of 200; spend $4.7313 of $25, reserved $2.6816
+2026-12-14T07:31:56.151Z question H016 (omni: china_team_selection_test) complete for every source; 16 complete of 200; spend $5.1201 of $25, reserved $2.8395
+2026-12-14T07:32:39.352Z question H015 (bbeh: buggy tables) complete for every source; 17 complete of 200; spend $5.1630 of $25, reserved $2.9506
+2026-12-14T10:25:27.418Z question H018 (omni: imo_longlists) complete for every source; 18 complete of 200; spend $5.3140 of $25, reserved $2.8967
+2026-12-14T10:46:51.892Z question H019 (bbeh: shuffled objects) complete for every source; 19 complete of 200; spend $5.3617 of $25, reserved $2.6010
+2026-12-14T11:58:22.449Z question H021 (bbeh: object properties) complete for every source; 20 complete of 200; spend $5.9363 of $25, reserved $2.1984
+2026-12-14T11:58:22.808Z question H020 (omni: apmo) complete for every source; 21 complete of 200; spend $5.9388 of $25, reserved $2.5159
+2026-12-14T14:10:54.580Z question H022 (omni: apmo) complete for every source; 22 complete of 200; spend $6.2913 of $25, reserved $1.5471
+2026-12-14T14:13:37Z planned stop (pid 70084) to repair sleep-caused give-ups; see PILOT-RUN-NOTES.md
+2026-12-14T14:14:04.611Z run starts [profile pilot, exploratory]: 9 sources (gpt-oss-20b@groq, gpt-oss-120b@groq, qwen3-32b@deepinfra, gemma-4-31b@deepinfra, mistral-small-2603@mistral, deepseek-v4-pro@deepinfra, claude-haiku-5.5@anthropic, claude-sonnet-5.5@anthropic, gpt-oss-120b-program@groq); sets pilot; passes 1,2; base https://openrouter.ai/api/v1; spent so far $6.3733 of $25
+2026-12-14T14:14:08.882Z gpt-oss-20b@groq pilot pass 1: groq (unknown), $0.170/$0.360 per 1M
+2026-12-14T14:14:08.882Z gpt-oss-20b@groq pilot pass 2: groq (unknown), $0.170/$0.360 per 1M
+2026-12-14T14:14:08.883Z gpt-oss-120b@groq pilot pass 1: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T14:14:08.883Z gpt-oss-120b@groq pilot pass 2: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T14:14:08.883Z qwen3-32b@deepinfra pilot pass 1: deepinfra/fp8 (fp8), $0.080/$0.280 per 1M
+2026-12-14T14:14:08.883Z qwen3-32b@deepinfra pilot pass 2: deepinfra/fp8 (fp8), $0.080/$0.280 per 1M
+2026-12-14T14:14:08.883Z gemma-4-31b@deepinfra pilot pass 1: deepinfra/fp8 (fp8), $0.200/$0.400 per 1M
+2026-12-14T14:14:08.883Z gemma-4-31b@deepinfra pilot pass 2: deepinfra/fp8 (fp8), $0.200/$0.400 per 1M
+2026-12-14T14:14:08.883Z mistral-small-2603@mistral pilot pass 1: mistral/zdr (unknown), $0.150/$0.600 per 1M
+2026-12-14T14:14:08.883Z mistral-small-2603@mistral pilot pass 2: mistral/zdr (unknown), $0.150/$0.600 per 1M
+2026-12-14T14:14:08.883Z deepseek-v4-pro@deepinfra pilot pass 1: deepinfra/fp8 (fp8), $1.300/$2.600 per 1M
+2026-12-14T14:14:08.883Z deepseek-v4-pro@deepinfra pilot pass 2: deepinfra/fp8 (fp8), $1.300/$2.600 per 1M
+2026-12-14T14:14:08.883Z claude-haiku-5.5@anthropic pilot pass 1 (run A): anthropic (unknown), $0.100/$0.500 per 1M
+2026-12-14T14:14:08.883Z claude-haiku-5.5@anthropic pilot pass 2 (run B): anthropic (unknown), $0.100/$0.500 per 1M
+2026-12-14T14:14:08.883Z claude-sonnet-5.5@anthropic pilot pass 1 (run A): anthropic (unknown), $2.000/$10.000 per 1M
+2026-12-14T14:14:08.883Z claude-sonnet-5.5@anthropic pilot pass 2 (run B): anthropic (unknown), $2.000/$10.000 per 1M
+2026-12-14T14:14:08.883Z gpt-oss-120b-program@groq pilot pass 1: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T14:14:08.883Z gpt-oss-120b-program@groq pilot pass 2: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T14:32:00.163Z question H018 (omni: imo_longlists) complete for every source; 18 complete of 200; spend $6.4050 of $25, reserved $0.0433
+2026-12-14T14:34:39.482Z question H020 (omni: apmo) complete for every source; 19 complete of 200; spend $6.4057 of $25, reserved $0.0548
+2026-12-14T14:34:39.596Z question H019 (bbeh: shuffled objects) complete for every source; 20 complete of 200; spend $6.4085 of $25, reserved $0.1612
+2026-12-14T14:40:57.438Z question H022 (omni: apmo) complete for every source; 21 complete of 200; spend $6.4523 of $25, reserved $0.1495
+2026-12-14T14:41:26.471Z question H023 (bbeh: geometric shapes) complete for every source; 22 complete of 200; spend $6.4624 of $25, reserved $0.1528
+2026-12-14T14:44:32.094Z question H021 (bbeh: object properties) complete for every source; 23 complete of 200; spend $6.4675 of $25, reserved $0.1459
+2026-12-14T14:46:52.897Z question H024 (omni: imo) complete for every source; 24 complete of 200; spend $6.4948 of $25, reserved $0.7358
+2026-12-14T14:52:36.848Z question H027 (bbeh: linguini) complete for every source; 25 complete of 200; spend $6.5922 of $25, reserved $1.2888
+2026-12-14T14:56:48.752Z question H025 (bbeh: zebra puzzles) complete for every source; 26 complete of 200; spend $6.6905 of $25, reserved $1.8269
+2026-12-14T15:02:28.765Z question H029 (bbeh: word sorting) complete for every source; 27 complete of 200; spend $6.7470 of $25, reserved $1.7904
+2026-12-14T15:04:54.175Z question H026 (omni: imo_shortlist) complete for every source; 28 complete of 200; spend $6.9505 of $25, reserved $2.2544
+2026-12-14T15:20:17.043Z question H028 (omni: ToT) complete for every source; 29 complete of 200; spend $7.2088 of $25, reserved $2.7103
+2026-12-14T15:22:30.895Z question H031 (bbeh: multistep arithmetic) complete for every source; 30 complete of 200; spend $7.2083 of $25, reserved $2.7516
+2026-12-14T15:23:53.557Z question H030 (omni: imo_shortlist) complete for every source; 31 complete of 200; spend $7.3788 of $25, reserved $2.7633
+2026-12-14T15:25:32.168Z question H032 (omni: imo) complete for every source; 32 complete of 200; spend $7.3952 of $25, reserved $2.7791
+2026-12-14T15:27:12.800Z question H033 (bbeh: boolean expressions) complete for every source; 33 complete of 200; spend $7.4390 of $25, reserved $2.9550
+2026-12-14T15:29:01.555Z question H035 (bbeh: object counting) complete for every source; 34 complete of 200; spend $7.5031 of $25, reserved $2.9095
+2026-12-14T15:35:11.279Z question H037 (bbeh: causal understanding) complete for every source; 35 complete of 200; spend $7.5897 of $25, reserved $2.8812
+2026-12-14T15:44:15.524Z question H034 (omni: china_team_selection_test) complete for every source; 36 complete of 200; spend $7.6832 of $25, reserved $2.9442
+2026-12-14T15:44:40.396Z question H039 (bbeh: dyck languages) complete for every source; 37 complete of 200; spend $7.7557 of $25, reserved $2.9558
+2026-12-14T15:44:48.344Z question H036 (omni: HMMT_2) complete for every source; 38 complete of 200; spend $7.7772 of $25, reserved $3.0015
+2026-12-14T15:50:47.613Z question H041 (bbeh: boardgame qa) complete for every source; 39 complete of 200; spend $7.9049 of $25, reserved $2.8666
+2026-12-14T15:55:47.305Z question H038 (omni: usamo) complete for every source; 40 complete of 200; spend $7.9345 of $25, reserved $2.8818
+2026-12-14T16:04:49.095Z question H043 (bbeh: nycc) complete for every source; 41 complete of 200; spend $7.9807 of $25, reserved $2.8614
+2026-12-14T16:05:13.542Z question H040 (omni: usa_team_selection_test) complete for every source; 42 complete of 200; spend $8.0732 of $25, reserved $2.9308
+2026-12-14T16:11:25.238Z question H045 (bbeh: movie recommendation) complete for every source; 43 complete of 200; spend $8.1971 of $25, reserved $2.8278
+2026-12-14T16:19:21.073Z question H046 (omni: ToT) complete for every source; 44 complete of 200; spend $8.3494 of $25, reserved $2.8348
+2026-12-14T16:23:16.386Z question H042 (omni: imo_shortlist) complete for every source; 45 complete of 200; spend $8.4090 of $25, reserved $2.8817
+2026-12-14T16:25:00.565Z question H047 (bbeh: spatial reasoning) complete for every source; 46 complete of 200; spend $8.5068 of $25, reserved $2.9068
+2026-12-14T16:27:28.697Z question H049 (bbeh: hyperbaton) complete for every source; 47 complete of 200; spend $8.5579 of $25, reserved $2.8901
+2026-12-14T16:28:54.922Z question H044 (omni: china_team_selection_test) complete for every source; 48 complete of 200; spend $8.5780 of $25, reserved $2.9201
+2026-12-14T16:37:57.017Z question H048 (omni: putnam) complete for every source; 49 complete of 200; spend $8.6879 of $25, reserved $2.9450
+2026-12-14T16:41:59Z planned stop (pid 73464) to deploy Deviation 2; see PILOT-RUN-NOTES.md
+2026-12-14T16:41:59.806Z run starts [profile pilot, exploratory]: 9 sources (gpt-oss-20b@groq, gpt-oss-120b@groq, qwen3-32b@deepinfra, gemma-4-31b@deepinfra, mistral-small-2603@mistral, deepseek-v4-pro@deepinfra, claude-haiku-5.5@anthropic, claude-sonnet-5.5@anthropic, gpt-oss-120b-program@groq); sets pilot; passes 1,2; base https://openrouter.ai/api/v1; spent so far $8.9320 of $25
+2026-12-14T16:42:08.606Z gpt-oss-20b@groq pilot pass 1: groq (unknown), $0.170/$0.360 per 1M
+2026-12-14T16:42:08.606Z gpt-oss-20b@groq pilot pass 2: groq (unknown), $0.170/$0.360 per 1M
+2026-12-14T16:42:08.606Z gpt-oss-120b@groq pilot pass 1: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T16:42:08.606Z gpt-oss-120b@groq pilot pass 2: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T16:42:08.606Z qwen3-32b@deepinfra pilot pass 1: deepinfra/fp8 (fp8), $0.080/$0.280 per 1M
+2026-12-14T16:42:08.606Z qwen3-32b@deepinfra pilot pass 2: deepinfra/fp8 (fp8), $0.080/$0.280 per 1M
+2026-12-14T16:42:08.606Z gemma-4-31b@deepinfra pilot pass 1: deepinfra/fp8 (fp8), $0.200/$0.400 per 1M
+2026-12-14T16:42:08.607Z gemma-4-31b@deepinfra pilot pass 2: deepinfra/fp8 (fp8), $0.200/$0.400 per 1M
+2026-12-14T16:42:08.607Z mistral-small-2603@mistral pilot pass 1: mistral/zdr (unknown), $0.150/$0.600 per 1M
+2026-12-14T16:42:08.607Z mistral-small-2603@mistral pilot pass 2: mistral/zdr (unknown), $0.150/$0.600 per 1M
+2026-12-14T16:42:08.607Z deepseek-v4-pro@deepinfra pilot pass 1: deepinfra/fp8 (fp8), $1.300/$2.600 per 1M
+2026-12-14T16:42:08.607Z deepseek-v4-pro@deepinfra pilot pass 2: deepinfra/fp8 (fp8), $1.300/$2.600 per 1M
+2026-12-14T16:42:08.607Z claude-haiku-5.5@anthropic pilot pass 1 (run A): anthropic (unknown), $0.100/$0.500 per 1M
+2026-12-14T16:42:08.607Z claude-haiku-5.5@anthropic pilot pass 2 (run B): anthropic (unknown), $0.100/$0.500 per 1M
+2026-12-14T16:42:08.607Z claude-sonnet-5.5@anthropic pilot pass 1 (run A): anthropic (unknown), $2.000/$10.000 per 1M
+2026-12-14T16:42:08.607Z claude-sonnet-5.5@anthropic pilot pass 2 (run B): anthropic (unknown), $2.000/$10.000 per 1M
+2026-12-14T16:42:08.607Z gpt-oss-120b-program@groq pilot pass 1: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T16:42:08.607Z gpt-oss-120b-program@groq pilot pass 2: groq (unknown), $0.330/$0.710 per 1M
+2026-12-14T16:48:49.456Z question H050 (omni: pan_african MO) complete for every source; 50 complete of 200; spend $8.9473 of $25, reserved $0.0710
+2026-12-14T16:51:52.406Z question H051 (bbeh: buggy tables) complete for every source; 51 complete of 200; spend $9.0392 of $25, reserved $0.6272
+2026-12-14T16:52:15.405Z question H053 (bbeh: disambiguation qa) complete for every source; 52 complete of 200; spend $9.1107 of $25, reserved $1.3783
+2026-12-14T17:09:06.049Z question H052 (omni: imo) complete for every source; 53 complete of 200; spend $9.4388 of $25, reserved $1.6824
+2026-12-14T17:19:57.991Z question H054 (omni: HMMT_2) complete for every source; 54 complete of 200; spend $9.5265 of $25, reserved $2.2442
+2026-12-14T17:22:45.374Z question H055 (bbeh: shuffled objects) complete for every source; 55 complete of 200; spend $9.5791 of $25, reserved $2.8149
+2026-12-14T17:25:41.300Z question H056 (omni: usajmo) complete for every source; 56 complete of 200; spend $9.8237 of $25, reserved $2.8578
+2026-12-14T17:35:48.973Z question H057 (bbeh: object properties) complete for every source; 57 complete of 200; spend $10.0147 of $25, reserved $2.7687
+2026-12-14T17:38:59.358Z question H058 (omni: HMMT_2) complete for every source; 58 complete of 200; spend $10.1332 of $25, reserved $2.8308
+2026-12-14T17:46:36.276Z question H060 (omni: th_igo) complete for every source; 59 complete of 200; spend $10.2237 of $25, reserved $2.8131
+2026-12-14T17:46:49.872Z question H059 (bbeh: geometric shapes) complete for every source; 60 complete of 200; spend $10.2474 of $25, reserved $2.8331
+2026-12-14T17:56:07.410Z question H061 (bbeh: zebra puzzles) complete for every source; 61 complete of 200; spend $10.3448 of $25, reserved $2.8026
+2026-12-14T17:58:29.905Z question H063 (bbeh: linguini) complete for every source; 62 complete of 200; spend $10.4166 of $25, reserved $2.8228
+2026-12-14T18:02:28.867Z question H065 (bbeh: word sorting) complete for every source; 63 complete of 200; spend $10.5138 of $25, reserved $2.7639
+2026-12-14T18:04:09.383Z question H062 (omni: china_team_selection_test) complete for every source; 64 complete of 200; spend $10.5991 of $25, reserved $2.8676
+2026-12-14T18:10:14.768Z question H064 (omni: european_mathematical_cup) complete for every source; 65 complete of 200; spend $10.7607 of $25, reserved $2.8702
+2026-12-14T18:12:22.615Z question H067 (bbeh: multistep arithmetic) complete for every source; 66 complete of 200; spend $10.8433 of $25, reserved $2.9189
+2026-12-14T18:14:40.659Z question H066 (omni: apmoapmo_sol) complete for every source; 67 complete of 200; spend $10.9317 of $25, reserved $2.8937
+2026-12-14T18:16:16.111Z question H069 (bbeh: boolean expressions) complete for every source; 68 complete of 200; spend $10.9866 of $25, reserved $2.9280
+2026-12-14T18:19:41.630Z question H071 (bbeh: object counting) complete for every source; 69 complete of 200; spend $11.0516 of $25, reserved $2.8541
+2026-12-14T18:25:26.227Z question H068 (omni: china_team_selection_test) complete for every source; 70 complete of 200; spend $11.0983 of $25, reserved $2.9068
+2026-12-14T18:28:41.197Z question H073 (bbeh: causal understanding) complete for every source; 71 complete of 200; spend $11.1785 of $25, reserved $2.8782
+2026-12-14T18:29:22.121Z question H070 (omni: imo_shortlist) complete for every source; 72 complete of 200; spend $11.2336 of $25, reserved $2.9379
+2026-12-14T18:37:38.720Z question H075 (bbeh: dyck languages) complete for every source; 73 complete of 200; spend $11.2982 of $25, reserved $2.9039
+2026-12-14T18:43:44.478Z question H072 (omni: imo_shortlist) complete for every source; 74 complete of 200; spend $11.3195 of $25, reserved $2.9444
+2026-12-14T18:47:13.547Z question H074 (omni: problems_from_the_kvant_magazine) complete for every source; 75 complete of 200; spend $11.3927 of $25, reserved $2.9565
+2026-12-14T18:48:45.814Z question H077 (bbeh: boardgame qa) complete for every source; 76 complete of 200; spend $11.4139 of $25, reserved $2.9137
+2026-12-14T18:52:31.720Z question H079 (bbeh: nycc) complete for every source; 77 complete of 200; spend $11.4679 of $25, reserved $2.9031
+2026-12-14T18:53:17.580Z question H076 (omni: usomo) complete for every source; 78 complete of 200; spend $11.5473 of $25, reserved $3.0929
+2026-12-14T18:56:08.745Z question H080 (omni: all_levels) complete for every source; 79 complete of 200; spend $11.7480 of $25, reserved $2.8806
+2026-12-14T18:57:13.277Z question H081 (bbeh: movie recommendation) complete for every source; 80 complete of 200; spend $11.8263 of $25, reserved $2.8919
+2026-12-14T18:59:27.101Z question H078 (omni: china_team_selection_test) complete for every source; 81 complete of 200; spend $11.9050 of $25, reserved $2.8984
+2026-12-14T19:08:08.286Z question H082 (omni: imo_longlists) complete for every source; 82 complete of 200; spend $12.0906 of $25, reserved $2.8733
+2026-12-14T19:08:32.918Z question H083 (bbeh: spatial reasoning) complete for every source; 83 complete of 200; spend $12.1662 of $25, reserved $2.9357
+2026-12-14T19:12:05.303Z question H085 (bbeh: hyperbaton) complete for every source; 84 complete of 200; spend $12.2199 of $25, reserved $2.8781
+2026-12-14T19:17:47.407Z question H084 (omni: china_team_selection_test) complete for every source; 85 complete of 200; spend $12.2547 of $25, reserved $2.9107
+2026-12-14T19:25:54.895Z question H086 (omni: imo_shortlist) complete for every source; 86 complete of 200; spend $12.4857 of $25, reserved $2.9439
+2026-12-14T19:27:17.333Z question H089 (bbeh: disambiguation qa) complete for every source; 87 complete of 200; spend $12.5671 of $25, reserved $2.9393
+2026-12-14T19:28:47.480Z question H087 (bbeh: buggy tables) complete for every source; 88 complete of 200; spend $12.8302 of $25, reserved $2.9098
+2026-12-14T19:37:16.593Z question H090 (omni: HMMT_11) complete for every source; 89 complete of 200; spend $13.3794 of $25, reserved $2.4670
+2026-12-14T19:39:01.265Z question H088 (omni: putnam) complete for every source; 90 complete of 200; spend $13.4715 of $25, reserved $2.5025
+2026-12-14T19:42:37.148Z question H091 (bbeh: shuffled objects) complete for every source; 91 complete of 200; spend $13.5745 of $25, reserved $2.4111
+2026-12-14T19:50:32.304Z question H092 (omni: putnam) complete for every source; 92 complete of 200; spend $13.7165 of $25, reserved $2.4910
+2026-12-14T19:52:29.468Z question H093 (bbeh: object properties) complete for every source; 93 complete of 200; spend $13.7790 of $25, reserved $2.9408
+2026-12-14T19:58:59.709Z question H094 (omni: imo_shortlist) complete for every source; 94 complete of 200; spend $13.8537 of $25, reserved $2.9670
+2026-12-14T20:04:53.348Z question H095 (bbeh: geometric shapes) complete for every source; 95 complete of 200; spend $13.9039 of $25, reserved $2.9640
+2026-12-14T20:11:28.488Z question H096 (omni: HMMT_2) complete for every source; 96 complete of 200; spend $13.9454 of $25, reserved $3.0306
+2026-12-14T20:11:36.328Z question H098 (omni: cono_sur_olympiad) complete for every source; 97 complete of 200; spend $13.9524 of $25, reserved $3.3146
+2026-12-14T20:12:48.007Z question H099 (bbeh: linguini) complete for every source; 98 complete of 200; spend $14.0938 of $25, reserved $3.0389
+2026-12-14T20:13:35.726Z question H101 (bbeh: word sorting) complete for every source; 99 complete of 200; spend $14.1649 of $25, reserved $2.9792
+2026-12-14T20:14:21.194Z question H097 (bbeh: zebra puzzles) complete for every source; 100 complete of 200; spend $14.3481 of $25, reserved $2.8981
+2026-12-14T20:16:56.080Z question H100 (omni: putnam) complete for every source; 101 complete of 200; spend $14.4407 of $25, reserved $2.8378
+2026-12-14T20:26:59.619Z question H102 (omni: imo_shortlist) complete for every source; 102 complete of 200; spend $14.5656 of $25, reserved $2.8484
+2026-12-14T20:30:24.339Z question H103 (bbeh: multistep arithmetic) complete for every source; 103 complete of 200; spend $14.5972 of $25, reserved $2.8920
+2026-12-14T20:31:10.543Z question H105 (bbeh: boolean expressions) complete for every source; 104 complete of 200; spend $14.6142 of $25, reserved $2.8407
+2026-12-14T20:34:57.769Z question H106 (omni: HMMT_2) complete for every source; 105 complete of 200; spend $14.6799 of $25, reserved $2.8394
+2026-12-14T20:35:29.447Z question H108 (omni: alibaba_global_contest) complete for every source; 106 complete of 200; spend $14.6809 of $25, reserved $2.8646
+2026-12-14T20:35:35.269Z question H109 (bbeh: causal understanding) complete for every source; 107 complete of 200; spend $14.6937 of $25, reserved $3.1313
+2026-12-14T20:36:27.960Z question H107 (bbeh: object counting) complete for every source; 108 complete of 200; spend $14.7711 of $25, reserved $2.9757
+2026-12-14T20:36:50.003Z question H104 (omni: putnam) complete for every source; 109 complete of 200; spend $14.7892 of $25, reserved $3.0022
+2026-12-14T20:39:06.192Z question H111 (bbeh: dyck languages) complete for every source; 110 complete of 200; spend $14.8999 of $25, reserved $2.9709
+2026-12-14T20:49:39.845Z question H112 (omni: putnam) complete for every source; 111 complete of 200; spend $14.9867 of $25, reserved $2.9627
+2026-12-14T20:50:46.990Z question H110 (omni: imo_shortlist) complete for every source; 112 complete of 200; spend $15.0093 of $25, reserved $2.9870
+2026-12-14T20:51:40.704Z question H113 (bbeh: boardgame qa) complete for every source; 113 complete of 200; spend $15.1045 of $25, reserved $2.9375
+2026-12-14T20:52:49.251Z question H115 (bbeh: nycc) complete for every source; 114 complete of 200; spend $15.2192 of $25, reserved $2.9495
+2026-12-14T20:58:11.935Z question H117 (bbeh: movie recommendation) complete for every source; 115 complete of 200; spend $15.3581 of $25, reserved $2.8834
+2026-12-14T21:04:34.137Z question H114 (omni: HMMT_2) complete for every source; 116 complete of 200; spend $15.4793 of $25, reserved $2.9022
+2026-12-14T21:10:15.361Z question H116 (omni: putnam) complete for every source; 117 complete of 200; spend $15.5686 of $25, reserved $2.6259
+2026-12-14T21:14:54.476Z question H118 (omni: HMMT_11) complete for every source; 118 complete of 200; spend $15.7425 of $25, reserved $2.4657
+2026-12-14T21:14:59.626Z question H119 (bbeh: spatial reasoning) complete for every source; 119 complete of 200; spend $15.7450 of $25, reserved $2.7379
+2026-12-14T21:17:47.480Z question H121 (bbeh: hyperbaton) complete for every source; 120 complete of 200; spend $15.8296 of $25, reserved $2.4227
+2026-12-14T21:29:27.419Z question H120 (omni: apmoapmo_sol) complete for every source; 121 complete of 200; spend $15.8863 of $25, reserved $2.4544
+2026-12-14T21:32:32.310Z question H122 (omni: china_team_selection_test) complete for every source; 122 complete of 200; spend $16.1299 of $25, reserved $2.8066
+2026-12-14T21:40:13.879Z question H125 (bbeh: disambiguation qa) complete for every source; 123 complete of 200; spend $16.2554 of $25, reserved $2.7520
+2026-12-14T21:42:37.238Z question H123 (bbeh: buggy tables) complete for every source; 124 complete of 200; spend $16.4516 of $25, reserved $2.8986
+2026-12-14T21:44:38.076Z question H126 (omni: austrianpolish_competition) complete for every source; 125 complete of 200; spend $16.6144 of $25, reserved $2.8479
+2026-12-14T21:46:18.457Z question H124 (omni: imo_shortlist) complete for every source; 126 complete of 200; spend $16.7144 of $25, reserved $2.8696
+2026-12-14T21:56:52.494Z question H127 (bbeh: shuffled objects) complete for every source; 127 complete of 200; spend $16.7987 of $25, reserved $2.8358
+2026-12-14T21:59:55.125Z question H128 (omni: china_team_selection_test) complete for every source; 128 complete of 200; spend $16.9569 of $25, reserved $2.8706
+2026-12-14T22:11:58.627Z question H129 (bbeh: object properties) complete for every source; 129 complete of 200; spend $17.0304 of $25, reserved $2.8633
+2026-12-14T22:14:00.318Z question H130 (omni: apmo) complete for every source; 130 complete of 200; spend $17.0875 of $25, reserved $2.9085
+2026-12-14T22:18:37.940Z question H132 (omni: HMMT_2) complete for every source; 131 complete of 200; spend $17.1858 of $25, reserved $2.9074
+2026-12-14T22:20:15.372Z question H131 (bbeh: geometric shapes) complete for every source; 132 complete of 200; spend $17.2194 of $25, reserved $2.9403
+2026-12-14T22:29:17.894Z question H135 (bbeh: linguini) complete for every source; 133 complete of 200; spend $17.3468 of $25, reserved $2.8954
+2026-12-14T22:32:59.097Z question H133 (bbeh: zebra puzzles) complete for every source; 134 complete of 200; spend $17.4111 of $25, reserved $2.9200
+2026-12-14T22:33:40.011Z question H134 (omni: imc) complete for every source; 135 complete of 200; spend $17.4708 of $25, reserved $2.9279
+2026-12-14T22:33:51.862Z question H137 (bbeh: word sorting) complete for every source; 136 complete of 200; spend $17.4882 of $25, reserved $3.1437
+2026-12-14T22:43:51.273Z question H136 (omni: putnam) complete for every source; 137 complete of 200; spend $17.6904 of $25, reserved $2.8522
+2026-12-14T22:46:15.026Z question H139 (bbeh: multistep arithmetic) complete for every source; 138 complete of 200; spend $17.7829 of $25, reserved $2.8897
+2026-12-14T22:46:47.658Z question H138 (omni: HMMT_2) complete for every source; 139 complete of 200; spend $17.8604 of $25, reserved $2.9317
+2026-12-14T22:50:28.569Z question H141 (bbeh: boolean expressions) complete for every source; 140 complete of 200; spend $17.8780 of $25, reserved $2.9663
+2026-12-14T22:53:57.720Z question H142 (omni: imo_shortlist) complete for every source; 141 complete of 200; spend $17.9672 of $25, reserved $2.9592
+2026-12-14T22:55:52.202Z question H143 (bbeh: object counting) complete for every source; 142 complete of 200; spend $17.9730 of $25, reserved $2.9217
+2026-12-14T22:59:54.504Z question H145 (bbeh: causal understanding) complete for every source; 143 complete of 200; spend $18.0593 of $25, reserved $2.9148
+2026-12-14T22:59:56.851Z question H140 (omni: imc) complete for every source; 144 complete of 200; spend $18.0623 of $25, reserved $3.2504
+2026-12-14T23:04:42.480Z question H147 (bbeh: dyck languages) complete for every source; 145 complete of 200; spend $18.1557 of $25, reserved $2.9358
+2026-12-14T23:10:00.384Z question H144 (omni: usamo) complete for every source; 146 complete of 200; spend $18.1826 of $25, reserved $2.9390
+2026-12-14T23:11:50.726Z question H149 (bbeh: boardgame qa) complete for every source; 147 complete of 200; spend $18.2307 of $25, reserved $2.8953
+2026-12-14T23:14:22.916Z question H146 (omni: usa_team_selection_test_for_imo) complete for every source; 148 complete of 200; spend $18.2921 of $25, reserved $2.8988
+2026-12-14T23:15:56.897Z question H151 (bbeh: nycc) complete for every source; 149 complete of 200; spend $18.4513 of $25, reserved $2.8826
+2026-12-14T23:17:28.391Z question H148 (omni: balkan_mo_shortlist) complete for every source; 150 complete of 200; spend $18.5066 of $25, reserved $2.8410
+2026-12-14T23:22:56.213Z question H150 (omni: caucasus_mathematical_olympiad) complete for every source; 151 complete of 200; spend $18.5675 of $25, reserved $2.7891
+2026-12-14T23:23:40.942Z question H153 (bbeh: movie recommendation) complete for every source; 152 complete of 200; spend $18.6208 of $25, reserved $2.7827
+2026-12-14T23:31:47.416Z question H152 (omni: imc) complete for every source; 153 complete of 200; spend $18.7299 of $25, reserved $2.7632
+2026-12-14T23:35:55.074Z question H155 (bbeh: spatial reasoning) complete for every source; 154 complete of 200; spend $18.8921 of $25, reserved $2.8063
+2026-12-14T23:38:26.044Z question H154 (omni: china_team_selection_test) complete for every source; 155 complete of 200; spend $18.9539 of $25, reserved $2.8031
+2026-12-14T23:39:53.942Z question H157 (bbeh: hyperbaton) complete for every source; 156 complete of 200; spend $18.9979 of $25, reserved $2.8449
+2026-12-14T23:50:25.549Z question H156 (omni: ToT) complete for every source; 157 complete of 200; spend $19.1081 of $25, reserved $2.8375
+2026-12-14T23:55:11.298Z question H158 (omni: putnam) complete for every source; 158 complete of 200; spend $19.3791 of $25, reserved $2.8789
+2026-12-15T00:04:20.430Z question H159 (bbeh: buggy tables) complete for every source; 159 complete of 200; spend $19.4478 of $25, reserved $2.8650
+2026-12-15T00:05:12.139Z question H161 (bbeh: disambiguation qa) complete for every source; 160 complete of 200; spend $19.5790 of $25, reserved $2.9609
+2026-12-15T00:06:49.101Z question H160 (omni: imo) complete for every source; 161 complete of 200; spend $19.8508 of $25, reserved $2.7847
+2026-12-15T00:17:33.295Z question H162 (omni: apmo) complete for every source; 162 complete of 200; spend $20.0335 of $25, reserved $2.6910
+2026-12-15T00:19:14.974Z question H164 (omni: putnam) complete for every source; 163 complete of 200; spend $20.0778 of $25, reserved $2.6396
+2026-12-15T00:20:05.370Z question H163 (bbeh: shuffled objects) complete for every source; 164 complete of 200; spend $20.1955 of $25, reserved $2.7279
+2026-12-15T00:32:09.182Z question H165 (bbeh: object properties) complete for every source; 165 complete of 200; spend $20.4167 of $25, reserved $2.8093
+2026-12-15T00:33:42.287Z question H166 (omni: jbmo_shortlist) complete for every source; 166 complete of 200; spend $20.4449 of $25, reserved $2.8471
+2026-12-15T00:46:03.215Z question H167 (bbeh: geometric shapes) complete for every source; 167 complete of 200; spend $20.5576 of $25, reserved $2.8631
+2026-12-15T00:46:55.195Z question H168 (omni: imc) complete for every source; 168 complete of 200; spend $20.5889 of $25, reserved $2.9323
+2026-12-15T00:50:00.161Z question H170 (omni: imc) complete for every source; 169 complete of 200; spend $20.6652 of $25, reserved $2.9322
+2026-12-15T00:51:23.617Z question H171 (bbeh: linguini) complete for every source; 170 complete of 200; spend $20.8184 of $25, reserved $2.9271
+2026-12-15T00:53:17.121Z question H173 (bbeh: word sorting) complete for every source; 171 complete of 200; spend $20.8499 of $25, reserved $2.9039
+2026-12-15T00:57:56.985Z question H169 (bbeh: zebra puzzles) complete for every source; 172 complete of 200; spend $21.0686 of $25, reserved $2.8790
+2026-12-15T01:04:32.178Z question H172 (omni: china_team_selection_test) complete for every source; 173 complete of 200; spend $21.2148 of $25, reserved $2.8412
+2026-12-15T01:12:41.704Z question H174 (omni: problems_from_the_kmal_magazine) complete for every source; 174 complete of 200; spend $21.2275 of $25, reserved $2.2724
+2026-12-15T01:19:11.822Z question H177 (bbeh: boolean expressions) complete for every source; 175 complete of 200; spend $21.3265 of $25, reserved $2.3076
+2026-12-15T01:19:43.525Z question H175 (bbeh: multistep arithmetic) complete for every source; 176 complete of 200; spend $21.3807 of $25, reserved $2.3446
+2026-12-15T01:25:55.781Z question H179 (bbeh: object counting) complete for every source; 177 complete of 200; spend $21.4029 of $25, reserved $2.3062
+2026-12-15T01:28:35.422Z question H176 (omni: HMMT_2) complete for every source; 178 complete of 200; spend $21.4570 of $25, reserved $2.3240
+2026-12-15T01:34:43.501Z question H181 (bbeh: causal understanding) complete for every source; 179 complete of 200; spend $21.5312 of $25, reserved $2.3544
+2026-12-15T01:35:21.222Z question H178 (omni: centroamerican_and_caribbean_math_olympiad) complete for every source; 180 complete of 200; spend $21.6472 of $25, reserved $2.3989
+2026-12-15T01:44:25.565Z question H180 (omni: usa_team_selection_test) complete for every source; 181 complete of 200; spend $21.7485 of $25, reserved $2.3384
+2026-12-15T01:44:34.343Z question H182 (omni: HMMT_2) complete for every source; 182 complete of 200; spend $21.7727 of $25, reserved $2.5129
+2026-12-15T01:45:32.831Z question H183 (bbeh: boardgame qa) complete for every source; 183 complete of 200; spend $21.8155 of $25, reserved $1.7056
+2026-12-15T01:46:41.190Z question H185 (bbeh: nycc) complete for every source; 184 complete of 200; spend $21.9177 of $25, reserved $1.7516
+2026-12-15T02:00:38.265Z question H184 (omni: china_national_olympiad) complete for every source; 185 complete of 200; spend $22.0090 of $25, reserved $1.7598
+2026-12-15T02:02:46.161Z question H186 (omni: HMMT_2) complete for every source; 186 complete of 200; spend $22.1179 of $25, reserved $1.7860
+2026-12-15T02:11:41.613Z question H187 (bbeh: spatial reasoning) complete for every source; 187 complete of 200; spend $22.2062 of $25, reserved $1.7304
+2026-12-15T02:14:10.591Z question H189 (bbeh: hyperbaton) complete for every source; 188 complete of 200; spend $22.4353 of $25, reserved $1.7512
+2026-12-15T02:17:45.868Z question H190 (omni: apmoapmo_sol) complete for every source; 189 complete of 200; spend $22.4421 of $25, reserved $1.1562
+2026-12-15T02:19:10.509Z question H188 (omni: imo_longlists) complete for every source; 190 complete of 200; spend $22.4870 of $25, reserved $1.2109
+2026-12-15T02:28:29.654Z question H193 (bbeh: linguini) complete for every source; 191 complete of 200; spend $22.5300 of $25, reserved $1.1942
+2026-12-15T02:32:06.449Z question H191 (bbeh: shuffled objects) complete for every source; 192 complete of 200; spend $22.5629 of $25, reserved $1.1742
+2026-12-15T02:35:49.652Z question H192 (omni: baltic_way) complete for every source; 193 complete of 200; spend $22.6319 of $25, reserved $1.1813
+2026-12-15T02:36:37.401Z question H195 (bbeh: multistep arithmetic) complete for every source; 194 complete of 200; spend $22.7107 of $25, reserved $1.1636
+2026-12-15T02:38:42.497Z question H194 (omni: balkan_mo_shortlist) complete for every source; 195 complete of 200; spend $22.7900 of $25, reserved $1.1340
+2026-12-15T02:40:41.448Z question H197 (bbeh: boolean expressions) complete for every source; 196 complete of 200; spend $22.8720 of $25, reserved $1.1658
+2026-12-15T02:41:34.338Z question H198 (omni: HMMT_2) complete for every source; 197 complete of 200; spend $22.9259 of $25, reserved $1.2027
+2026-12-15T02:43:34.977Z question H199 (bbeh: object counting) complete for every source; 198 complete of 200; spend $22.9154 of $25, reserved $0.5718
+2026-12-15T03:36:24.675Z question H196 (omni: HMMT_2) complete for every source; 199 complete of 200; spend $23.0566 of $25, reserved $0.5377
+2026-12-15T03:44:31.437Z question H200 (omni: HMMT_11) complete for every source; 200 complete of 200; spend $23.0642 of $25, reserved $-0.0000
+2026-12-15T03:44:31.450Z gpt-oss-20b@groq pilot pass 1: finished; 66 unavailable, 0 with no readable answer; $0.2180 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.462Z gpt-oss-20b@groq pilot pass 2: finished; 62 unavailable, 0 with no readable answer; $0.2389 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.474Z gpt-oss-120b@groq pilot pass 1: finished; 24 unavailable, 0 with no readable answer; $0.5792 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.486Z gpt-oss-120b@groq pilot pass 2: finished; 16 unavailable, 0 with no readable answer; $0.6030 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.498Z qwen3-32b@deepinfra pilot pass 1: finished; 89 unavailable, 1 with no readable answer; $0.1616 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.509Z qwen3-32b@deepinfra pilot pass 2: finished; 98 unavailable, 0 with no readable answer; $0.1353 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.523Z gemma-4-31b@deepinfra pilot pass 1: finished; 0 unavailable, 3 with no readable answer; $0.1969 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.537Z gemma-4-31b@deepinfra pilot pass 2: finished; 0 unavailable, 4 with no readable answer; $0.2093 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.552Z mistral-small-2603@mistral pilot pass 1: finished; 0 unavailable, 3 with no readable answer; $0.2949 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.565Z mistral-small-2603@mistral pilot pass 2: finished; 0 unavailable, 1 with no readable answer; $0.3018 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.579Z deepseek-v4-pro@deepinfra pilot pass 1: finished; 1 unavailable, 0 with no readable answer; $0.6204 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.595Z deepseek-v4-pro@deepinfra pilot pass 2: finished; 1 unavailable, 2 with no readable answer; $0.7520 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.609Z claude-haiku-5.5@anthropic pilot pass 1 (run A): finished; 25 unavailable, 3 with no readable answer; $0.3180 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.622Z claude-haiku-5.5@anthropic pilot pass 2 (run B): finished; 28 unavailable, 0 with no readable answer; $0.2902 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.637Z claude-sonnet-5.5@anthropic pilot pass 1 (run A): finished; 1 unavailable, 5 with no readable answer; $3.2797 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.652Z claude-sonnet-5.5@anthropic pilot pass 2 (run B): finished; 2 unavailable, 4 with no readable answer; $3.2919 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.666Z gpt-oss-120b-program@groq pilot pass 1: finished; 5 unavailable, 47 with no readable answer (no verdict); $0.5445 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.679Z gpt-oss-120b-program@groq pilot pass 2: finished; 4 unavailable, 42 with no readable answer (no verdict); $0.5539 billed; total spend $23.0642 of $25
+2026-12-15T03:44:31.824Z run ends after 662.5 min; spent $23.0668 of $25 (local total $19.2671, key usage $23.0668)
