@@ -237,7 +237,7 @@ So the gains in error-catching and correction look general across task types. Th
 ## What's in this folder
 
 ```
-validation-b3-2026-12-18/
+5-validation-results/
 ├── REPORT.md                      this report
 ├── analysis/
 │   ├── validation-b3-results.md   the frozen analysis's own output (every table, by task as well)
@@ -256,7 +256,7 @@ validation-b3-2026-12-18/
     └── FROZEN.md                  the frozen record, now with §7 (approval) and §8 (the locked run data)
 ```
 
-**Already filed in `../validation-b3-draft-2026-12-15/` and byte-identical** (same sha256), so not copied again:
+**Already filed in `../4-validation-plan/` and byte-identical** (same sha256), so not copied again:
 - the plan, Addendum 1 and the frozen parameters;
 - the 3,200 questions;
 - the code.

@@ -323,7 +323,7 @@ Gemma's 29 s, and empty replies are retried up to 3 times.
 - **The study pairs answers.** Each answer is checked by the other run of the same question. A product would have one
   first answer; this is equivalent in expectation, and clustering is handled.
 - **Claude alone** means confidence as the judge. A third Claude answer is only in the optional run C.
-- **Latency** is measured in a batch run with shared rate limits, not in live rooms.
+- **Latency** is measured in a batch run with shared rate limits, not in a live product.
 - **Public datasets** may be memorised; only exact answers are graded; the cost of human review is not measured.
 - **The same analyst** explored the pilot and drafted this plan. Fresh questions and frozen code and thresholds are the
   safeguards; the plan should be reviewed before it is frozen.
